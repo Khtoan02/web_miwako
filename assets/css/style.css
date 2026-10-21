@@ -548,7 +548,7 @@ h3, .h3 {
   align-items: center;
   justify-content: space-between;
   height: 58px;
-  padding-inline: 18px 8px;
+  padding-inline: 8px;
   border-radius: 999px;
   background: rgba(255, 255, 255, 0.88);
   border: 1px solid rgba(255, 255, 255, 0.96);
@@ -559,12 +559,29 @@ h3, .h3 {
 .site-logo {
   display: inline-flex;
   align-items: center;
+  justify-content: center;
   flex-shrink: 0;
-  padding-block: 4px;
+  height: 42px;
+  padding: 0 18px;
+  border-radius: 999px;
+  background: linear-gradient(135deg var(--in-oklab), #253D49 0%, #1B303B 100%);
+  box-shadow:
+    0 4px 12px -2px rgba(37, 61, 73, 0.2),
+    inset 0 1px 0 rgba(255, 255, 255, 0.14);
+  transition:
+    transform var(--dur-fast) var(--ease-out),
+    box-shadow var(--dur-fast) var(--ease-out);
+}
+
+.site-logo:hover {
+  transform: translateY(-1px);
+  box-shadow:
+    0 8px 18px -4px rgba(37, 61, 73, 0.28),
+    inset 0 1px 0 rgba(255, 255, 255, 0.2);
 }
 
 .site-logo img {
-  height: 36px;
+  height: 26px;
   width: auto;
   object-fit: contain;
 }
