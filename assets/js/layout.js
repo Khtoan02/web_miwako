@@ -11,6 +11,8 @@
       '/miwako/',
       '/miwako-a-plus/',
       '/cau-chuyen-thuong-hieu/',
+      '/chung-nhan/',
+      '/thuat-ngu/',
       '/dinh-duong/',
       '/dat-lich/',
       '/admin/'
@@ -30,9 +32,19 @@
     const prefix = getRootPrefix();
     const path = window.location.pathname;
 
-    const isHome = path === '/' || path.endsWith('/index.html') && !path.includes('/miwako') && !path.includes('/cau-chuyen') && !path.includes('/dinh-duong') && !path.includes('/dat-lich') || path.includes('/home/');
-    const isProduct = path.includes('/miwako/') || path.includes('/miwako-a-plus/');
+    const isHome =
+      path === '/' ||
+      (path.endsWith('/index.html') &&
+        !path.includes('/miwako') &&
+        !path.includes('/cau-chuyen') &&
+        !path.includes('/chung-nhan') &&
+        !path.includes('/thuat-ngu') &&
+        !path.includes('/dinh-duong') &&
+        !path.includes('/dat-lich')) ||
+      path.includes('/home/');
     const isStory = path.includes('/cau-chuyen-thuong-hieu/');
+    const isCert = path.includes('/chung-nhan/');
+    const isGlossary = path.includes('/thuat-ngu/');
     const isNutrition = path.includes('/dinh-duong/');
     const isContact = path.includes('/dat-lich/');
 
@@ -48,12 +60,13 @@
             <a href="${prefix}miwako/index.html" class="site-nav__link ${path.includes('/miwako/') ? 'is-active' : ''}">Miwako</a>
             <a href="${prefix}miwako-a-plus/index.html" class="site-nav__link ${path.includes('/miwako-a-plus/') ? 'is-active' : ''}">Miwako A+</a>
             <a href="${prefix}cau-chuyen-thuong-hieu/index.html" class="site-nav__link ${isStory ? 'is-active' : ''}">Hạt Hữu Cơ</a>
+            <a href="${prefix}chung-nhan/index.html" class="site-nav__link ${isCert ? 'is-active' : ''}">Chứng Nhận</a>
+            <a href="${prefix}thuat-ngu/index.html" class="site-nav__link ${isGlossary ? 'is-active' : ''}">Thuật Ngữ</a>
             <a href="${prefix}dinh-duong/index.html" class="site-nav__link ${isNutrition ? 'is-active' : ''}">Góc Cha Mẹ</a>
-            <a href="${prefix}dat-lich/index.html" class="site-nav__link ${isContact ? 'is-active' : ''}">Liên hệ</a>
           </nav>
 
           <div class="site-header__actions">
-            <a href="${prefix}dat-lich/index.html" class="btn btn--sunny">
+            <a href="${prefix}dat-lich/index.html" class="btn btn--sunny ${isContact ? 'is-active' : ''}">
               <span>Tư vấn cùng Mẹ</span>
               <span class="btn__icon-circle" aria-hidden="true">↗</span>
             </a>
@@ -107,9 +120,15 @@
                 Thương hiệu dinh dưỡng thực vật hữu cơ từ hạt nảy mầm dành cho trẻ nhỏ, đồng hành cùng cha mẹ nuôi dưỡng con yêu khỏe mạnh và tự nhiên mỗi ngày.
               </p>
               <div style="display:flex; gap:10px; margin-top:18px; align-items:center;">
-                <img src="${prefix}assets/images/badges/badge-usda-organic.webp" alt="USDA Organic" width="42" height="42" loading="lazy" style="background:#fff; border-radius:50%; padding:2px;">
-                <img src="${prefix}assets/images/badges/badge-gmp-certified.webp" alt="GMP Certified" width="42" height="42" loading="lazy" style="background:#fff; border-radius:50%; padding:2px;">
-                <img src="${prefix}assets/images/badges/badge-vegan.webp" alt="Vegan" width="42" height="42" loading="lazy" style="background:#fff; border-radius:10px; padding:2px;">
+                <a href="${prefix}chung-nhan/index.html#usda-organic" aria-label="Chứng nhận USDA Organic">
+                  <img src="${prefix}assets/images/badges/badge-usda-organic.webp" alt="USDA Organic" width="42" height="42" loading="lazy" style="background:#fff; border-radius:50%; padding:2px;">
+                </a>
+                <a href="${prefix}chung-nhan/index.html#gmp-certified" aria-label="Chứng nhận GMP">
+                  <img src="${prefix}assets/images/badges/badge-gmp-certified.webp" alt="GMP Certified" width="42" height="42" loading="lazy" style="background:#fff; border-radius:50%; padding:2px;">
+                </a>
+                <a href="${prefix}chung-nhan/index.html#super-health-brand" aria-label="Giải thưởng Asia Pacific Super Health Brand">
+                  <img src="${prefix}assets/images/badges/badge-health-brand.webp" alt="Super Health Brand" width="42" height="42" loading="lazy" style="background:#fff; border-radius:50%; padding:2px;">
+                </a>
               </div>
             </div>
 
@@ -124,12 +143,12 @@
             </div>
 
             <div>
-              <h3 class="site-footer__title">Góc Cha Mẹ</h3>
+              <h3 class="site-footer__title">Hiểu Về Sản Phẩm</h3>
               <div class="site-footer__links">
-                <a href="${prefix}dinh-duong/index.html">Cẩm nang dinh dưỡng hạt</a>
-                <a href="https://drive.google.com/file/d/1uQc18biNd6Yfw6cq32k9QAtRF247rU5k/view" target="_blank" rel="noopener">Hồ sơ công bố Miwako (PDF)</a>
-                <a href="https://drive.google.com/file/d/1IiShj06_KwHANPHp41j4aC8J0YSSTDN3/view" target="_blank" rel="noopener">Hồ sơ công bố Miwako A+ (PDF)</a>
-                <a href="${prefix}dat-lich/index.html">Tư vấn dinh dưỡng 1:1</a>
+                <a href="${prefix}chung-nhan/index.html">Giải mã Chứng nhận &amp; Biểu tượng</a>
+                <a href="${prefix}thuat-ngu/index.html">Từ điển Thuật ngữ Dinh dưỡng</a>
+                <a href="${prefix}dinh-duong/index.html">Cẩm nang Góc Cha Mẹ</a>
+                <a href="https://drive.google.com/file/d/1uQc18biNd6Yfw6cq32k9QAtRF247rU5k/view" target="_blank" rel="noopener">Hồ sơ công bố chính hãng (PDF)</a>
               </div>
             </div>
 
@@ -138,7 +157,7 @@
               <div class="site-footer__links">
                 <a href="tel:0982922626">Hotline: 0982 922 626</a>
                 <a href="mailto:hello@miwako.vn">Email: hello@miwako.vn</a>
-                <a href="${prefix}dat-lich/index.html">816 Nguyễn Văn Quá, Q.12, TP.HCM</a>
+                <a href="${prefix}dat-lich/index.html">Tư vấn dinh dưỡng 1:1</a>
                 <a href="${prefix}admin/index.html">Cổng Quản Trị CRM</a>
               </div>
             </div>

@@ -15,6 +15,8 @@
       '/miwako/',
       '/miwako-a-plus/',
       '/cau-chuyen-thuong-hieu/',
+      '/chung-nhan/',
+      '/thuat-ngu/',
       '/dinh-duong/',
       '/dat-lich/',
       '/admin/'
@@ -276,11 +278,49 @@
     });
   }
 
+  function initGlossarySearchAndFilter() {
+    const searchInput = document.getElementById('glossary-search-input');
+    const filterBtns = document.querySelectorAll('[data-glossary-filter]');
+    const cards = document.querySelectorAll('[data-glossary-cat]');
+    if (!cards.length) return;
+
+    let activeCategory = 'all';
+    let currentQuery = '';
+
+    function applyFilter() {
+      const q = currentQuery.trim().toLowerCase();
+      cards.forEach((card) => {
+        const cat = card.getAttribute('data-glossary-cat');
+        const text = card.textContent.toLowerCase();
+        const matchesCat = activeCategory === 'all' || cat === activeCategory;
+        const matchesQuery = !q || text.includes(q);
+        card.style.display = matchesCat && matchesQuery ? '' : 'none';
+      });
+    }
+
+    if (searchInput) {
+      searchInput.addEventListener('input', function () {
+        currentQuery = searchInput.value || '';
+        applyFilter();
+      });
+    }
+
+    filterBtns.forEach((btn) => {
+      btn.addEventListener('click', function () {
+        activeCategory = btn.getAttribute('data-glossary-filter') || 'all';
+        filterBtns.forEach((b) => b.classList.remove('is-active'));
+        btn.classList.add('is-active');
+        applyFilter();
+      });
+    });
+  }
+
   document.addEventListener('DOMContentLoaded', function () {
     renderEditorialNutritionCards();
     initRevealAnimations();
     initLookbookAndLightbox();
     initProductGallerySwitcher();
+    initGlossarySearchAndFilter();
     initLeadForms();
   });
 })();

@@ -106,6 +106,18 @@ class MiwakoDatabase {
                 status: 'active',
                 message: 'Trang câu chuyện thương hiệu đang bảo trì định kỳ.'
             },
+            'chung-nhan': {
+                name: 'Giải Mã Chứng Nhận Quốc Tế & Biểu Tượng',
+                path: '/chung-nhan',
+                status: 'active',
+                message: 'Trang giải mã chứng nhận đang được cập nhật.'
+            },
+            'thuat-ngu': {
+                name: 'Từ Điển Thuật Ngữ Dinh Dưỡng & Hạt Mầm',
+                path: '/thuat-ngu',
+                status: 'active',
+                message: 'Trang từ điển thuật ngữ đang được cập nhật.'
+            },
             'dinh-duong': {
                 name: 'Cẩm Nang Dinh Dưỡng Thực Vật Hữu Cơ',
                 path: '/dinh-duong',
