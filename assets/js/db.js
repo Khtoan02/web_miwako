@@ -729,31 +729,35 @@ class MiwakoDatabase {
 window.miwakoDB = new MiwakoDatabase();
 window.thuhienDB = window.miwakoDB;
 
-// Editorial Nutrition CMS & Compatibility Bridge for Visual Art Frontend
+// Editorial Nutrition & Health CMS & Compatibility Bridge
 const DEFAULT_EDITORIAL_POSTS = [
     {
         id: 'gaba-giac-ngu-va-tri-nao',
         title: 'Gạo lứt nảy mầm giàu GABA: Bí quyết giúp bé ngủ sâu giấc và phát triển trí não tự nhiên',
-        category: 'Khoa học hạt nảy mầm',
+        category: 'Dinh dưỡng sữa hạt',
         readTime: '5 phút đọc',
-        publishedAt: '2026-10-15',
+        publishedAt: '2026-10-20',
+        featured: true,
         status: 'published',
         author: 'Chuyên gia Dinh dưỡng Miwako',
         image: 'assets/images/gallery/miwako/miwako-16.webp',
         excerpt: 'Công nghệ ủ nảy mầm sinh học giúp đánh thức hàm lượng GABA tự nhiên cao gấp 10 lần gạo trắng và gấp 2 lần gạo lứt thường, hỗ trợ bé dịu thần kinh và ngủ ngon.',
         content: `
             <p>Quá trình ủ nảy mầm sinh học của gạo lứt hữu cơ trong <strong>Miwako</strong> và <strong>Miwako A+</strong> kích hoạt các enzyme nội sinh, giải phóng hàm lượng cao <strong>GABA (Gamma-Aminobutyric Acid)</strong> tự nhiên.</p>
-            <h3>Vai trò của GABA đối với trẻ nhỏ</h3>
-            <p>GABA là chất dẫn truyền thần kinh giúp làm dịu sự căng thẳng, hỗ trợ trẻ đi vào giấc ngủ sâu tự nhiên, tăng khả năng tập trung và tiếp thu ngôn ngữ trong giai đoạn đầu đời.</p>
+            <h3>1. Vai trò của GABA đối với hệ thần kinh trẻ nhỏ</h3>
+            <p>GABA là chất dẫn truyền thần kinh ức chế quan trọng giúp làm dịu sự hưng phấn quá mức của tế bào thần kinh, hỗ trợ trẻ đi vào giấc ngủ sâu tự nhiên, giảm tình trạng trằn trọc hay giật mình ban đêm.</p>
+            <h3>2. Tăng cường khả năng tập trung và ngôn ngữ</h3>
+            <p>Khi trẻ có giấc ngủ chất lượng và hệ thần kinh cân bằng, não bộ sẽ ghi nhớ từ vựng và xử lý thông tin nhanh nhạy hơn trong giai đoạn học nói và khám phá thế giới.</p>
             <p>Kết hợp cùng hạt diêm mạch (Quinoa) và hạt kê hữu cơ (Millet), công thức dinh dưỡng thực vật mang lại nguồn năng lượng bền vững và êm dịu cho hệ tiêu hóa của bé.</p>
         `
     },
     {
         id: 'dinh-duong-thuc-vat-di-ung-dam-bo',
         title: 'Dinh dưỡng hạt hữu cơ cho trẻ dị ứng đạm bò (CMPA) và bất dung nạp Lactose',
-        category: 'Tiêu hóa & Dị ứng',
+        category: 'Sức khỏe & Tiêu hóa',
         readTime: '6 phút đọc',
-        publishedAt: '2026-10-12',
+        publishedAt: '2026-10-18',
+        featured: false,
         status: 'published',
         author: 'Ban Nghiên cứu Dale & Cecil',
         image: 'assets/images/gallery/miwako/miwako-05.webp',
@@ -761,9 +765,9 @@ const DEFAULT_EDITORIAL_POSTS = [
         content: `
             <p>Trẻ gặp tình trạng dị ứng đạm bò (CMPA) hoặc bất dung nạp Lactose thường gặp khó khăn trong việc hấp thu dưỡng chất. Công thức thực vật hữu cơ từ <strong>Miwako</strong> loại bỏ hoàn toàn các tác nhân gây kích ứng thường gặp:</p>
             <ul>
-                <li>Không thành phần từ bò (Dairy-free) &amp; Không Lactose</li>
-                <li>Không đậu nành (Soy-free) &amp; Không Gluten</li>
-                <li>Không đường tinh luyện &amp; Không chất bảo quản nhân tạo</li>
+                <li><strong>Không thành phần từ sữa động vật (Dairy-free) &amp; Không Lactose:</strong> Ngăn ngừa nổi mẩn chàm, khò khè và tiêu chảy phân chua.</li>
+                <li><strong>Không đậu nành (Soy-free) &amp; Không Gluten:</strong> Tránh dị ứng chéo giữa đạm bò và đạm đậu nành, đồng thời an toàn cho trẻ thiếu men G6PD.</li>
+                <li><strong>Không đường tinh luyện &amp; Không chất bảo quản nhân tạo:</strong> Bảo vệ men răng và hệ tiêu hóa non nớt.</li>
             </ul>
             <p>Nguồn đạm phân lập từ đậu Hà Lan kết hợp hạt diêm mạch cung cấp đầy đủ 9 axit amin thiết yếu giúp bé phát triển thể chất vững vàng mà không gây đầy hơi, nôn trớ.</p>
         `
@@ -771,42 +775,172 @@ const DEFAULT_EDITORIAL_POSTS = [
     {
         id: 'choline-omega3-phat-trien-nhan-thuc',
         title: 'Sự kết hợp giữa Choline, Omega-3 thực vật và 22 vi chất trong giai đoạn vàng 1–6 tuổi',
-        category: 'Phát triển toàn diện',
+        category: 'Trí não & Chiều cao',
         readTime: '5 phút đọc',
-        publishedAt: '2026-10-08',
+        publishedAt: '2026-10-15',
+        featured: false,
         status: 'published',
         author: 'Chuyên gia Dinh dưỡng Miwako',
         image: 'assets/images/gallery/miwako-a/miwako-a-07.webp',
-        excerpt: 'Giai đoạn 1–6 tuổi là thời kỳ não bộ trẻ hoàn thiện mạnh mẽ nhất. Tìm hiểu cách Miwako A+ cung cấp 22 vitamin, khoáng chất cùng Choline và ALA từ hạt lanh.',
+        excerpt: 'Giai đoạn 1–6 tuổi là thời kỳ não bộ trẻ hoàn thiện tới 80–90% cấu trúc. Tìm hiểu cách Miwako A+ cung cấp 22 vitamin, khoáng chất cùng Choline và ALA từ hạt lanh.',
         content: `
             <p>Ở giai đoạn từ 1 đến 6 tuổi, nhu cầu vi chất của trẻ tăng cao để đáp ứng tốc độ phát triển vượt trội về chiều cao, thị giác và nhận thức.</p>
             <h3>Điểm sáng dinh dưỡng trong Miwako A+</h3>
-            <p><strong>Miwako A+</strong> bổ sung hệ 22 vitamin và khoáng chất thiết yếu cùng Choline, Selen và chất xơ hòa tan FOS giúp cân bằng hệ vi sinh đường ruột, tăng cường đề kháng tự nhiên và phát triển tư duy.</p>
+            <p><strong>Miwako A+</strong> bổ sung hệ 22 vitamin và khoáng chất thiết yếu (Canxi, Vitamin D3, Sắt, Kẽm, Selen, Vitamin nhóm B, A, C, E...) cùng <strong>Choline</strong> và <strong>Omega-3 thực vật (ALA từ hạt lanh)</strong> giúp hoàn thiện màng tế bào thần kinh, tăng cường thị lực và khả năng ghi nhớ.</p>
+        `
+    },
+    {
+        id: 'sieu-hat-quinoa-va-hat-ke-huu-co',
+        title: 'Hạt Diêm Mạch (Quinoa) & Hạt Kê Hữu Cơ: Bộ đôi "siêu hạt" cung cấp đủ 9 axit amin thiết yếu',
+        category: 'Dinh dưỡng sữa hạt',
+        readTime: '5 phút đọc',
+        publishedAt: '2026-10-12',
+        featured: false,
+        status: 'published',
+        author: 'Chuyên gia Dinh dưỡng Miwako',
+        image: 'assets/images/gallery/miwako-a/miwako-a-04.webp',
+        excerpt: 'Khám phá lý do Tổ chức Lương thực và Nông nghiệp Liên Hợp Quốc (FAO) vinh danh Hạt Diêm Mạch là siêu thực phẩm vàng cho sự phát triển thể chất của trẻ nhỏ.',
+        content: `
+            <p>Khác với các loại ngũ cốc thông thường vốn thiếu hụt Lysine hoặc Methionine, <strong>Hạt Diêm Mạch hữu cơ (Organic Quinoa)</strong> là nguồn đạm thực vật hoàn chỉnh hiếm hoi chứa đủ 9 axit amin thiết yếu.</p>
+            <h3>Sự kết hợp hoàn hảo cùng Hạt Kê Vàng (Organic Millet)</h3>
+            <p>Hạt kê vàng có tính kiềm tự nhiên, giàu Lecithin và khoáng chất, giúp làm dịu niêm mạc dạ dày và hỗ trợ quá trình chuyển hóa năng lượng diễn ra êm ái, giúp bé hấp thu tối đa mà không bị nóng trong.</p>
+        `
+    },
+    {
+        id: 'chat-xo-fos-va-he-mien-dich-duong-ruot',
+        title: 'Chất xơ hòa tan FOS (Prebiotic) và vai trò bảo vệ 70% hệ miễn dịch đường ruột của trẻ',
+        category: 'Sức khỏe & Tiêu hóa',
+        readTime: '4 phút đọc',
+        publishedAt: '2026-10-09',
+        featured: false,
+        status: 'published',
+        author: 'Ban Nghiên cứu Dale & Cecil',
+        image: 'assets/images/gallery/miwako/miwako-13.webp',
+        excerpt: 'Hơn 70% tế bào miễn dịch của trẻ nằm tại đường ruột. Bổ sung chất xơ hòa tan FOS mỗi ngày giúp nuôi dưỡng hệ lợi khuẩn và đẩy lùi tình trạng táo bón.',
+        content: `
+            <p>Hệ vi sinh đường ruột cân bằng là chìa khóa để trẻ hấp thu tốt và ít ốm vặt. Chất xơ hòa tan <strong>FOS (Fructo-Oligosaccharides)</strong> trong <strong>Miwako</strong> và <strong>Miwako A+</strong> hoạt động như một Prebiotic tự nhiên.</p>
+            <h3>Cơ chế tác động kép của FOS</h3>
+            <ul>
+                <li>Làm thức ăn nuôi dưỡng lợi khuẩn <em>Bifidobacteria</em> và <em>Lactobacillus</em> sinh sôi mạnh mẽ.</li>
+                <li>Giữ nước làm mềm khuôn phân tự nhiên, đồng thời tạo môi trường pH thuận lợi để tăng khả năng hấp thu Canxi và Magie tại ruột già.</li>
+            </ul>
+        `
+    },
+    {
+        id: 'dam-dau-ha-lan-pea-protein-cho-be',
+        title: 'Vì sao Đạm Đậu Hà Lan phân lập (Pea Protein) là nguồn đạm thực vật lý tưởng cho trẻ nhỏ?',
+        category: 'Dinh dưỡng sữa hạt',
+        readTime: '5 phút đọc',
+        publishedAt: '2026-10-06',
+        featured: false,
+        status: 'published',
+        author: 'Chuyên gia Dinh dưỡng Miwako',
+        image: 'assets/images/gallery/miwako/miwako-21.webp',
+        excerpt: 'Đạm đậu Hà Lan phân lập sở hữu tỷ lệ tiêu hóa lên tới hơn 90%, giàu BCAA và Arginine giúp phát triển hệ cơ xương mà không gây đầy hơi hay dị ứng.',
+        content: `
+            <p>Đạm Đậu Hà Lan phân lập (<strong>Pea Protein Isolates</strong>) được chiết xuất từ hạt đậu Hà Lan vàng không biến đổi gen thông qua quy trình tách lọc tự nhiên, giữ lại hàm lượng protein tinh khiết cao và loại bỏ các oligosaccharide gây đầy bụng.</p>
+            <p>Đây là nguồn đạm giàu <strong>Arginine</strong> (hỗ trợ giải phóng hormone tăng trưởng) và <strong>Lysine</strong> (hỗ trợ hấp thu Canxi và kích thích cảm giác thèm ăn tự nhiên ở trẻ).</p>
+        `
+    },
+    {
+        id: 'giac-ngu-sau-va-chieu-cao-ngon-ngu',
+        title: 'Giấc ngủ sâu ban đêm ảnh hưởng thế nào đến tăng trưởng chiều cao và ngôn ngữ của bé?',
+        category: 'Trí não & Chiều cao',
+        readTime: '5 phút đọc',
+        publishedAt: '2026-10-04',
+        featured: false,
+        status: 'published',
+        author: 'Chuyên gia Dinh dưỡng Miwako',
+        image: 'assets/images/gallery/miwako/miwako-18.webp',
+        excerpt: 'Khoảng thời gian từ 22h đêm đến 2h sáng là lúc hormone tăng trưởng (GH) tiết ra mạnh nhất nếu bé đạt trạng thái ngủ sâu giấc.',
+        content: `
+            <p>Nghiên cứu nhi khoa chỉ ra rằng hormone tăng trưởng chiều cao (Growth Hormone) được tuyến yên tiết ra nhiều gấp 3 lần trong giai đoạn ngủ sâu ban đêm so với khi thức.</p>
+            <p>Một ly <strong>Miwako</strong> hoặc <strong>Miwako A+</strong> ấm (40–45°C) trước giờ đi ngủ khoảng 60 phút cung cấp nguồn <strong>GABA tự nhiên từ gạo lứt nảy mầm</strong> cùng Canxi thực vật, giúp bé thư giãn, dễ đi vào giấc ngủ sâu và phát triển chiều cao tối ưu.</p>
+        `
+    },
+    {
+        id: 'cham-soc-tre-tieu-hoa-nhay-cam',
+        title: 'Cách nhận biết và chăm sóc trẻ có hệ tiêu hóa nhạy cảm, hay đầy bụng hoặc kém hấp thu',
+        category: 'Sức khỏe & Tiêu hóa',
+        readTime: '6 phút đọc',
+        publishedAt: '2026-10-02',
+        featured: false,
+        status: 'published',
+        author: 'Cộng đồng Mẹ Thông Thái Miwako',
+        image: 'assets/images/gallery/miwako/miwako-06.webp',
+        excerpt: 'Hướng dẫn cha mẹ nguyên tắc chuyển đổi sữa hạt êm ái và cách theo dõi biểu hiện tiêu hóa của con trong 7–14 ngày đầu tiên.',
+        content: `
+            <p>Với những em bé có hệ tiêu hóa nhạy cảm, việc lựa chọn thực phẩm bổ sung không chứa đạm bò, không Lactose và không Gluten giúp giảm tải đáng kể cho đường ruột.</p>
+            <h3>Nguyên tắc pha và làm quen cho bé</h3>
+            <p>Ba/Mẹ nên bắt đầu với lượng nhỏ trong 2–3 ngày đầu để vị giác và hệ enzyme của bé làm quen với hương vị thanh nhẹ của hạt hữu cơ, đồng thời luôn pha với nước ấm 40–45°C để bảo toàn dưỡng chất.</p>
         `
     },
     {
         id: 'bua-phu-sua-hat-cung-me',
-        title: 'Gợi ý thực đơn bữa phụ thơm ngon cùng dinh dưỡng hạt hữu cơ Miwako cho bé biếng ăn',
-        category: 'Thực đơn cùng Mẹ',
+        title: 'Gợi ý 5 công thức bữa phụ thơm ngon cùng dinh dưỡng hạt hữu cơ Miwako cho bé biếng ăn',
+        category: 'Thực đơn & Mẹo cùng Mẹ',
         readTime: '4 phút đọc',
-        publishedAt: '2026-10-02',
+        publishedAt: '2026-09-28',
+        featured: false,
         status: 'published',
         author: 'Cộng đồng Mẹ Thông Thái Miwako',
-        image: 'assets/images/gallery/miwako/miwako-18.webp',
-        excerpt: 'Hương vị thanh mát tự nhiên từ bột vani nguyên chất và các loại hạt hữu cơ giúp bé dễ dàng hợp tác trong từng cữ uống mỗi ngày.',
+        image: 'assets/images/gallery/miwako/miwako-17.webp',
+        excerpt: 'Biến tấu bữa phụ của con với sinh tố bơ Miwako, bánh pancake hạt hữu cơ hay cháo yến mạch sữa hạt thơm lừng, giàu năng lượng.',
         content: `
-            <p>Nhờ vị ngọt thanh tự nhiên từ các loại hạt hữu cơ nảy mầm và hương vani dịu nhẹ, mẹ có thể pha <strong>Miwako</strong> cùng nước ấm 40–45°C hoặc kết hợp làm sinh tố bơ, chuối, yến mạch cho bữa phụ của bé thêm phong phú.</p>
+            <p>Nhờ vị ngọt thanh tự nhiên từ các loại hạt hữu cơ nảy mầm và hương vani dịu nhẹ, mẹ có thể sáng tạo nhiều món bữa phụ bổ dưỡng:</p>
+            <ul>
+                <li><strong>1. Sinh tố Bơ – Chuối – Miwako:</strong> Xay nhuyễn 1/4 quả bơ sáp, 1/2 quả chuối chín cùng 120ml Miwako đã pha ấm.</li>
+                <li><strong>2. Pudding Hạt Chia – Xoài – Miwako A+:</strong> Ngâm hạt chia trong Miwako A+ ấm 15 phút, thêm xoài chín cắt hạt lựu.</li>
+                <li><strong>3. Súp Bí Đỏ Sữa Hạt:</strong> Bí đỏ hấp chín nghiền mịn hòa cùng 2 muỗng bột Miwako tạo độ sánh béo tự nhiên không cần kem tươi động vật.</li>
+            </ul>
         `
     }
 ];
 
 window.MiwakoDB = {
-    getPublishedPosts() {
+    getPosts() {
         try {
-            const raw = localStorage.getItem('miwako_editorial_posts_v3');
-            if (raw) return JSON.parse(raw).filter(p => p.status === 'published');
+            const raw = localStorage.getItem('miwako_editorial_posts_v4');
+            if (raw) {
+                const parsed = JSON.parse(raw);
+                if (Array.isArray(parsed) && parsed.length) return parsed;
+            }
         } catch (e) {}
+        localStorage.setItem('miwako_editorial_posts_v4', JSON.stringify(DEFAULT_EDITORIAL_POSTS));
         return DEFAULT_EDITORIAL_POSTS;
+    },
+    getPublishedPosts() {
+        return this.getPosts().filter(p => p.status === 'published');
+    },
+    savePost(postData) {
+        const posts = this.getPosts();
+        const id = postData.id || ('post-' + Date.now());
+        const idx = posts.findIndex(p => p.id === id);
+        const normalized = {
+            id,
+            title: (postData.title || '').trim(),
+            category: postData.category || 'Dinh dưỡng sữa hạt',
+            readTime: postData.readTime || '5 phút đọc',
+            publishedAt: postData.publishedAt || new Date().toISOString().split('T')[0],
+            featured: Boolean(postData.featured),
+            status: postData.status || 'published',
+            author: postData.author || 'Chuyên gia Dinh dưỡng Miwako',
+            image: postData.image || 'assets/images/gallery/miwako/miwako-16.webp',
+            excerpt: (postData.excerpt || '').trim(),
+            content: postData.content || `<p>${(postData.excerpt || '').trim()}</p>`
+        };
+        if (idx >= 0) {
+            posts[idx] = { ...posts[idx], ...normalized };
+        } else {
+            posts.unshift(normalized);
+        }
+        localStorage.setItem('miwako_editorial_posts_v4', JSON.stringify(posts));
+        return normalized;
+    },
+    deletePost(id) {
+        const posts = this.getPosts().filter(p => p.id !== id);
+        localStorage.setItem('miwako_editorial_posts_v4', JSON.stringify(posts));
+        return posts;
     },
     addLead(payload) {
         return window.miwakoDB.addBooking({

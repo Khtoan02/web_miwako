@@ -165,7 +165,8 @@
   function renderEditorialNutritionCards() {
     const homeMount = document.getElementById('home-nutrition-grid');
     const archiveMount = document.getElementById('nutrition-archive-grid');
-    if (!homeMount && !archiveMount) return;
+    const featuredMount = document.getElementById('nutrition-featured-mount');
+    if (!homeMount && !archiveMount && !featuredMount) return;
     if (!window.MiwakoDB) return;
 
     const prefix = getPrefix();
@@ -178,18 +179,21 @@
         : `#post-${post.id}`;
 
       return `
-        <article class="editorial-card reveal is-visible" id="post-${post.id}">
+        <article class="editorial-card reveal is-visible" id="post-${post.id}" data-post-cat="${post.category}">
           <a href="${targetHref}" class="editorial-card__media" data-post-id="${post.id}">
             <img src="${imgUrl}" alt="${post.title}" width="640" height="400" loading="lazy" decoding="async">
           </a>
           <div class="editorial-card__body">
-            <span class="editorial-card__tag">${post.category}</span>
+            <div style="display:flex; align-items:center; justify-content:space-between; gap:8px; margin-bottom:10px;">
+              <span class="editorial-card__tag" style="margin-bottom:0;">${post.category}</span>
+              <span class="caption" style="color:var(--color-text-muted);">${post.readTime || '5 phút đọc'}</span>
+            </div>
             <h3 class="editorial-card__title">
               <a href="${targetHref}" data-post-id="${post.id}">${post.title}</a>
             </h3>
             <p class="editorial-card__excerpt">${post.excerpt}</p>
             <a href="${targetHref}" class="editorial-card__link" data-post-id="${post.id}">
-              Khám phá cùng Mẹ <span aria-hidden="true">→</span>
+              Đọc chi tiết bài viết <span aria-hidden="true">→</span>
             </a>
           </div>
         </article>
@@ -200,53 +204,163 @@
       homeMount.innerHTML = posts.slice(0, 3).map(buildCardHTML).join('');
     }
 
+    if (featuredMount && posts.length) {
+      const featured = posts.find((p) => p.featured) || posts[0];
+      const fImg = resolveImagePath(featured.image);
+      featuredMount.innerHTML = `
+        <div class="art-bezel reveal is-visible" style="margin-bottom:40px;">
+          <div class="art-bezel__inner" style="background:var(--grad-warm-embrace); padding:clamp(22px, 3.5vw, 38px);">
+            <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(290px, 1fr)); gap:clamp(24px, 3.5vw, 44px); align-items:center;">
+              <a href="#post-${featured.id}" data-post-id="${featured.id}" style="border-radius:24px; overflow:hidden; display:block; box-shadow:0 16px 36px -10px rgba(37,61,73,0.14);">
+                <img src="${fImg}" alt="${featured.title}" width="720" height="480" decoding="async" style="width:100%; aspect-ratio:16/10; object-fit:cover;">
+              </a>
+              <div>
+                <div style="display:flex; flex-wrap:wrap; align-items:center; gap:10px; margin-bottom:12px;">
+                  <span class="eyebrow eyebrow--yellow" style="margin-bottom:0;">★ Bài Viết Tâm Điểm</span>
+                  <span class="eyebrow eyebrow--green" style="margin-bottom:0;">${featured.category}</span>
+                </div>
+                <h2 style="font-size:clamp(1.45rem, 1.2rem + 1vw, 2.05rem); margin-bottom:12px;">
+                  <a href="#post-${featured.id}" data-post-id="${featured.id}">${featured.title}</a>
+                </h2>
+                <p style="color:var(--color-text-secondary); margin-bottom:18px; line-height:1.68;">
+                  ${featured.excerpt}
+                </p>
+                <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:14px;">
+                  <span class="caption" style="color:var(--color-text-muted);">${featured.author} • ${featured.readTime}</span>
+                  <button type="button" class="btn btn--primary" data-post-id="${featured.id}">
+                    <span>Đọc bài viết tâm điểm</span>
+                    <span class="btn__icon-circle" aria-hidden="true">→</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
     if (archiveMount) {
-      archiveMount.innerHTML = posts.map(buildCardHTML).join('');
-      archiveMount.addEventListener('click', function (e) {
+      let activeCat = 'all';
+      let searchQuery = '';
+
+      function renderFilteredArchive() {
+        const q = searchQuery.trim().toLowerCase();
+        const filtered = posts.filter((p) => {
+          const matchCat = activeCat === 'all' || p.category === activeCat;
+          const matchQ =
+            !q ||
+            p.title.toLowerCase().includes(q) ||
+            p.excerpt.toLowerCase().includes(q) ||
+            p.category.toLowerCase().includes(q);
+          return matchCat && matchQ;
+        });
+
+        if (!filtered.length) {
+          archiveMount.innerHTML = `
+            <div style="grid-column:1/-1; text-align:center; padding:48px 24px; background:rgba(255,255,255,0.8); border-radius:28px;">
+              <h3>Không tìm thấy bài viết phù hợp</h3>
+              <p style="color:var(--color-text-secondary); margin-top:6px;">Ba/Mẹ hãy thử từ khóa khác hoặc chọn "Tất cả bài viết".</p>
+            </div>
+          `;
+          return;
+        }
+        archiveMount.innerHTML = filtered.map(buildCardHTML).join('');
+      }
+
+      renderFilteredArchive();
+
+      const filterBtns = document.querySelectorAll('[data-nutrition-filter]');
+      filterBtns.forEach((btn) => {
+        btn.addEventListener('click', function () {
+          activeCat = btn.getAttribute('data-nutrition-filter') || 'all';
+          filterBtns.forEach((b) => b.classList.remove('is-active'));
+          btn.classList.add('is-active');
+          renderFilteredArchive();
+        });
+      });
+
+      const searchInput = document.getElementById('nutrition-search-input');
+      if (searchInput) {
+        searchInput.addEventListener('input', function () {
+          searchQuery = searchInput.value || '';
+          renderFilteredArchive();
+        });
+      }
+
+      document.addEventListener('click', function (e) {
         const trigger = e.target.closest('[data-post-id]');
         if (!trigger) return;
         const postId = trigger.getAttribute('data-post-id');
         const found = posts.find((p) => p.id === postId);
-        if (found) {
+        if (found && (archiveMount.contains(trigger) || (featuredMount && featuredMount.contains(trigger)))) {
           e.preventDefault();
           openArticleDetailModal(found);
         }
       });
+
+      // Open article automatically if URL hash matches #post-<id>
+      if (window.location.hash && window.location.hash.startsWith('#post-')) {
+        const targetId = window.location.hash.replace('#post-', '');
+        const matched = posts.find((p) => p.id === targetId);
+        if (matched) {
+          setTimeout(() => openArticleDetailModal(matched), 250);
+        }
+      }
     }
   }
 
   function openArticleDetailModal(post) {
-    let modal = document.getElementById('article-detail-modal');
-    if (!modal) {
-      modal = document.createElement('div');
-      modal.id = 'article-detail-modal';
-      modal.style.cssText = 'position:fixed;inset:0;z-index:200;background:rgba(37,61,73,0.68);backdrop-filter:blur(10px);display:flex;align-items:center;justify-content:center;padding:20px;';
-      document.body.appendChild(modal);
+    let dialog = document.getElementById('article-detail-dialog');
+    if (!dialog) {
+      dialog = document.createElement('dialog');
+      dialog.id = 'article-detail-dialog';
+      dialog.setAttribute('closedby', 'any');
+      dialog.setAttribute('aria-labelledby', 'article-dialog-title');
+      dialog.style.cssText = 'border:none;border-radius:32px;max-width:780px;width:calc(100% - 32px);max-height:88vh;overflow-y:auto;padding:0;margin:auto;background:#FFFFFF;box-shadow:0 28px 72px rgba(37,61,73,0.28);';
+      document.body.appendChild(dialog);
+
+      // Fallback for browsers without closedby support per Modern Web Guidance (light-dismiss-a-dialog)
+      if (!('closedBy' in HTMLDialogElement.prototype)) {
+        dialog.addEventListener('click', (event) => {
+          if (event.target !== dialog) return;
+          const rect = dialog.getBoundingClientRect();
+          const isDialogContent =
+            rect.top <= event.clientY &&
+            event.clientY <= rect.top + rect.height &&
+            rect.left <= event.clientX &&
+            event.clientX <= rect.left + rect.width;
+          if (isDialogContent) return;
+          dialog.close();
+        });
+      }
     }
 
     const imgUrl = resolveImagePath(post.image);
-    modal.innerHTML = `
-      <div style="background:#FFFFFF;border-radius:32px;max-width:760px;width:100%;max-height:88vh;overflow-y:auto;padding:32px;position:relative;box-shadow:0 24px 64px rgba(37,61,73,0.22);">
-        <button type="button" id="close-article-modal" aria-label="Đóng bài viết" style="position:sticky;top:0;float:right;width:40px;height:40px;border-radius:999px;border:1px solid rgba(37,61,73,0.12);background:#F5F9F4;cursor:pointer;font-weight:800;">✕</button>
+    dialog.innerHTML = `
+      <div style="padding:clamp(22px, 4vw, 36px);">
+        <form method="dialog" style="position:sticky;top:0;float:right;z-index:2;">
+          <button type="submit" aria-label="Đóng bài viết" style="width:40px;height:40px;border-radius:999px;border:1px solid rgba(37,61,73,0.12);background:#F5F9F4;cursor:pointer;font-weight:800;">✕</button>
+        </form>
         <span class="eyebrow eyebrow--green">${post.category}</span>
-        <h2 style="margin-bottom:12px;">${post.title}</h2>
-        <p class="caption" style="margin-bottom:20px;">${post.author} • ${post.readTime}</p>
+        <h2 id="article-dialog-title" style="margin-bottom:10px; padding-right:48px;">${post.title}</h2>
+        <p class="caption" style="margin-bottom:20px; color:var(--color-text-muted);">${post.author} • ${post.readTime} • Cập nhật: ${post.publishedAt}</p>
         <div style="aspect-ratio:16/9;border-radius:22px;overflow:hidden;margin-bottom:24px;background:#EBF5FB;">
           <img src="${imgUrl}" alt="${post.title}" style="width:100%;height:100%;object-fit:cover;">
         </div>
-        <div style="color:#253D49;line-height:1.75;font-size:1.05rem;">
+        <div style="color:#253D49;line-height:1.78;font-size:1.05rem;">
           ${post.content}
+        </div>
+        <div style="margin-top:28px; padding-top:20px; border-top:1px solid rgba(37,61,73,0.08); display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:14px;">
+          <span class="caption">Cần tư vấn thêm về chế độ dinh dưỡng cho bé?</span>
+          <a href="${getPrefix()}dat-lich/index.html" class="btn btn--sunny">
+            <span>Nhận tư vấn 1:1 cùng Chuyên gia</span>
+            <span class="btn__icon-circle" aria-hidden="true">↗</span>
+          </a>
         </div>
       </div>
     `;
-    modal.style.display = 'flex';
 
-    modal.querySelector('#close-article-modal').addEventListener('click', function () {
-      modal.style.display = 'none';
-    });
-    modal.addEventListener('click', function (e) {
-      if (e.target === modal) modal.style.display = 'none';
-    });
+    dialog.showModal();
   }
 
   function initLeadForms() {

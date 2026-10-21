@@ -2033,6 +2033,12 @@ details.glossary-disclosure[open] .glossary-disclosure__icon {
   }
 }
 
+dialog::backdrop {
+  background-color: rgba(24, 41, 50, 0.65);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+}
+
 /* ==========================================================================
    15. MOTION & ACCESSIBILITY (PREFERS-REDUCED-MOTION)
    ========================================================================== */

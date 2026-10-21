@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Góc Cha Mẹ &amp; Cẩm Nang Dinh Dưỡng Sữa Hạt Hữu Cơ | MIWAKO Việt Nam</title>
-  <meta name="description" content="Cẩm nang khoa học về dinh dưỡng thực vật hữu cơ, hạt nảy mầm giàu GABA, Choline, Omega-3 và thực đơn sữa hạt cho trẻ dị ứng đạm bò hoặc bất dung nạp Lactose.">
+  <title>Chuyên Mục Dinh Dưỡng, Sức Khỏe &amp; Góc Cha Mẹ | MIWAKO Việt Nam</title>
+  <meta name="description" content="Tổng hợp các bài viết chuyên sâu về dinh dưỡng sữa hạt hữu cơ, sức khỏe tiêu hóa, dị ứng đạm bò (CMPA), phát triển trí não chiều cao và thực đơn bữa phụ cho bé.">
   <link rel="icon" type="image/webp" href="../assets/images/logos/logo-miwako.webp">
   <link rel="stylesheet" href="../assets/css/style.css">
 </head>
@@ -16,19 +16,21 @@
     <section class="hero" aria-labelledby="nutrition-page-title">
       <div class="container hero__grid">
         <div class="hero__content reveal is-visible">
-          <span class="eyebrow eyebrow--green">Góc Cha Mẹ Thông Thái</span>
-          <h1 id="nutrition-page-title" class="hero__title">Cẩm Nang Nuôi Con Bằng <span class="hero__title-highlight">Dinh Dưỡng Sữa Hạt</span></h1>
+          <span class="eyebrow eyebrow--green">Tuyến Nội Dung Dinh Dưỡng &amp; Sức Khỏe</span>
+          <h1 id="nutrition-page-title" class="hero__title">
+            Cẩm Nang <span class="hero__title-highlight">Dinh Dưỡng &amp; Sức Khỏe</span> Cho Bé Yêu
+          </h1>
           <p class="hero__desc">
-            Cùng chuyên gia dinh dưỡng <strong>Miwako Việt Nam</strong> khám phá lợi ích của hạt hữu cơ nảy mầm giàu GABA, giải pháp cho trẻ dị ứng đạm bò (CMPA) và các công thức bữa phụ thơm ngon mỗi ngày.
+            Nơi tổng hợp kiến thức khoa học nền tảng về dinh dưỡng sữa hạt hữu cơ, chăm sóc tiêu hóa, giải pháp cho trẻ dị ứng đạm bò (CMPA), phát triển trí não – chiều cao và thực đơn bữa phụ hàng ngày.
           </p>
           <div class="hero__actions">
-            <a href="#nutrition-archive-grid" class="btn btn--primary">
-              <span>Đọc cẩm nang ngay</span>
+            <a href="#chuyen-muc-bai-viet" class="btn btn--primary">
+              <span>Khám phá bài viết</span>
               <span class="btn__icon-circle" aria-hidden="true">↓</span>
             </a>
-            <a href="../dat-lich/index.html" class="btn btn--sunny">
-              <span>Hỏi chuyên gia 1:1</span>
-              <span class="btn__icon-circle" aria-hidden="true">↗</span>
+            <a href="../thuat-ngu/index.html" class="btn btn--sunny">
+              <span>Từ điển Thuật ngữ</span>
+              <span class="btn__icon-circle" aria-hidden="true">→</span>
             </a>
           </div>
         </div>
@@ -51,47 +53,75 @@
       </div>
     </section>
 
-    <!-- EDITORIAL NUTRITION ARTICLES GRID -->
-    <section class="section section--white">
+    <!-- FEATURED SPOTLIGHT + SEARCH & CATEGORY FILTER + ARTICLE ARCHIVE -->
+    <section id="chuyen-muc-bai-viet" class="section section--white" aria-labelledby="archive-heading">
       <div class="container">
+        <!-- Featured Spotlight Mount -->
+        <div id="nutrition-featured-mount"></div>
+
         <div class="section-header section-header--center reveal">
-          <span class="eyebrow eyebrow--sky">Bài Viết Chuyên Sâu</span>
-          <h2>Kiến Thức Dinh Dưỡng Dành Cho Ba Mẹ</h2>
-          <p class="text-body-lg">Chạm vào bài viết bất kỳ để đọc toàn bộ nội dung chi tiết từ chuyên gia Miwako.</p>
+          <span class="eyebrow eyebrow--sky">Thư Viện Kiến Thức Cha Mẹ</span>
+          <h2 id="archive-heading">Danh Sách Bài Viết Dinh Dưỡng &amp; Sức Khỏe</h2>
+          <p class="text-body-lg">
+            Chọn chủ đề quan tâm hoặc nhập từ khóa để tìm nhanh bài viết phù hợp với độ tuổi và thể trạng của bé.
+          </p>
         </div>
 
+        <!-- Search Input -->
+        <div class="glossary-search-bar reveal">
+          <svg class="glossary-search-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+          <input
+            type="search"
+            id="nutrition-search-input"
+            class="glossary-search-input"
+            placeholder="Tìm bài viết: GABA, ngủ ngon, dị ứng đạm bò, chiều cao, bữa phụ..."
+            aria-label="Tìm kiếm bài viết dinh dưỡng và sức khỏe"
+          >
+        </div>
+
+        <!-- Category Tabs -->
+        <div class="lookbook-filters reveal" role="tablist" aria-label="Bộ lọc chuyên mục bài viết">
+          <button type="button" class="lookbook-filter-btn is-active" data-nutrition-filter="all">Tất cả bài viết</button>
+          <button type="button" class="lookbook-filter-btn" data-nutrition-filter="Dinh dưỡng sữa hạt">🌱 Dinh dưỡng sữa hạt</button>
+          <button type="button" class="lookbook-filter-btn" data-nutrition-filter="Sức khỏe & Tiêu hóa">🛡️ Sức khỏe &amp; Tiêu hóa</button>
+          <button type="button" class="lookbook-filter-btn" data-nutrition-filter="Trí não & Chiều cao">🧠 Trí não &amp; Chiều cao</button>
+          <button type="button" class="lookbook-filter-btn" data-nutrition-filter="Thực đơn & Mẹo cùng Mẹ">🥣 Thực đơn &amp; Mẹo cùng Mẹ</button>
+        </div>
+
+        <!-- Editorial Grid -->
         <div id="nutrition-archive-grid" class="editorial-grid"></div>
       </div>
     </section>
 
-    <!-- VISUAL GALLERY STRIP FOR PARENTS -->
+    <!-- QUICK KNOWLEDGE LINKS: CERTIFICATIONS & GLOSSARY -->
     <section class="section section--natural">
       <div class="container">
-        <div class="section-header section-header--center reveal">
-          <span class="eyebrow eyebrow--yellow">Khoảnh Khắc Dinh Dưỡng</span>
-          <h2>Mỗi Ngày Cùng Con Đều Là Một Niềm Vui</h2>
-        </div>
+        <div class="authenticity-grid">
+          <div class="authenticity-card reveal" style="background:var(--grad-sky-world);">
+            <span class="eyebrow eyebrow--sky">Hiểu Sâu Về Nhãn Sản Phẩm</span>
+            <h3 style="font-size:1.45rem; margin-bottom:10px;">Giải Mã Chứng Nhận Quốc Tế &amp; 6 Biểu Tượng</h3>
+            <p style="color:var(--color-text-secondary); margin-bottom:20px;">
+              Tìm hiểu ý nghĩa của chứng nhận <strong>USDA Organic</strong>, <strong>GMP</strong>, giải thưởng <strong>Asia Pacific Super Health Brand</strong> và bộ 6 biểu tượng an toàn trên vỏ lon Miwako.
+            </p>
+            <a href="../chung-nhan/index.html" class="btn btn--primary">
+              <span>Xem trang Chứng nhận &amp; Biểu tượng</span>
+              <span class="btn__icon-circle" aria-hidden="true">→</span>
+            </a>
+          </div>
 
-        <div class="macro-grain-grid reveal" style="grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));">
-          <div class="art-bezel" data-lightbox-src="../assets/images/gallery/miwako/miwako-16.webp" data-lightbox-title="Cữ sữa hạt buổi sáng tràn ngập yêu thương của mẹ và bé" data-lightbox-tag="Khoảnh Khắc Cùng Con" style="cursor:pointer;">
-            <div class="art-bezel__inner">
-              <img src="../assets/images/gallery/miwako/miwako-16.webp" alt="Mẹ và bé gái" loading="lazy" style="aspect-ratio:4/3; object-fit:cover;">
-            </div>
-          </div>
-          <div class="art-bezel" data-lightbox-src="../assets/images/gallery/miwako/miwako-05.webp" data-lightbox-title="Dòng sữa hạt sánh mịn, thanh ngọt tự nhiên" data-lightbox-tag="Thuần Khiết Tự Nhiên" style="cursor:pointer;">
-            <div class="art-bezel__inner">
-              <img src="../assets/images/gallery/miwako/miwako-05.webp" alt="Rót sữa hạt" loading="lazy" style="aspect-ratio:4/3; object-fit:cover;">
-            </div>
-          </div>
-          <div class="art-bezel" data-lightbox-src="../assets/images/gallery/miwako-a/miwako-a-07.webp" data-lightbox-title="Tinh hoa hạt hữu cơ cho trí não A+" data-lightbox-tag="Miwako A+" style="cursor:pointer;">
-            <div class="art-bezel__inner">
-              <img src="../assets/images/gallery/miwako-a/miwako-a-07.webp" alt="Hạt hữu cơ A+" loading="lazy" style="aspect-ratio:4/3; object-fit:cover;">
-            </div>
-          </div>
-          <div class="art-bezel" data-lightbox-src="../assets/images/gallery/miwako/miwako-17.webp" data-lightbox-title="Bữa ăn gia đình đầm ấm cùng Miwako" data-lightbox-tag="Gia Đình Miwako" style="cursor:pointer;">
-            <div class="art-bezel__inner">
-              <img src="../assets/images/gallery/miwako/miwako-17.webp" alt="Gia đình ăn sáng" loading="lazy" style="aspect-ratio:4/3; object-fit:cover;">
-            </div>
+          <div class="authenticity-card reveal" style="background:var(--grad-sunny-world);">
+            <span class="eyebrow eyebrow--yellow">Tra Cứu Khoa Học</span>
+            <h3 style="font-size:1.45rem; margin-bottom:10px;">Từ Điển Thuật Ngữ Dinh Dưỡng &amp; Dị Ứng</h3>
+            <p style="color:var(--color-text-secondary); margin-bottom:20px;">
+              Tra cứu nhanh các thuật ngữ <strong>GABA</strong>, <strong>Choline</strong>, <strong>ALA Omega-3</strong>, <strong>FOS</strong>, <strong>CMPA</strong>, <strong>Lactose</strong> và <strong>G6PD</strong> dành cho phụ huynh.
+            </p>
+            <a href="../thuat-ngu/index.html" class="btn btn--sunny">
+              <span>Mở Từ điển Thuật ngữ</span>
+              <span class="btn__icon-circle" aria-hidden="true">→</span>
+            </a>
           </div>
         </div>
       </div>
