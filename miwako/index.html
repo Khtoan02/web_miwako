@@ -1,375 +1,302 @@
 <!DOCTYPE html>
-<html lang="vi" class="scroll-smooth">
+<html lang="vi">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Thực Phẩm Bổ Sung MIWAKO | Dinh Dưỡng Thực Vật Hữu Cơ Tự Nhiên</title>
-    <meta name="description" content="Thực phẩm bổ sung Miwako từ hạt Diêm Mạch (Quinoa), hạt Kê và Gạo lứt nảy mầm hữu cơ. Giải pháp dinh dưỡng thực vật lành tính cho trẻ từ 1 tuổi và cả gia đình.">
-    <meta property="og:title" content="Thực Phẩm Bổ Sung MIWAKO | Dinh Dưỡng Thực Vật Hữu Cơ Tự Nhiên">
-    <meta property="og:description" content="Thực phẩm bổ sung Miwako — Không đạm sữa bò, Không Lactose, Không Đậu nành, Không Gluten. Nhập khẩu nguyên hộp từ Malaysia.">
-    <meta property="og:image" content="/assets/images/products/miwako-clean.png">
-    <link rel="icon" type="image/png" href="../favicon.png">
-    <link rel="apple-touch-icon" href="../apple-touch-icon.png">
-
-    <!-- Google Fonts: Nunito Sans -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,400;0,6..12,500;0,6..12,600;0,6..12,700;0,6..12,800;1,6..12,400&display=swap" rel="stylesheet">
-
-    <!-- Preload Studio Packshot -->
-    <link rel="preload" href="../assets/images/products/miwako.webp" as="image" type="image/webp">
-
-    <!-- Tailwind CSS -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    fontFamily: {
-                        sans: ['"Nunito Sans"', 'sans-serif']
-                    }
-                }
-            }
-        }
-    </script>
-    <link rel="stylesheet" href="../assets/css/style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Thực Phẩm Bổ Sung MIWAKO | Sữa Hạt Hữu Cơ Nảy Mầm Dịu Lành Cho Bé</title>
+  <meta name="description" content="Miwako — Dinh dưỡng từ hạt diêm mạch, hạt kê và gạo lứt nảy mầm hữu cơ giàu GABA. Vị thanh mát tự nhiên, không đạm bò, không Lactose, êm dịu cho hệ tiêu hóa của bé.">
+  <link rel="icon" type="image/webp" href="../assets/images/logos/logo-miwako.webp">
+  <link rel="stylesheet" href="../assets/css/style.css">
 </head>
-<body class="bg-[#F5F9F4] text-[#253D49] font-sans antialiased overflow-x-hidden">
+<body>
+  <div id="site-header-mount"></div>
 
-    <!-- 01. HEADER -->
-    <div id="global-header"></div>
+  <main>
+    <!-- PRODUCT HERO WITH INTERACTIVE 5-PHOTO STUDIO & LIFESTYLE SWITCHER -->
+    <section class="hero" aria-labelledby="miwako-title">
+      <div class="container hero__grid">
+        <div class="hero__content reveal is-visible">
+          <span class="eyebrow eyebrow--sky">Dành cho trẻ từ 12 tháng tuổi &amp; Cả gia đình</span>
+          <h1 id="miwako-title" class="hero__title">Thực Phẩm Bổ Sung <span class="hero__title-highlight">MIWAKO</span></h1>
+          <p class="hero__desc">
+            Dòng dinh dưỡng hạt nảy mầm hữu cơ thanh mát từ <strong>Hạt Diêm Mạch</strong>, <strong>Hạt Kê</strong>, <strong>Gạo Lứt Nảy Mầm giàu GABA</strong> và <strong>Đạm Đậu Hà Lan</strong> — nâng niu hệ tiêu hóa nhạy cảm và giấc ngủ tự nhiên của con.
+          </p>
 
-    <main>
-        <!-- ============================================================== -->
-        <!-- HERO SECTION: MIWAKO SKY BLUE STUDIO                           -->
-        <!-- ============================================================== -->
-        <section class="relative overflow-hidden bg-gradient-to-br from-[#D4ECFA] via-[#E8F5FC] to-[#F5F9F4] pt-10 pb-16 lg:py-20">
-            <svg class="absolute bottom-0 left-0 right-0 w-full h-24 sm:h-36 pointer-events-none" viewBox="0 0 1440 200" fill="none" preserveAspectRatio="none" aria-hidden="true">
-                <path d="M0 110C380 190 760 40 1140 115C1300 145 1390 155 1440 135V200H0V110Z" fill="#FDC671" fill-opacity="0.28"/>
-                <path d="M0 155C460 95 920 195 1440 125V200H0V155Z" fill="#F5F9F4"/>
-            </svg>
+          <div class="product-card__chips" style="margin-bottom:24px;">
+            <span class="product-card__chip">🌾 Giàu GABA tự nhiên</span>
+            <span class="product-card__chip">🌱 Đạm thực vật dễ tiêu</span>
+            <span class="product-card__chip">💧 Omega-3 Hạt Lanh</span>
+            <span class="product-card__chip">🍦 Hương Vani tự nhiên</span>
+          </div>
 
-            <div class="miwako-container relative z-10">
-                <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
-                    
-                    <!-- Left: Product Info -->
-                    <div class="lg:col-span-7 space-y-5">
-                        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/90 border border-[#83C3E8]/40 text-[13px] font-bold text-[#253D49]">
-                            <span class="w-2 h-2 rounded-full bg-[#83C3E8]"></span>
-                            <span>Dinh dưỡng nền tảng hằng ngày • Trẻ từ 1 tuổi &amp; Gia đình</span>
-                        </div>
+          <div class="hero__actions">
+            <a href="#tu-van-miwako" class="btn btn--primary">
+              <span>Nhận tư vấn cho bé</span>
+              <span class="btn__icon-circle" aria-hidden="true">↗</span>
+            </a>
+            <a href="https://drive.google.com/file/d/1uQc18biNd6Yfw6cq32k9QAtRF247rU5k/view" target="_blank" rel="noopener" class="btn btn--outline">
+              <span>📄 Bản tự công bố (PDF)</span>
+            </a>
+          </div>
 
-                        <h1 class="h1-hero">
-                            Thực phẩm bổ sung Miwako
-                        </h1>
+          <div class="hero__badge-strip">
+            <img src="../assets/images/badges/badge-usda-organic.webp" alt="USDA Organic" width="42" height="42">
+            <img src="../assets/images/badges/badge-no-dairy.webp" alt="Không đạm bò" width="42" height="42">
+            <img src="../assets/images/badges/badge-no-lactose.webp" alt="Không Lactose" width="42" height="42">
+            <img src="../assets/images/badges/badge-no-gluten.webp" alt="Không Gluten" width="42" height="42">
+            <img src="../assets/images/badges/badge-no-soy.webp" alt="Không đậu nành" width="42" height="42">
+            <span>Quy cách: Lon 700g &amp; 400g</span>
+          </div>
+        </div>
 
-                        <p class="text-[16px] lg:text-[18px] text-[#253D49]/85 leading-[1.65] max-w-2xl">
-                            Sự kết hợp hài hòa giữa <strong>Hạt Diêm Mạch (Quinoa) hữu cơ</strong>, <strong>Hạt Kê hữu cơ</strong>, <strong>Gạo lứt nảy mầm hữu cơ</strong> và <strong>Đạm đậu Hà Lan phân lập</strong>. Hương vani tự nhiên thanh nhẹ, giàu chất xơ hòa tan FOS và Omega 3-6-9, dễ tiêu hóa và thân thiện với cơ địa nhạy cảm.
-                        </p>
-
-                        <div class="grid grid-cols-2 sm:grid-cols-3 gap-3 pt-1 max-w-xl text-[13px] sm:text-[14px] font-bold text-[#253D49]">
-                            <div class="bg-white/85 rounded-[12px] px-3.5 py-2.5 border border-[#253D49]/8">✓ Không đạm sữa bò</div>
-                            <div class="bg-white/85 rounded-[12px] px-3.5 py-2.5 border border-[#253D49]/8">✓ Không Lactose</div>
-                            <div class="bg-white/85 rounded-[12px] px-3.5 py-2.5 border border-[#253D49]/8">✓ Không Đậu nành</div>
-                            <div class="bg-white/85 rounded-[12px] px-3.5 py-2.5 border border-[#253D49]/8">✓ Không Gluten</div>
-                            <div class="bg-white/85 rounded-[12px] px-3.5 py-2.5 border border-[#253D49]/8">✓ Không đường tinh luyện</div>
-                            <div class="bg-white/85 rounded-[12px] px-3.5 py-2.5 border border-[#253D49]/8">✓ Chuẩn USDA &amp; GMP</div>
-                        </div>
-
-                        <div class="pt-3 flex flex-wrap items-center gap-3.5">
-                            <a href="#bang-dinh-duong" class="btn-miwako-primary">
-                                <span>Xem bảng dinh dưỡng</span>
-                            </a>
-                            <a href="#tu-van-san-pham" class="btn-miwako-secondary">
-                                <span>Đăng ký tư vấn</span>
-                            </a>
-                        </div>
-
-                        <p class="text-[13px] text-[#253D49]/70 font-medium pt-1">
-                            Lưu ý: Thực phẩm bổ sung Miwako không thay thế sữa mẹ hoặc bữa ăn chính.
-                        </p>
-                    </div>
-
-                    <!-- Right: Clean Studio Packshot -->
-                    <div class="lg:col-span-5 flex justify-center">
-                        <div class="bg-white/75 backdrop-blur-sm rounded-[28px] p-8 sm:p-10 border border-white shadow-[0_20px_50px_-20px_rgba(37,61,73,0.12)] flex flex-col items-center">
-                            <img src="../assets/images/products/miwako.webp" alt="Thực phẩm bổ sung Miwako Lon 700g" width="460" height="480" fetchpriority="high" class="w-full max-w-[290px] h-auto object-contain">
-                            <div class="mt-4 text-center">
-                                <span class="inline-block px-3.5 py-1 rounded-full bg-[#EBF5FB] text-[#253D49] text-[13px] font-bold">
-                                    Quy cách: Lon thiếc 700g &amp; Hộp 400g
-                                </span>
-                            </div>
-                        </div>
-                    </div>
-
-                </div>
+        <!-- Interactive Studio + Visual Art Switcher -->
+        <div class="reveal is-visible" data-product-gallery>
+          <div class="product-gallery-stage">
+            <div class="product-gallery-stage__main">
+              <img
+                data-gallery-main
+                src="../assets/images/products/miwako.webp"
+                alt="Lon sản phẩm Miwako chính hãng"
+                width="920"
+                height="960"
+                fetchpriority="high"
+                decoding="async"
+                style="object-fit: contain;"
+              >
             </div>
-        </section>
-
-        <!-- ============================================================== -->
-        <!-- NGUỒN GỐC & CHỨNG NHẬN QUỐC TẾ                                 -->
-        <!-- ============================================================== -->
-        <section class="miwako-section bg-white border-b border-[#253D49]/8">
-            <div class="miwako-container">
-                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
-                    <div class="lg:col-span-6 space-y-5 reveal">
-                        <span class="inline-block px-3.5 py-1 rounded-full bg-[#EBF5FB] text-[#253D49] text-[13px] font-bold">
-                            Nguồn gốc &amp; Tiêu chuẩn chất lượng
-                        </span>
-                        <h2 class="h2-section">
-                            Nghiên cứu bởi Dale &amp; Cecil Malaysia
-                        </h2>
-                        <p class="text-[16px] text-[#253D49]/80 leading-[1.65]">
-                            Thực phẩm bổ sung <strong>Miwako</strong> được nghiên cứu bởi <strong>Dale &amp; Cecil Sdn. Bhd.</strong> và sản xuất trực tiếp tại nhà máy <strong>Omega Health Products (Malaysia)</strong> trên dây chuyền khép kín đạt tiêu chuẩn quốc tế GMP và HACCP.
-                        </p>
-
-                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
-                            <div class="rounded-[18px] p-5 bg-[#F5F9F4] border border-[#253D49]/8">
-                                <img src="../assets/images/logos/logo-dalececil.svg" alt="Dale & Cecil" loading="lazy" class="h-8 w-auto object-contain mb-3">
-                                <h3 class="text-[17px] font-bold text-[#253D49]">Dale &amp; Cecil (Malaysia)</h3>
-                                <p class="text-[14px] text-[#253D49]/75 mt-1">Đơn vị nghiên cứu và phát triển công thức dinh dưỡng thực vật hữu cơ.</p>
-                            </div>
-                            <div class="rounded-[18px] p-5 bg-[#F5F9F4] border border-[#253D49]/8">
-                                <img src="../assets/images/logos/logo-omega.webp" alt="Omega Health Products" loading="lazy" class="h-8 w-auto object-contain mb-3">
-                                <h3 class="text-[17px] font-bold text-[#253D49]">Omega Health Products</h3>
-                                <p class="text-[14px] text-[#253D49]/75 mt-1">Nhà máy sản xuất đạt chuẩn thực hành sản xuất tốt GMP &amp; an toàn HACCP.</p>
-                            </div>
-                        </div>
-
-                        <div class="pt-2 flex flex-wrap items-center gap-4">
-                            <a href="https://drive.google.com/file/d/1uQc18biNd6Yfw6cq32k9QAtRF247rU5k/view" target="_blank" rel="noopener" class="btn-miwako-secondary">
-                                <span>Xem Bản Công Bố Sản Phẩm (PDF) ↗</span>
-                            </a>
-                        </div>
-                    </div>
-
-                    <div class="lg:col-span-6 reveal">
-                        <div class="rounded-[24px] p-6 sm:p-8 bg-[#F5F9F4] border border-[#253D49]/8 space-y-6">
-                            <h3 class="h3-card">Hệ thống chứng nhận trên bao bì sản phẩm</h3>
-                            <img src="../assets/images/products/miwako-certifications.webp" alt="Chứng nhận quốc tế Miwako" loading="lazy" class="w-full h-auto object-contain bg-white rounded-[16px] p-4 border border-[#253D49]/8">
-                            <div class="grid grid-cols-2 sm:grid-cols-3 gap-3 text-[13px] font-semibold text-[#253D49]">
-                                <div class="bg-white rounded-[12px] p-3 border border-[#253D49]/6">• Thành phần hữu cơ USDA</div>
-                                <div class="bg-white rounded-[12px] p-3 border border-[#253D49]/6">• Nhà máy chuẩn GMP</div>
-                                <div class="bg-white rounded-[12px] p-3 border border-[#253D49]/6">• Super Health Brand</div>
-                                <div class="bg-white rounded-[12px] p-3 border border-[#253D49]/6">• 100% Thuần thực vật</div>
-                                <div class="bg-white rounded-[12px] p-3 border border-[#253D49]/6">• Không biến đổi gen</div>
-                                <div class="bg-white rounded-[12px] p-3 border border-[#253D49]/6">• Không chất bảo quản</div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
+            <div class="product-gallery-stage__thumbs" aria-label="Chọn góc nhìn sản phẩm và phong cách sống">
+              <button type="button" class="product-gallery-thumb is-active" data-gallery-thumb="../assets/images/products/miwako.webp" data-gallery-fit="contain" aria-label="Ảnh lon Studio">
+                <img src="../assets/images/products/miwako.webp" alt="Lon Miwako Studio" style="object-fit:contain;">
+              </button>
+              <button type="button" class="product-gallery-thumb" data-gallery-thumb="../assets/images/gallery/miwako/miwako-16.webp" data-gallery-fit="cover" aria-label="Mẹ và bé uống Miwako">
+                <img src="../assets/images/gallery/miwako/miwako-16.webp" alt="Mẹ và bé">
+              </button>
+              <button type="button" class="product-gallery-thumb" data-gallery-thumb="../assets/images/gallery/miwako/miwako-21.webp" data-gallery-fit="cover" aria-label="Nghệ thuật ly sữa hạt và muỗng gỗ">
+                <img src="../assets/images/gallery/miwako/miwako-21.webp" alt="Visual Art Miwako">
+              </button>
+              <button type="button" class="product-gallery-thumb" data-gallery-thumb="../assets/images/gallery/miwako/miwako-05.webp" data-gallery-fit="cover" aria-label="Rót sữa hạt sánh mịn ngoài trời">
+                <img src="../assets/images/gallery/miwako/miwako-05.webp" alt="Rót sữa hạt">
+              </button>
+              <button type="button" class="product-gallery-thumb" data-gallery-thumb="../assets/images/gallery/miwako/miwako-19.webp" data-gallery-fit="cover" aria-label="Concept gấu gỗ Bắc Cực">
+                <img src="../assets/images/gallery/miwako/miwako-19.webp" alt="Miwako Studio Flatlay">
+              </button>
             </div>
-        </section>
+          </div>
+        </div>
+      </div>
+    </section>
 
-        <!-- ============================================================== -->
-        <!-- THÀNH PHẦN NGUYÊN LIỆU TỰ NHIÊN (ORGANIC GREEN ACCENTS)         -->
-        <!-- ============================================================== -->
-        <section class="miwako-section bg-[#F5F9F4]">
-            <div class="miwako-container">
-                <div class="max-w-2xl mb-10 lg:mb-14 reveal">
-                    <span class="inline-block px-3.5 py-1 rounded-full bg-[#B9D39A]/40 text-[#253D49] text-[13px] font-bold mb-3">
-                        Thành phần cấu tạo
-                    </span>
-                    <h2 class="h2-section">
-                        Tổ hợp siêu hạt hữu cơ và dưỡng chất thực vật
-                    </h2>
-                    <p class="mt-3 text-[16px] text-[#253D49]/80 leading-[1.6]">
-                        Công thức của Thực phẩm bổ sung Miwako được xây dựng từ các nguyên liệu tự nhiên chọn lọc, không sử dụng đường tinh luyện hay hương liệu tổng hợp.
-                    </p>
-                </div>
+    <!-- VISUAL MACRO INGREDIENTS SECTION -->
+    <section class="section section--natural">
+      <div class="container">
+        <div class="section-header section-header--center reveal">
+          <span class="eyebrow eyebrow--green">Tinh Hoa Nguyên Liệu Thực Vật</span>
+          <h2>Bốn Nguồn Hạt Vàng Trong Mỗi Ly Miwako</h2>
+          <p class="text-body-lg">
+            Không chứa đạm bò, không Lactose, không đậu nành — giữ trọn vị béo thanh, thơm dịu từ thiên nhiên hữu cơ.
+          </p>
+        </div>
 
-                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 reveal">
-                    <div class="miwako-card">
-                        <span class="inline-block px-3 py-1 rounded-full bg-[#EEF5E6] text-[#253D49] text-[12px] font-bold mb-3">Nền tảng đạm thực vật</span>
-                        <h3 class="h3-card mb-2">Đạm Đậu Hà Lan &amp; Hạt Quinoa Hữu Cơ</h3>
-                        <p class="text-[15px] text-[#253D49]/80 leading-[1.6]">
-                            Cung cấp chuỗi acid amin thiết yếu giúp xây dựng tế bào và cơ bắp mà không gây đầy bụng hay dị ứng đạm sữa bò.
-                        </p>
-                    </div>
-
-                    <div class="miwako-card">
-                        <span class="inline-block px-3 py-1 rounded-full bg-[#EEF5E6] text-[#253D49] text-[12px] font-bold mb-3">Ngũ cốc nảy mầm</span>
-                        <h3 class="h3-card mb-2">Gạo Lứt Nảy Mầm &amp; Hạt Kê Hữu Cơ</h3>
-                        <p class="text-[15px] text-[#253D49]/80 leading-[1.6]">
-                            Giàu hoạt chất GABA tự nhiên, vitamin nhóm B và khoáng chất kiềm tính giúp làm dịu hệ thần kinh và dạ dày của trẻ.
-                        </p>
-                    </div>
-
-                    <div class="miwako-card">
-                        <span class="inline-block px-3 py-1 rounded-full bg-[#EEF5E6] text-[#253D49] text-[12px] font-bold mb-3">Tiêu hóa &amp; Chất béo tốt</span>
-                        <h3 class="h3-card mb-2">Chất Xơ FOS (Inulin) &amp; Omega 3-6-9</h3>
-                        <p class="text-[15px] text-[#253D49]/80 leading-[1.6]">
-                            Chiết xuất dầu hướng dương, dầu hạt lanh giàu Omega 3-6-9 kết hợp chất xơ hòa tan FOS nuôi dưỡng hệ vi sinh đường ruột.
-                        </p>
-                    </div>
-                </div>
+        <div class="macro-grain-grid reveal" style="grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));">
+          <article class="macro-grain-card">
+            <div class="macro-grain-card__inner">
+              <div class="macro-grain-card__img">
+                <img src="../assets/images/ingredients/grain-quinoa.webp" alt="Hạt diêm mạch hữu cơ" width="600" height="450" loading="lazy">
+              </div>
+              <div class="macro-grain-card__body">
+                <h3>Hạt Diêm Mạch Hữu Cơ</h3>
+                <p>Chứa trọn vẹn 9 axit amin thiết yếu giúp xây dựng hệ cơ và thể chất khỏe mạnh.</p>
+              </div>
             </div>
-        </section>
+          </article>
 
-        <!-- ============================================================== -->
-        <!-- BẢNG THÔNG TIN DINH DƯỠNG MIWAKO                               -->
-        <!-- ============================================================== -->
-        <section id="bang-dinh-duong" class="miwako-section bg-white border-y border-[#253D49]/8">
-            <div class="miwako-container">
-                <div class="max-w-4xl mx-auto">
-                    <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8">
-                        <div>
-                            <span class="inline-block px-3.5 py-1 rounded-full bg-[#EBF5FB] text-[#253D49] text-[13px] font-bold mb-3">
-                                Công bố trên nhãn sản phẩm
-                            </span>
-                            <h2 class="h2-section">Bảng thông tin dinh dưỡng Miwako</h2>
-                            <p class="text-[15px] text-[#253D49]/75 mt-1">Khẩu phần tiêu chuẩn: 30g bột (3 muỗng) pha với 150ml nước ấm.</p>
-                        </div>
-                        <a href="https://drive.google.com/file/d/1uQc18biNd6Yfw6cq32k9QAtRF247rU5k/view" target="_blank" rel="noopener" class="text-[14px] font-bold text-[#253D49] hover:underline shrink-0">
-                            Tải bản công bố PDF ↗
-                        </a>
-                    </div>
-
-                    <div class="rounded-[24px] overflow-hidden border border-[#253D49]/12 bg-white shadow-sm">
-                        <div class="overflow-x-auto">
-                            <table class="w-full text-left border-collapse text-[14px] sm:text-[15px]">
-                                <thead>
-                                    <tr class="bg-[#EBF5FB] text-[#253D49] border-b border-[#253D49]/10">
-                                        <th class="py-4 px-5 font-bold">Chỉ tiêu dinh dưỡng</th>
-                                        <th class="py-4 px-5 font-bold">Đơn vị</th>
-                                        <th class="py-4 px-5 font-bold text-right">Trên 100g bột</th>
-                                        <th class="py-4 px-5 font-bold text-right">Mỗi khẩu phần (30g)</th>
-                                    </tr>
-                                </thead>
-                                <tbody class="divide-y divide-[#253D49]/8 text-[#253D49]">
-                                    <tr><td class="py-3.5 px-5 font-semibold">Năng lượng (Energy)</td><td class="py-3.5 px-5">kcal</td><td class="py-3.5 px-5 text-right font-bold">433</td><td class="py-3.5 px-5 text-right">130</td></tr>
-                                    <tr><td class="py-3.5 px-5 font-semibold">Chất đạm (Protein)</td><td class="py-3.5 px-5">g</td><td class="py-3.5 px-5 text-right font-bold">13.1</td><td class="py-3.5 px-5 text-right">3.9</td></tr>
-                                    <tr><td class="py-3.5 px-5 font-semibold">Chất béo tổng (Total Fat)</td><td class="py-3.5 px-5">g</td><td class="py-3.5 px-5 text-right font-bold">14.2</td><td class="py-3.5 px-5 text-right">4.3</td></tr>
-                                    <tr><td class="py-3.5 px-5 pl-8 text-[#253D49]/80">• Omega-3 (Alpha-Linolenic Acid)</td><td class="py-3.5 px-5">mg</td><td class="py-3.5 px-5 text-right font-semibold">340</td><td class="py-3.5 px-5 text-right">102</td></tr>
-                                    <tr><td class="py-3.5 px-5 pl-8 text-[#253D49]/80">• Omega-6 (Linoleic Acid)</td><td class="py-3.5 px-5">g</td><td class="py-3.5 px-5 text-right font-semibold">3.9</td><td class="py-3.5 px-5 text-right">1.2</td></tr>
-                                    <tr><td class="py-3.5 px-5 pl-8 text-[#253D49]/80">• Omega-9 (Oleic Acid)</td><td class="py-3.5 px-5">g</td><td class="py-3.5 px-5 text-right font-semibold">5.7</td><td class="py-3.5 px-5 text-right">1.7</td></tr>
-                                    <tr><td class="py-3.5 px-5 font-semibold">Carbohydrate</td><td class="py-3.5 px-5">g</td><td class="py-3.5 px-5 text-right font-bold">63.3</td><td class="py-3.5 px-5 text-right">19.0</td></tr>
-                                    <tr><td class="py-3.5 px-5 font-semibold">Chất xơ hòa tan (Dietary Fiber / FOS)</td><td class="py-3.5 px-5">g</td><td class="py-3.5 px-5 text-right font-bold">6.3</td><td class="py-3.5 px-5 text-right">1.9</td></tr>
-                                    <tr><td class="py-3.5 px-5 font-semibold">GABA (từ Gạo lứt nảy mầm)</td><td class="py-3.5 px-5">mg</td><td class="py-3.5 px-5 text-right font-bold">1.9</td><td class="py-3.5 px-5 text-right">0.6</td></tr>
-                                    <tr><td class="py-3.5 px-5 font-semibold">Canxi (Calcium)</td><td class="py-3.5 px-5">mg</td><td class="py-3.5 px-5 text-right font-bold">311</td><td class="py-3.5 px-5 text-right">93.3</td></tr>
-                                    <tr><td class="py-3.5 px-5 font-semibold">Sắt (Iron)</td><td class="py-3.5 px-5">mg</td><td class="py-3.5 px-5 text-right font-bold">5.1</td><td class="py-3.5 px-5 text-right">1.5</td></tr>
-                                    <tr><td class="py-3.5 px-5 font-semibold">Natri (Sodium)</td><td class="py-3.5 px-5">mg</td><td class="py-3.5 px-5 text-right font-bold">146</td><td class="py-3.5 px-5 text-right">43.8</td></tr>
-                                </tbody>
-                            </table>
-                        </div>
-                    </div>
-                </div>
+          <article class="macro-grain-card">
+            <div class="macro-grain-card__inner">
+              <div class="macro-grain-card__img">
+                <img src="../assets/images/ingredients/grain-brown-rice.webp" alt="Gạo lứt hữu cơ nảy mầm" width="600" height="450" loading="lazy">
+              </div>
+              <div class="macro-grain-card__body">
+                <h3>Gạo Lứt Nảy Mầm (GABA)</h3>
+                <p>Hỗ trợ làm dịu hệ thần kinh, giúp bé ngủ sâu giấc và tăng khả năng tập trung.</p>
+              </div>
             </div>
-        </section>
+          </article>
 
-        <!-- ============================================================== -->
-        <!-- HƯỚNG DẪN PHA & HÌNH ẢNH THỰC TẾ                               -->
-        <!-- ============================================================== -->
-        <section class="miwako-section bg-[#F5F9F4]">
-            <div class="miwako-container space-y-16">
-                
-                <!-- Preparation Steps -->
-                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center reveal">
-                    <div class="lg:col-span-5">
-                        <span class="inline-block px-3.5 py-1 rounded-full bg-[#B9D39A]/40 text-[#253D49] text-[13px] font-bold mb-3">
-                            Hướng dẫn sử dụng
-                        </span>
-                        <h2 class="h2-section mb-3">3 bước pha chuẩn giữ trọn dưỡng chất</h2>
-                        <p class="text-[15px] lg:text-[16px] text-[#253D49]/80 leading-[1.6]">
-                            Pha với nước ấm ở nhiệt độ vừa phải giúp bột hạt hữu cơ tan mịn tự nhiên và bảo toàn tối đa các vi chất dinh dưỡng.
-                        </p>
-                    </div>
-                    <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-3 gap-4">
-                        <div class="miwako-card">
-                            <span class="inline-flex items-center justify-center w-9 h-9 rounded-[10px] bg-[#EBF5FB] text-[#253D49] font-extrabold text-[15px] mb-3">01</span>
-                            <h3 class="text-[18px] font-bold text-[#253D49] mb-1.5">Chuẩn bị nước ấm</h3>
-                            <p class="text-[14px] text-[#253D49]/75">Đong 150ml nước ấm khoảng 40°C – 45°C vào cốc hoặc bình.</p>
-                        </div>
-                        <div class="miwako-card">
-                            <span class="inline-flex items-center justify-center w-9 h-9 rounded-[10px] bg-[#EBF5FB] text-[#253D49] font-extrabold text-[15px] mb-3">02</span>
-                            <h3 class="text-[18px] font-bold text-[#253D49] mb-1.5">Đong 3 muỗng bột</h3>
-                            <p class="text-[14px] text-[#253D49]/75">Cho 3 muỗng gạt ngang (tương đương 30g bột Miwako) vào nước ấm.</p>
-                        </div>
-                        <div class="miwako-card">
-                            <span class="inline-flex items-center justify-center w-9 h-9 rounded-[10px] bg-[#EBF5FB] text-[#253D49] font-extrabold text-[15px] mb-3">03</span>
-                            <h3 class="text-[18px] font-bold text-[#253D49] mb-1.5">Khuấy đều &amp; Dùng</h3>
-                            <p class="text-[14px] text-[#253D49]/75">Khuấy nhẹ cho bột tan hoàn toàn và thưởng thức ngay khi còn ấm.</p>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Clean Real Product Photography Grid -->
-                <div class="reveal">
-                    <div class="mb-8">
-                        <span class="inline-block px-3.5 py-1 rounded-full bg-[#83C3E8]/25 text-[#253D49] text-[13px] font-bold mb-2">
-                            Hình ảnh thực tế
-                        </span>
-                        <h2 class="h2-section">Miwako đồng hành cùng gia đình</h2>
-                    </div>
-                    <div class="grid grid-cols-2 md:grid-cols-4 gap-4 lg:gap-6">
-                        <img src="../assets/images/gallery/miwako/miwako-01.jpg" alt="Hình ảnh thực tế Miwako 1" loading="lazy" class="w-full h-56 sm:h-64 object-cover rounded-[20px] border border-[#253D49]/8">
-                        <img src="../assets/images/gallery/miwako/miwako-04.jpg" alt="Hình ảnh thực tế Miwako 2" loading="lazy" class="w-full h-56 sm:h-64 object-cover rounded-[20px] border border-[#253D49]/8">
-                        <img src="../assets/images/gallery/miwako/miwako-10.jpg" alt="Hình ảnh thực tế Miwako 3" loading="lazy" class="w-full h-56 sm:h-64 object-cover rounded-[20px] border border-[#253D49]/8">
-                        <img src="../assets/images/gallery/miwako/miwako-15.jpg" alt="Hình ảnh thực tế Miwako 4" loading="lazy" class="w-full h-56 sm:h-64 object-cover rounded-[20px] border border-[#253D49]/8">
-                    </div>
-                </div>
-
+          <article class="macro-grain-card">
+            <div class="macro-grain-card__inner">
+              <div class="macro-grain-card__img">
+                <img src="../assets/images/ingredients/grain-millet.webp" alt="Hạt kê vàng hữu cơ" width="600" height="450" loading="lazy">
+              </div>
+              <div class="macro-grain-card__body">
+                <h3>Hạt Kê Vàng Hữu Cơ</h3>
+                <p>Giàu chất xơ tự nhiên và khoáng chất kiềm tính, vô cùng êm dịu với dạ dày của trẻ.</p>
+              </div>
             </div>
-        </section>
+          </article>
 
-        <!-- ============================================================== -->
-        <!-- ĐĂNG KÝ TƯ VẤN SẢN PHẨM MIWAKO                                 -->
-        <!-- ============================================================== -->
-        <section id="tu-van-san-pham" class="miwako-section bg-white border-t border-[#253D49]/8">
-            <div class="miwako-container">
-                <div class="max-w-2xl mx-auto miwako-card !bg-[#EBF5FB]/60 border border-[#83C3E8]/40">
-                    <h2 class="h2-section mb-2">Đăng ký tư vấn Thực phẩm bổ sung Miwako</h2>
-                    <p class="text-[15px] text-[#253D49]/80 mb-6">
-                        Chuyên viên dinh dưỡng Miwako Việt Nam sẽ liên hệ tư vấn chi tiết theo độ tuổi và nhu cầu của bé.
-                    </p>
-                    <form data-miwako-booking-form data-source="Trang Sản Phẩm Miwako" class="space-y-4">
-                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                            <div>
-                                <label class="block text-[13px] font-bold text-[#253D49] mb-1.5">Họ tên Phụ huynh *</label>
-                                <input type="text" name="parentName" required placeholder="VD: Chị Minh Anh" class="w-full px-4 py-3 rounded-[12px] bg-white border border-[#253D49]/15 text-[15px] focus:outline-none focus:border-[#83C3E8]">
-                            </div>
-                            <div>
-                                <label class="block text-[13px] font-bold text-[#253D49] mb-1.5">Số điện thoại Zalo *</label>
-                                <input type="tel" name="phone" required placeholder="VD: 0912 xxx xxx" class="w-full px-4 py-3 rounded-[12px] bg-white border border-[#253D49]/15 text-[15px] focus:outline-none focus:border-[#83C3E8]">
-                            </div>
-                        </div>
-                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                            <div>
-                                <label class="block text-[13px] font-bold text-[#253D49] mb-1.5">Độ tuổi của bé</label>
-                                <input type="text" name="childAge" placeholder="VD: 18 tháng tuổi" class="w-full px-4 py-3 rounded-[12px] bg-white border border-[#253D49]/15 text-[15px] focus:outline-none focus:border-[#83C3E8]">
-                            </div>
-                            <div>
-                                <label class="block text-[13px] font-bold text-[#253D49] mb-1.5">Quy cách quan tâm</label>
-                                <select name="productInterest" class="w-full px-4 py-3 rounded-[12px] bg-white border border-[#253D49]/15 text-[15px] focus:outline-none focus:border-[#83C3E8]">
-                                    <option value="Thực phẩm bổ sung Miwako (Lon 700g)">Thực phẩm bổ sung Miwako (Lon 700g)</option>
-                                    <option value="Thực phẩm bổ sung Miwako (Hộp 400g)">Thực phẩm bổ sung Miwako (Hộp 400g)</option>
-                                </select>
-                            </div>
-                        </div>
-                        <div>
-                            <label class="block text-[13px] font-bold text-[#253D49] mb-1.5">Ghi chú nhu cầu tư vấn</label>
-                            <textarea name="concern" rows="2" placeholder="VD: Bé bất dung nạp lactose, cần tư vấn cách pha..." class="w-full px-4 py-3 rounded-[12px] bg-white border border-[#253D49]/15 text-[15px] focus:outline-none focus:border-[#83C3E8]"></textarea>
-                        </div>
-                        <button type="submit" class="w-full btn-miwako-primary">
-                            Gửi yêu cầu tư vấn
-                        </button>
-                    </form>
-                    <div data-booking-success class="hidden text-center py-6 space-y-2">
-                        <div class="w-12 h-12 rounded-full bg-[#B9D39A]/40 text-[#253D49] flex items-center justify-center mx-auto text-xl font-bold">✓</div>
-                        <h3 class="text-[20px] font-bold text-[#253D49]">Đã gửi yêu cầu thành công</h3>
-                        <p class="text-[14px] text-[#253D49]/80">Chuyên viên Dinh dưỡng Miwako Việt Nam sẽ liên hệ lại sớm nhất.</p>
-                    </div>
-                </div>
+          <article class="macro-grain-card">
+            <div class="macro-grain-card__inner">
+              <div class="macro-grain-card__img">
+                <img src="../assets/images/ingredients/grain-creamy-pour.webp" alt="Sữa hạt sánh mịn cùng Omega-3" width="600" height="450" loading="lazy">
+              </div>
+              <div class="macro-grain-card__body">
+                <h3>Đạm Đậu Hà Lan &amp; Hạt Lanh</h3>
+                <p>Giàu Omega-3 thực vật (ALA) và chất xơ FOS nuôi dưỡng lợi khuẩn đường ruột.</p>
+              </div>
             </div>
-        </section>
-    </main>
+          </article>
+        </div>
+      </div>
+    </section>
 
-    <!-- 07. FOOTER -->
-    <div id="global-footer"></div>
+    <!-- MIWAKO VISUAL ART BENTO GALLERY -->
+    <section class="section section--white">
+      <div class="container">
+        <div class="section-header section-header--center reveal">
+          <span class="eyebrow eyebrow--sky">Thư Viện Ảnh Miwako</span>
+          <h2>Hành Trình Khôn Lớn Ngập Tràn Ánh Nắng</h2>
+          <p class="text-body-lg">Chạm vào ảnh để phóng to những khoảnh khắc đời thường đáng yêu của gia đình cùng Miwako.</p>
+        </div>
 
-    <script src="../assets/js/security.js"></script>
-    <script src="../assets/js/db.js"></script>
-    <script src="../assets/js/layout.js"></script>
-    <script src="../assets/js/main.js"></script>
+        <div class="bento-gallery reveal">
+          <div class="bento-item bento-item--featured" data-lightbox-src="../assets/images/gallery/miwako/miwako-06.webp" data-lightbox-title="Bữa sáng tràn đầy năng lượng của hai mẹ con trong gian bếp ấm cúng" data-lightbox-tag="Miwako Family">
+            <div class="bento-item__inner">
+              <img src="../assets/images/gallery/miwako/miwako-06.webp" alt="Mẹ và bé trai uống Miwako" loading="lazy">
+              <div class="bento-item__overlay">
+                <span class="bento-item__tag">Buổi Sáng Cùng Mẹ</span>
+                <p class="bento-item__title">Nụ cười rạng rỡ trong từng cữ uống mỗi ngày</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="bento-item bento-item--standard" data-lightbox-src="../assets/images/gallery/miwako/miwako-04.webp" data-lightbox-title="Giỏ picnic mây đan cùng những ly dinh dưỡng hạt sánh mịn trên thảm cỏ" data-lightbox-tag="Miwako Outdoor">
+            <div class="bento-item__inner">
+              <img src="../assets/images/gallery/miwako/miwako-04.webp" alt="Picnic ngoài trời cùng Miwako" loading="lazy">
+              <div class="bento-item__overlay">
+                <span class="bento-item__tag">Picnic Ngoài Trời</span>
+                <p class="bento-item__title">Bữa phụ thanh lành giữa thiên nhiên</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="bento-item bento-item--compact" data-lightbox-src="../assets/images/gallery/miwako/miwako-20.webp" data-lightbox-title="Không gian sáng tạo với sắc xanh bầu trời đặc trưng của Miwako" data-lightbox-tag="Miwako Studio">
+            <div class="bento-item__inner">
+              <img src="../assets/images/gallery/miwako/miwako-20.webp" alt="Miwako Studio Concept" loading="lazy">
+              <div class="bento-item__overlay">
+                <span class="bento-item__tag">Miwako Studio</span>
+                <p class="bento-item__title">Sắc xanh dịu mát</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="bento-item bento-item--standard" data-lightbox-src="../assets/images/gallery/miwako/miwako-07.webp" data-lightbox-title="Bố mẹ đồng hành cùng con trong những trò chơi lắp ghép trí tuệ" data-lightbox-tag="Gia Đình Miwako">
+            <div class="bento-item__inner">
+              <img src="../assets/images/gallery/miwako/miwako-07.webp" alt="Bố và bé chơi xếp gỗ" loading="lazy">
+              <div class="bento-item__overlay">
+                <span class="bento-item__tag">Giờ Chơi Cùng Bố</span>
+                <p class="bento-item__title">Vững vàng thể chất, nhạy bén tư duy</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="bento-item bento-item--compact" data-lightbox-src="../assets/images/gallery/miwako/miwako-15.webp" data-lightbox-title="Khoảnh khắc tuổi thơ hạnh phúc trên đôi vai vững chãi của bố" data-lightbox-tag="Tuổi Thơ Hạnh Phúc">
+            <div class="bento-item__inner">
+              <img src="../assets/images/gallery/miwako/miwako-15.webp" alt="Bố công kênh bé trong công viên" loading="lazy">
+              <div class="bento-item__overlay">
+                <span class="bento-item__tag">Năng Lượng Xanh</span>
+                <p class="bento-item__title">Vui khỏe mỗi ngày</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- COMPARE & CONSULTATION SECTION -->
+    <section id="tu-van-miwako" class="section section--sky-soft">
+      <div class="container">
+        <div class="authenticity-grid">
+          <div class="authenticity-card reveal">
+            <span class="eyebrow eyebrow--sky">Hướng Dẫn Pha Chuẩn Vị</span>
+            <h2 style="margin-bottom:14px;">3 Bước Pha Miwako Thơm Ngon Sánh Mịn</h2>
+            <div style="display:grid; gap:14px; margin-bottom:24px;">
+              <div style="display:flex; gap:14px; align-items:center; background:#F5F9F4; padding:14px 18px; border-radius:20px;">
+                <span style="width:38px;height:38px;border-radius:50%;background:var(--color-sky-blue);color:var(--color-text-primary);font-weight:800;display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;">1</span>
+                <div>
+                  <strong>Chuẩn bị 150ml – 180ml nước ấm (40°C – 45°C)</strong>
+                  <p style="font-size:0.9rem;color:var(--color-text-secondary);">Nhiệt độ ấm vừa giúp bảo toàn trọn vẹn GABA và vitamin tự nhiên.</p>
+                </div>
+              </div>
+              <div style="display:flex; gap:14px; align-items:center; background:#F5F9F4; padding:14px 18px; border-radius:20px;">
+                <span style="width:38px;height:38px;border-radius:50%;background:var(--color-sunny-yellow);color:var(--color-text-primary);font-weight:800;display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;">2</span>
+                <div>
+                  <strong>Cho 2 – 3 muỗng gạt ngang bột Miwako</strong>
+                  <p style="font-size:0.9rem;color:var(--color-text-secondary);">Sử dụng muỗng lường có sẵn trong lon để đúng tỷ lệ chuẩn.</p>
+                </div>
+              </div>
+              <div style="display:flex; gap:14px; align-items:center; background:#F5F9F4; padding:14px 18px; border-radius:20px;">
+                <span style="width:38px;height:38px;border-radius:50%;background:var(--color-organic-green);color:var(--color-text-primary);font-weight:800;display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;">3</span>
+                <div>
+                  <strong>Khuấy nhẹ đều tay và thưởng thức</strong>
+                  <p style="font-size:0.9rem;color:var(--color-text-secondary);">Có thể kết hợp cùng trái cây nghiền cho bữa phụ của bé thêm hấp dẫn.</p>
+                </div>
+              </div>
+            </div>
+
+            <div style="padding:18px 20px; border-radius:22px; background:var(--grad-sunny-world); display:flex; align-items:center; justify-content:space-between; gap:16px; flex-wrap:wrap;">
+              <div>
+                <span class="caption">Bé từ 1–6 tuổi cần bổ sung thêm 22 Vitamin &amp; Choline?</span>
+                <h3 style="font-size:1.15rem;">Khám phá thêm công thức Miwako A+</h3>
+              </div>
+              <a href="../miwako-a-plus/index.html" class="btn btn--sunny">
+                <span>Xem Miwako A+</span>
+                <span class="btn__icon-circle" aria-hidden="true">→</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="authenticity-card reveal">
+            <span class="eyebrow eyebrow--yellow">Tư Vấn Cùng Chuyên Viên</span>
+            <h3 style="font-size:1.5rem; margin-bottom:8px;">Đăng Ký Tư Vấn Liệu Trình Miwako</h3>
+            <p style="color:var(--color-text-secondary); margin-bottom:20px;">
+              Để lại thông tin để chuyên viên dinh dưỡng Miwako hỗ trợ Ba/Mẹ cách chuyển đổi và kết hợp bữa uống phù hợp nhất cho con.
+            </p>
+            <form data-miwako-lead-form>
+              <input type="hidden" name="productInterest" value="Miwako (Lon 700g / 400g)">
+              <div class="form-group">
+                <label class="form-label" for="m-name">Họ và tên Phụ huynh *</label>
+                <input class="form-control" id="m-name" name="parentName" type="text" required placeholder="Nhập họ tên Ba/Mẹ">
+              </div>
+              <div style="display:grid; grid-template-columns:1fr 1fr; gap:14px;">
+                <div class="form-group">
+                  <label class="form-label" for="m-phone">Số điện thoại / Zalo *</label>
+                  <input class="form-control" id="m-phone" name="phone" type="tel" required placeholder="09xx xxx xxx">
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="m-age">Độ tuổi của bé</label>
+                  <input class="form-control" id="m-age" name="childAge" type="text" placeholder="Ví dụ: 18 tháng">
+                </div>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="m-concern">Cơ địa hoặc nhu cầu của bé</label>
+                <textarea class="form-control" id="m-concern" name="concern" rows="2" placeholder="Ví dụ: Bé dị ứng đạm bò, tiêu hóa kém..."></textarea>
+              </div>
+              <button type="submit" class="btn btn--primary" style="width:100%;">
+                <span>Nhận tư vấn Miwako ngay</span>
+                <span class="btn__icon-circle" aria-hidden="true">↗</span>
+              </button>
+              <p data-form-feedback style="display:none;margin-top:14px;padding:12px 16px;border-radius:14px;background:var(--color-organic-green-soft);color:var(--color-text-primary);font-weight:700;font-size:0.9rem;"></p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer-mount"></div>
+
+  <script src="../assets/js/db.js"></script>
+  <script src="../assets/js/layout.js"></script>
+  <script src="../assets/js/main.js"></script>
 </body>
 </html>

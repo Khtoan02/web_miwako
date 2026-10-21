@@ -716,3 +716,100 @@ class MiwakoDatabase {
 
 window.miwakoDB = new MiwakoDatabase();
 window.thuhienDB = window.miwakoDB;
+
+// Editorial Nutrition CMS & Compatibility Bridge for Visual Art Frontend
+const DEFAULT_EDITORIAL_POSTS = [
+    {
+        id: 'gaba-giac-ngu-va-tri-nao',
+        title: 'Gạo lứt nảy mầm giàu GABA: Bí quyết giúp bé ngủ sâu giấc và phát triển trí não tự nhiên',
+        category: 'Khoa học hạt nảy mầm',
+        readTime: '5 phút đọc',
+        publishedAt: '2026-10-15',
+        status: 'published',
+        author: 'Chuyên gia Dinh dưỡng Miwako',
+        image: 'assets/images/gallery/miwako/miwako-16.webp',
+        excerpt: 'Công nghệ ủ nảy mầm sinh học giúp đánh thức hàm lượng GABA tự nhiên cao gấp 10 lần gạo trắng và gấp 2 lần gạo lứt thường, hỗ trợ bé dịu thần kinh và ngủ ngon.',
+        content: `
+            <p>Quá trình ủ nảy mầm sinh học của gạo lứt hữu cơ trong <strong>Miwako</strong> và <strong>Miwako A+</strong> kích hoạt các enzyme nội sinh, giải phóng hàm lượng cao <strong>GABA (Gamma-Aminobutyric Acid)</strong> tự nhiên.</p>
+            <h3>Vai trò của GABA đối với trẻ nhỏ</h3>
+            <p>GABA là chất dẫn truyền thần kinh giúp làm dịu sự căng thẳng, hỗ trợ trẻ đi vào giấc ngủ sâu tự nhiên, tăng khả năng tập trung và tiếp thu ngôn ngữ trong giai đoạn đầu đời.</p>
+            <p>Kết hợp cùng hạt diêm mạch (Quinoa) và hạt kê hữu cơ (Millet), công thức dinh dưỡng thực vật mang lại nguồn năng lượng bền vững và êm dịu cho hệ tiêu hóa của bé.</p>
+        `
+    },
+    {
+        id: 'dinh-duong-thuc-vat-di-ung-dam-bo',
+        title: 'Dinh dưỡng hạt hữu cơ cho trẻ dị ứng đạm bò (CMPA) và bất dung nạp Lactose',
+        category: 'Tiêu hóa & Dị ứng',
+        readTime: '6 phút đọc',
+        publishedAt: '2026-10-12',
+        status: 'published',
+        author: 'Ban Nghiên cứu Dale & Cecil',
+        image: 'assets/images/gallery/miwako/miwako-05.webp',
+        excerpt: 'Giải pháp bổ sung đạm thực vật hoàn chỉnh từ đậu Hà Lan và hạt diêm mạch hữu cơ với tiêu chuẩn 6 KHÔNG an toàn tuyệt đối cho hệ tiêu hóa nhạy cảm của trẻ.',
+        content: `
+            <p>Trẻ gặp tình trạng dị ứng đạm bò (CMPA) hoặc bất dung nạp Lactose thường gặp khó khăn trong việc hấp thu dưỡng chất. Công thức thực vật hữu cơ từ <strong>Miwako</strong> loại bỏ hoàn toàn các tác nhân gây kích ứng thường gặp:</p>
+            <ul>
+                <li>Không thành phần từ bò (Dairy-free) &amp; Không Lactose</li>
+                <li>Không đậu nành (Soy-free) &amp; Không Gluten</li>
+                <li>Không đường tinh luyện &amp; Không chất bảo quản nhân tạo</li>
+            </ul>
+            <p>Nguồn đạm phân lập từ đậu Hà Lan kết hợp hạt diêm mạch cung cấp đầy đủ 9 axit amin thiết yếu giúp bé phát triển thể chất vững vàng mà không gây đầy hơi, nôn trớ.</p>
+        `
+    },
+    {
+        id: 'choline-omega3-phat-trien-nhan-thuc',
+        title: 'Sự kết hợp giữa Choline, Omega-3 thực vật và 22 vi chất trong giai đoạn vàng 1–6 tuổi',
+        category: 'Phát triển toàn diện',
+        readTime: '5 phút đọc',
+        publishedAt: '2026-10-08',
+        status: 'published',
+        author: 'Chuyên gia Dinh dưỡng Miwako',
+        image: 'assets/images/gallery/miwako-a/miwako-a-07.webp',
+        excerpt: 'Giai đoạn 1–6 tuổi là thời kỳ não bộ trẻ hoàn thiện mạnh mẽ nhất. Tìm hiểu cách Miwako A+ cung cấp 22 vitamin, khoáng chất cùng Choline và ALA từ hạt lanh.',
+        content: `
+            <p>Ở giai đoạn từ 1 đến 6 tuổi, nhu cầu vi chất của trẻ tăng cao để đáp ứng tốc độ phát triển vượt trội về chiều cao, thị giác và nhận thức.</p>
+            <h3>Điểm sáng dinh dưỡng trong Miwako A+</h3>
+            <p><strong>Miwako A+</strong> bổ sung hệ 22 vitamin và khoáng chất thiết yếu cùng Choline, Selen và chất xơ hòa tan FOS giúp cân bằng hệ vi sinh đường ruột, tăng cường đề kháng tự nhiên và phát triển tư duy.</p>
+        `
+    },
+    {
+        id: 'bua-phu-sua-hat-cung-me',
+        title: 'Gợi ý thực đơn bữa phụ thơm ngon cùng dinh dưỡng hạt hữu cơ Miwako cho bé biếng ăn',
+        category: 'Thực đơn cùng Mẹ',
+        readTime: '4 phút đọc',
+        publishedAt: '2026-10-02',
+        status: 'published',
+        author: 'Cộng đồng Mẹ Thông Thái Miwako',
+        image: 'assets/images/gallery/miwako/miwako-18.webp',
+        excerpt: 'Hương vị thanh mát tự nhiên từ bột vani nguyên chất và các loại hạt hữu cơ giúp bé dễ dàng hợp tác trong từng cữ uống mỗi ngày.',
+        content: `
+            <p>Nhờ vị ngọt thanh tự nhiên từ các loại hạt hữu cơ nảy mầm và hương vani dịu nhẹ, mẹ có thể pha <strong>Miwako</strong> cùng nước ấm 40–45°C hoặc kết hợp làm sinh tố bơ, chuối, yến mạch cho bữa phụ của bé thêm phong phú.</p>
+        `
+    }
+];
+
+window.MiwakoDB = {
+    getPublishedPosts() {
+        try {
+            const raw = localStorage.getItem('miwako_editorial_posts_v3');
+            if (raw) return JSON.parse(raw).filter(p => p.status === 'published');
+        } catch (e) {}
+        return DEFAULT_EDITORIAL_POSTS;
+    },
+    addLead(payload) {
+        return window.miwakoDB.addBooking({
+            parentName: payload.parentName,
+            phone: payload.phone,
+            childAge: payload.childAge,
+            productInterest: payload.productInterest,
+            concern: payload.concern,
+            source: payload.sourcePage || window.location.pathname
+        });
+    }
+};
+
+document.addEventListener('DOMContentLoaded', () => {
+    try {
+        window.miwakoDB.trackPageView();
+    } catch (e) {}
+});
