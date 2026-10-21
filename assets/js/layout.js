@@ -1,6 +1,6 @@
 /**
  * MIWAKO & MIWAKO A+ VIETNAM — SHARED HEADER & FOOTER LAYOUT
- * Visual Art & Soft Gradient Parent Experience
+ * Visual Art & Soft Gradient Parent Experience (Non-Sales Community & Nutrition Info)
  */
 
 (function () {
@@ -46,7 +46,6 @@
     const isCert = path.includes('/chung-nhan/');
     const isGlossary = path.includes('/thuat-ngu/');
     const isNutrition = path.includes('/dinh-duong/');
-    const isContact = path.includes('/dat-lich/');
 
     headerPlaceholder.innerHTML = `
       <header class="site-header" id="site-header">
@@ -62,12 +61,12 @@
             <a href="${prefix}cau-chuyen-thuong-hieu/index.html" class="site-nav__link ${isStory ? 'is-active' : ''}">Hạt Hữu Cơ</a>
             <a href="${prefix}chung-nhan/index.html" class="site-nav__link ${isCert ? 'is-active' : ''}">Chứng Nhận</a>
             <a href="${prefix}thuat-ngu/index.html" class="site-nav__link ${isGlossary ? 'is-active' : ''}">Thuật Ngữ</a>
-            <a href="${prefix}dinh-duong/index.html" class="site-nav__link ${isNutrition ? 'is-active' : ''}">Góc Cha Mẹ</a>
+            <a href="${prefix}dinh-duong/index.html" class="site-nav__link ${isNutrition ? 'is-active' : ''}">Bài Viết</a>
           </nav>
 
           <div class="site-header__actions">
-            <a href="${prefix}dat-lich/index.html" class="btn btn--sunny ${isContact ? 'is-active' : ''}">
-              <span>Tư vấn cùng Mẹ</span>
+            <a href="https://hieucontugoc.online/zalo" target="_blank" rel="noopener" class="btn btn--sunny">
+              <span>Tư vấn Online</span>
               <span class="btn__icon-circle" aria-hidden="true">↗</span>
             </a>
             <button type="button" class="nav-toggle" id="nav-toggle" aria-label="Mở menu điều hướng" aria-expanded="false">
@@ -117,7 +116,7 @@
                 <img src="${prefix}assets/images/logos/logo-miwako-light.webp" alt="MIWAKO" width="168" height="44" loading="lazy" decoding="async">
               </a>
               <p>
-                Thương hiệu dinh dưỡng thực vật hữu cơ từ hạt nảy mầm dành cho trẻ nhỏ, đồng hành cùng cha mẹ nuôi dưỡng con yêu khỏe mạnh và tự nhiên mỗi ngày.
+                Chuyên trang thông tin chính thức về dinh dưỡng thực vật hữu cơ từ hạt nảy mầm Miwako &amp; Miwako A+, đồng hành chia sẻ kiến thức nuôi dưỡng con yêu khỏe mạnh tự nhiên.
               </p>
               <div style="display:flex; gap:10px; margin-top:18px; align-items:center;">
                 <a href="${prefix}chung-nhan/index.html#usda-organic" aria-label="Chứng nhận USDA Organic">
@@ -147,24 +146,24 @@
               <div class="site-footer__links">
                 <a href="${prefix}chung-nhan/index.html">Giải mã Chứng nhận &amp; Biểu tượng</a>
                 <a href="${prefix}thuat-ngu/index.html">Từ điển Thuật ngữ Dinh dưỡng</a>
-                <a href="${prefix}dinh-duong/index.html">Cẩm nang Góc Cha Mẹ</a>
+                <a href="${prefix}dinh-duong/index.html">Chuyên mục Dinh dưỡng &amp; Sức khỏe</a>
                 <a href="https://drive.google.com/file/d/1uQc18biNd6Yfw6cq32k9QAtRF247rU5k/view" target="_blank" rel="noopener">Hồ sơ công bố chính hãng (PDF)</a>
               </div>
             </div>
 
             <div>
-              <h3 class="site-footer__title">Miwako Việt Nam</h3>
+              <h3 class="site-footer__title">Đồng Hành Cùng Cha Mẹ</h3>
               <div class="site-footer__links">
-                <a href="tel:0982922626">Hotline: 0982 922 626</a>
+                <a href="https://hieucontugoc.online/zalo" target="_blank" rel="noopener" style="color:var(--color-sunny-yellow); font-weight:800;">💬 Tư vấn Online (Zalo) ↗</a>
                 <a href="mailto:hello@miwako.vn">Email: hello@miwako.vn</a>
-                <a href="${prefix}dat-lich/index.html">Tư vấn dinh dưỡng 1:1</a>
-                <a href="${prefix}admin/index.html">Cổng Quản Trị CRM</a>
+                <a href="${prefix}dat-lich/index.html">Nhận cẩm nang qua Email</a>
+                <a href="${prefix}admin/index.html">Cổng Quản Trị Nội Dung</a>
               </div>
             </div>
           </div>
 
           <div class="site-footer__bottom">
-            <p>© 2026 MIWAKO Việt Nam. Bản quyền hình ảnh và nhận diện thương hiệu thuộc Miwako.</p>
+            <p>© 2026 MIWAKO Việt Nam. Website cung cấp thông tin khoa học và nhận diện sản phẩm chính hãng, không trực tiếp bán hàng.</p>
             <p>Thực phẩm bổ sung dinh dưỡng từ thực vật hữu cơ. Sản phẩm không phải là thuốc.</p>
           </div>
         </div>

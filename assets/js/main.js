@@ -351,9 +351,9 @@
           ${post.content}
         </div>
         <div style="margin-top:28px; padding-top:20px; border-top:1px solid rgba(37,61,73,0.08); display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:14px;">
-          <span class="caption">Cần tư vấn thêm về chế độ dinh dưỡng cho bé?</span>
-          <a href="${getPrefix()}dat-lich/index.html" class="btn btn--sunny">
-            <span>Nhận tư vấn 1:1 cùng Chuyên gia</span>
+          <span class="caption">Cần giải đáp thêm kiến thức dinh dưỡng cho bé?</span>
+          <a href="https://hieucontugoc.online/zalo" target="_blank" rel="noopener" class="btn btn--sunny">
+            <span>Tư vấn Online</span>
             <span class="btn__icon-circle" aria-hidden="true">↗</span>
           </a>
         </div>
@@ -371,9 +371,9 @@
         const formData = new FormData(form);
         const payload = {
           parentName: formData.get('parentName') || '',
-          phone: formData.get('phone') || '',
+          email: formData.get('email') || '',
           childAge: formData.get('childAge') || '',
-          productInterest: formData.get('productInterest') || 'Miwako & Miwako A+',
+          productInterest: formData.get('productInterest') || 'Cẩm nang Miwako & Miwako A+',
           concern: formData.get('concern') || '',
           sourcePage: window.location.pathname
         };
@@ -385,7 +385,7 @@
         const feedbackEl = form.querySelector('[data-form-feedback]');
         if (feedbackEl) {
           feedbackEl.style.display = 'block';
-          feedbackEl.textContent = 'Cảm ơn Ba/Mẹ! Chuyên viên dinh dưỡng Miwako Việt Nam đã ghi nhận thông tin và sẽ liên hệ hỗ trợ sớm nhất.';
+          feedbackEl.textContent = 'Cảm ơn Ba/Mẹ! Miwako Việt Nam đã ghi nhận địa chỉ Email và thông tin cơ bản để gửi tài liệu cẩm nang dinh dưỡng phù hợp.';
         }
         form.reset();
       });

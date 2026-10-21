@@ -97,7 +97,7 @@
                         <span>📈 Phân Tích Marketing</span>
                     </button>
                     <button type="button" onclick="switchAdminTab('bookings')" data-tab-btn="bookings" class="admin-tab-btn w-full flex items-center justify-between px-4 py-3 rounded-xl text-xs sm:text-sm font-semibold text-white/80 hover:bg-white/10 transition-all">
-                        <span>📋 Tư Vấn &amp; Đặt Hàng</span>
+                        <span>📋 Đăng Ký Email &amp; Thông Tin</span>
                         <span id="badge-new-bookings" class="px-2 py-0.5 rounded-full text-[10px] font-extrabold bg-[#FDC671] text-[#253D49]">0</span>
                     </button>
                     <button type="button" onclick="switchAdminTab('leads')" data-tab-btn="leads" class="admin-tab-btn w-full flex items-center justify-between px-4 py-3 rounded-xl text-xs sm:text-sm font-semibold text-white/80 hover:bg-white/10 transition-all">
@@ -167,7 +167,7 @@
                             <div class="text-xs text-stone-500 mt-1">Theo dõi qua Session &amp; Visitor ID</div>
                         </div>
                         <div class="bg-white rounded-2xl p-5 border border-stone-200 shadow-sm">
-                            <div class="text-xs font-bold uppercase tracking-wider text-stone-400">Đăng Ký Tư Vấn &amp; Đặt Hàng</div>
+                            <div class="text-xs font-bold uppercase tracking-wider text-stone-400">Đăng Ký Nhận Thông Tin (Email)</div>
                             <div id="kpi-total-bookings" class="text-3xl font-extrabold text-amber-600 mt-2">0</div>
                             <div id="kpi-new-bookings-sub" class="text-xs text-amber-700 font-semibold mt-1">0 yêu cầu mới chờ xử lý</div>
                         </div>
@@ -182,16 +182,16 @@
                     <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
                         <div class="lg:col-span-7 bg-white rounded-2xl p-6 border border-stone-200 shadow-sm">
                             <div class="flex items-center justify-between mb-4">
-                                <h3 class="font-bold text-base text-[#253D49]">Yêu Cầu Tư Vấn &amp; Đặt Hàng Mới Nhất</h3>
+                                <h3 class="font-bold text-base text-[#253D49]">Đăng Ký Nhận Thông Tin Qua Email Mới Nhất</h3>
                                 <button type="button" onclick="switchAdminTab('bookings')" class="text-xs font-bold text-[#253D49] hover:underline">Xem tất cả →</button>
                             </div>
                             <div class="overflow-x-auto">
                                 <table class="w-full text-left border-collapse text-xs">
                                     <thead>
                                         <tr class="border-b border-stone-200 text-stone-500 uppercase">
-                                            <th class="py-2.5 px-2">Khách hàng</th>
-                                            <th class="py-2.5 px-2">SĐT</th>
-                                            <th class="py-2.5 px-2">Sản phẩm quan tâm</th>
+                                            <th class="py-2.5 px-2">Phụ huynh</th>
+                                            <th class="py-2.5 px-2">Email</th>
+                                            <th class="py-2.5 px-2">Chủ đề quan tâm</th>
                                             <th class="py-2.5 px-2">Trạng thái</th>
                                         </tr>
                                     </thead>
@@ -233,17 +233,17 @@
                 </section>
 
                 <!-- ====================================================== -->
-                <!-- TAB 3: CONSULTATION & ORDER BOOKINGS                   -->
+                <!-- TAB 3: EMAIL & BASIC INFO SUBSCRIPTIONS                -->
                 <!-- ====================================================== -->
                 <section id="tab-bookings" class="admin-tab-panel hidden space-y-5">
                     <div class="bg-white rounded-2xl p-5 border border-stone-200 shadow-sm flex flex-wrap items-center justify-between gap-4">
                         <div class="flex flex-wrap items-center gap-3">
-                            <input type="text" id="booking-search" oninput="renderBookingsTable()" placeholder="Tìm theo tên, SĐT, sản phẩm..." class="px-4 py-2 rounded-xl border border-stone-300 text-xs sm:text-sm focus:outline-none focus:border-[#253D49]">
+                            <input type="text" id="booking-search" oninput="renderBookingsTable()" placeholder="Tìm theo tên, Email, chủ đề..." class="px-4 py-2 rounded-xl border border-stone-300 text-xs sm:text-sm focus:outline-none focus:border-[#253D49]">
                             <select id="booking-status-filter" onchange="renderBookingsTable()" class="px-3.5 py-2 rounded-xl border border-stone-300 text-xs sm:text-sm bg-white">
                                 <option value="all">Tất cả trạng thái</option>
                                 <option value="new">Mới đăng ký</option>
-                                <option value="contacted">Đã liên hệ tư vấn</option>
-                                <option value="completed">Đã chốt đơn / Hoàn tất</option>
+                                <option value="contacted">Đã gửi Email</option>
+                                <option value="completed">Đã hoàn tất</option>
                             </select>
                         </div>
                         <button type="button" onclick="exportBookingsCSV()" class="px-4 py-2 rounded-xl bg-[#253D49] text-[#FDC671] text-xs font-bold hover:bg-[#1B2E38]">
@@ -257,11 +257,11 @@
                                 <thead>
                                     <tr class="bg-stone-50 border-b border-stone-200 text-stone-600 uppercase text-xs">
                                         <th class="py-3.5 px-4">Mã</th>
-                                        <th class="py-3.5 px-4">Phụ huynh / Đối tác</th>
-                                        <th class="py-3.5 px-4">SĐT Zalo</th>
+                                        <th class="py-3.5 px-4">Họ tên Phụ huynh</th>
+                                        <th class="py-3.5 px-4">Địa chỉ Email</th>
                                         <th class="py-3.5 px-4">Độ tuổi bé</th>
-                                        <th class="py-3.5 px-4">Sản phẩm quan tâm</th>
-                                        <th class="py-3.5 px-4">Ghi chú nhu cầu</th>
+                                        <th class="py-3.5 px-4">Chủ đề quan tâm</th>
+                                        <th class="py-3.5 px-4">Thông tin cơ bản</th>
                                         <th class="py-3.5 px-4">Trạng thái</th>
                                         <th class="py-3.5 px-4 text-right">Thao tác</th>
                                     </tr>
@@ -293,7 +293,7 @@
                                     <tr class="bg-stone-50 border-b border-stone-200 text-stone-600 uppercase text-xs">
                                         <th class="py-3.5 px-4">Mã Lead</th>
                                         <th class="py-3.5 px-4">Họ tên</th>
-                                        <th class="py-3.5 px-4">SĐT Zalo / Email</th>
+                                        <th class="py-3.5 px-4">Địa chỉ Email</th>
                                         <th class="py-3.5 px-4">Tài liệu đã tải</th>
                                         <th class="py-3.5 px-4">Nguồn trang</th>
                                         <th class="py-3.5 px-4">Thời gian</th>
@@ -395,15 +395,15 @@
                         <div class="bg-white rounded-2xl p-6 border border-stone-200 shadow-sm space-y-4">
                             <h3 class="font-bold text-base text-[#253D49]">Thông Tin Liên Hệ Miwako Việt Nam &amp; Hồ Sơ PDF</h3>
                             <div>
-                                <label class="block text-xs font-bold uppercase text-stone-600 mb-1">Hotline Tư vấn</label>
-                                <input type="text" id="set-phone" class="w-full px-3.5 py-2.5 rounded-xl border border-stone-300 text-sm">
+                                <label class="block text-xs font-bold uppercase text-stone-600 mb-1">Link Tư Vấn Online (Zalo)</label>
+                                <input type="url" id="set-zalo" class="w-full px-3.5 py-2.5 rounded-xl border border-stone-300 text-sm">
                             </div>
                             <div>
-                                <label class="block text-xs font-bold uppercase text-stone-600 mb-1">Email Nhận Thông Báo Đơn Tư Vấn</label>
+                                <label class="block text-xs font-bold uppercase text-stone-600 mb-1">Email Thông Tin Thương Hiệu</label>
                                 <input type="email" id="set-email" class="w-full px-3.5 py-2.5 rounded-xl border border-stone-300 text-sm">
                             </div>
                             <div>
-                                <label class="block text-xs font-bold uppercase text-stone-600 mb-1">Địa chỉ Văn phòng Miwako Việt Nam</label>
+                                <label class="block text-xs font-bold uppercase text-stone-600 mb-1">Đơn vị vận hành nội dung</label>
                                 <input type="text" id="set-address" class="w-full px-3.5 py-2.5 rounded-xl border border-stone-300 text-sm">
                             </div>
                             <div>
@@ -610,7 +610,7 @@
             tbody.innerHTML = bookings.slice(0, 5).map(b => `
                 <tr>
                     <td class="py-2.5 px-2 font-bold text-stone-800">${b.parentName}</td>
-                    <td class="py-2.5 px-2 font-mono text-[#253D49] font-bold">${b.phone}</td>
+                    <td class="py-2.5 px-2 font-mono text-[#253D49] font-bold">${b.email || '—'}</td>
                     <td class="py-2.5 px-2 text-stone-600">${b.productInterest}</td>
                     <td class="py-2.5 px-2">${renderStatusBadge(b.status)}</td>
                 </tr>
@@ -665,9 +665,10 @@
 
             const filtered = bookings.filter(b => {
                 const matchStatus = statusFilter === 'all' || b.status === statusFilter;
+                const emailText = (b.email || '').toLowerCase();
                 const matchQuery = !q ||
                     b.parentName.toLowerCase().includes(q) ||
-                    b.phone.toLowerCase().includes(q) ||
+                    emailText.includes(q) ||
                     b.productInterest.toLowerCase().includes(q) ||
                     (b.concern || '').toLowerCase().includes(q);
                 return matchStatus && matchQuery;
@@ -678,14 +679,14 @@
                 <tr class="hover:bg-stone-50">
                     <td class="py-3.5 px-4 font-mono text-xs text-stone-500">${b.id}</td>
                     <td class="py-3.5 px-4 font-bold text-stone-900">${b.parentName}</td>
-                    <td class="py-3.5 px-4 font-mono font-bold text-[#253D49]"><a href="tel:${b.phone}" class="hover:underline">${b.phone}</a></td>
+                    <td class="py-3.5 px-4 font-mono font-bold text-[#253D49]"><a href="mailto:${b.email || ''}" class="hover:underline">${b.email || '—'}</a></td>
                     <td class="py-3.5 px-4 text-stone-600">${b.childAge}</td>
                     <td class="py-3.5 px-4 font-semibold text-[#253D49]">${b.productInterest}</td>
                     <td class="py-3.5 px-4 text-xs text-stone-600 max-w-xs">${b.concern || '—'}</td>
                     <td class="py-3.5 px-4">
                         <select onchange="changeBookingStatus('${b.id}', this.value)" class="px-2.5 py-1 rounded-lg border border-stone-300 text-xs font-bold bg-white">
                             <option value="new" ${b.status === 'new' ? 'selected' : ''}>Mới đăng ký</option>
-                            <option value="contacted" ${b.status === 'contacted' ? 'selected' : ''}>Đã tư vấn</option>
+                            <option value="contacted" ${b.status === 'contacted' ? 'selected' : ''}>Đã gửi Email</option>
                             <option value="completed" ${b.status === 'completed' ? 'selected' : ''}>Đã hoàn tất</option>
                         </select>
                     </td>
@@ -771,9 +772,9 @@
             const social = settings.social || {};
             const ebook = settings.ebook || {};
 
-            document.getElementById('set-phone').value = social.phone || '0869.858.268';
-            document.getElementById('set-email').value = social.email || 'contact@miwako.vn';
-            document.getElementById('set-address').value = social.address || 'Trung Tâm Tư Vấn Dinh Dưỡng Miwako Việt Nam';
+            document.getElementById('set-zalo').value = social.zalo || 'https://hieucontugoc.online/zalo';
+            document.getElementById('set-email').value = social.email || 'info@miwako.vn';
+            document.getElementById('set-address').value = social.address || 'Trung Tâm Thông Tin Dinh Dưỡng Miwako Việt Nam';
             document.getElementById('set-miwako-pdf').value = ebook.miwakoPdfUrl || 'https://drive.google.com/file/d/1uQc18biNd6Yfw6cq32k9QAtRF247rU5k/view';
             document.getElementById('set-miwako-aplus-pdf').value = ebook.miwakoAPlusPdfUrl || 'https://drive.google.com/file/d/1IiShj06_KwHANPHp41j4aC8J0YSSTDN3/view';
         }
@@ -782,7 +783,7 @@
             const settings = window.miwakoDB.getSettings();
             settings.social = {
                 ...(settings.social || {}),
-                phone: document.getElementById('set-phone').value.trim(),
+                zalo: document.getElementById('set-zalo').value.trim(),
                 email: document.getElementById('set-email').value.trim(),
                 address: document.getElementById('set-address').value.trim()
             };
@@ -808,9 +809,9 @@
 
         function exportBookingsCSV() {
             const bookings = window.miwakoDB.getBookings();
-            const headers = ['ID', 'Ho Ten', 'SDT', 'Do Tuoi Be', 'San Pham Quan Tam', 'Ghi Chu', 'Trang Thai', 'Thoi Gian'];
-            const rows = bookings.map(b => [b.id, b.parentName, b.phone, b.childAge, b.productInterest, b.concern, b.status, b.createdAt]);
-            downloadCSV('miwako-tu-van-dat-hang.csv', headers, rows);
+            const headers = ['ID', 'Ho Ten', 'Email', 'Do Tuoi Be', 'Chu De Quan Tam', 'Thong Tin Co Ban', 'Trang Thai', 'Thoi Gian'];
+            const rows = bookings.map(b => [b.id, b.parentName, b.email, b.childAge, b.productInterest, b.concern, b.status, b.createdAt]);
+            downloadCSV('miwako-dang-ky-email.csv', headers, rows);
         }
 
         function exportLeadsCSV() {

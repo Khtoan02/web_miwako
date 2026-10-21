@@ -61,11 +61,18 @@
           </div>
 
           <div class="authenticity-card reveal is-visible">
-            <span class="eyebrow eyebrow--sky">Đăng Ký Tư Vấn Trực Tuyến</span>
-            <h2 style="font-size:1.65rem;margin-bottom:8px;">Gửi Yêu Cầu Tư Vấn Cho Bé</h2>
-            <p style="color:var(--color-text-secondary);margin-bottom:22px;">
-              Chuyên viên dinh dưỡng Miwako Việt Nam sẽ liên hệ qua điện thoại/Zalo trong vòng 30 phút làm việc.
+            <span class="eyebrow eyebrow--sky">Tư Vấn Online &amp; Nhận Bản Tin Email</span>
+            <h2 style="font-size:1.65rem;margin-bottom:8px;">Đồng Hành Dinh Dưỡng Cùng Cha Mẹ</h2>
+            <p style="color:var(--color-text-secondary);margin-bottom:18px;">
+              Website <strong>Miwako Việt Nam</strong> đóng vai trò cung cấp thông tin khoa học chính thống từ thương hiệu, <strong>không dùng để bán hàng</strong> và <strong>không thu thập số điện thoại</strong> của Ba/Mẹ.
             </p>
+
+            <div style="margin-bottom:22px;">
+              <a href="https://hieucontugoc.online/zalo" target="_blank" rel="noopener" class="btn btn--sunny" style="width:100%;">
+                <span>💬 Tư vấn Online trực tiếp (Zalo)</span>
+                <span class="btn__icon-circle" aria-hidden="true">↗</span>
+              </a>
+            </div>
 
             <form data-miwako-lead-form>
               <div class="form-group">
@@ -75,8 +82,8 @@
 
               <div style="display:grid;grid-template-columns:1fr 1fr;gap:14px;">
                 <div class="form-group">
-                  <label class="form-label" for="c-phone">Số điện thoại / Zalo *</label>
-                  <input class="form-control" id="c-phone" name="phone" type="tel" required placeholder="09xx xxx xxx">
+                  <label class="form-label" for="c-email">Địa chỉ Email nhận tài liệu *</label>
+                  <input class="form-control" id="c-email" name="email" type="email" required placeholder="name@email.com">
                 </div>
                 <div class="form-group">
                   <label class="form-label" for="c-age">Độ tuổi của bé</label>
@@ -85,22 +92,22 @@
               </div>
 
               <div class="form-group">
-                <label class="form-label" for="c-product">Sản phẩm cần tư vấn</label>
+                <label class="form-label" for="c-product">Chủ đề thông tin cần nhận</label>
                 <select class="form-control" id="c-product" name="productInterest">
-                  <option value="Cả hai dòng Miwako & Miwako A+">Tư vấn chọn giữa Miwako và Miwako A+</option>
-                  <option value="Miwako (Lon 700g / 400g)">Miwako — Dinh dưỡng hạt hữu cơ hàng ngày</option>
-                  <option value="Miwako A+ (Lon 700g)">Miwako A+ — Tăng cường 22 Vitamin &amp; Choline</option>
+                  <option value="Cẩm nang dinh dưỡng Miwako & Miwako A+">Cẩm nang tổng hợp Miwako &amp; Miwako A+</option>
+                  <option value="Miwako — Dinh dưỡng hạt hữu cơ hàng ngày">Thông tin dòng Miwako (Lon 700g / 400g)</option>
+                  <option value="Miwako A+ — Tăng cường 22 Vitamin & Choline">Thông tin dòng Miwako A+ (Lon 700g)</option>
                 </select>
               </div>
 
               <div class="form-group">
-                <label class="form-label" for="c-concern">Câu hỏi hoặc thể trạng hiện tại của bé</label>
-                <textarea class="form-control" id="c-concern" name="concern" rows="3" placeholder="Ví dụ: Bé dị ứng đạm bò, biếng ăn, cần tư vấn liều lượng pha..."></textarea>
+                <label class="form-label" for="c-concern">Thông tin cơ bản hoặc câu hỏi của Ba/Mẹ</label>
+                <textarea class="form-control" id="c-concern" name="concern" rows="3" placeholder="Ví dụ: Bé dị ứng đạm bò, muốn tìm hiểu thêm về chế độ dinh dưỡng thực vật..."></textarea>
               </div>
 
               <button type="submit" class="btn btn--primary" style="width:100%;">
-                <span>Hoàn tất đăng ký tư vấn</span>
-                <span class="btn__icon-circle" aria-hidden="true">↗</span>
+                <span>Đăng ký nhận thông tin qua Email</span>
+                <span class="btn__icon-circle" aria-hidden="true">→</span>
               </button>
 
               <p data-form-feedback style="display:none;margin-top:14px;padding:12px 16px;border-radius:14px;background:var(--color-organic-green-soft);color:var(--color-text-primary);font-weight:700;font-size:0.9rem;"></p>

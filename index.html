@@ -30,8 +30,8 @@
               <span>Khám phá bộ đôi</span>
               <span class="btn__icon-circle" aria-hidden="true">↓</span>
             </a>
-            <a href="#lookbook" class="btn btn--sunny">
-              <span>Xem thư viện ảnh</span>
+            <a href="https://hieucontugoc.online/zalo" target="_blank" rel="noopener" class="btn btn--sunny">
+              <span>Tư vấn Online</span>
               <span class="btn__icon-circle" aria-hidden="true">↗</span>
             </a>
           </div>
@@ -528,22 +528,28 @@
           </div>
 
           <div id="lien-he" class="authenticity-card reveal">
-            <span class="eyebrow eyebrow--yellow">Đồng Hành Cùng Cha Mẹ</span>
-            <h3 style="margin-bottom:8px;font-size:1.5rem;">Nhận Tư Vấn Dinh Dưỡng 1:1 Cho Bé</h3>
-            <p style="color:var(--color-text-secondary);margin-bottom:22px;">
-              Ba/Mẹ để lại thông tin để chuyên viên dinh dưỡng Miwako tư vấn dòng sản phẩm và cách pha phù hợp nhất với độ tuổi của con.
+            <span class="eyebrow eyebrow--yellow">Đồng Hành Chia Sẻ Cùng Cha Mẹ</span>
+            <h3 style="margin-bottom:8px;font-size:1.5rem;">Tư Vấn Online &amp; Nhận Cẩm Nang Qua Email</h3>
+            <p style="color:var(--color-text-secondary);margin-bottom:16px;">
+              Website chia sẻ kiến thức khoa học và không trực tiếp bán hàng. Ba/Mẹ có thể trò chuyện trực tiếp cùng chuyên gia hoặc để lại Email để nhận tài liệu dinh dưỡng.
             </p>
 
-            <form data-miwako-lead-form>
-              <div class="form-group">
-                <label class="form-label" for="lead-name">Họ và tên Phụ huynh *</label>
-                <input class="form-control" id="lead-name" name="parentName" type="text" required placeholder="Ví dụ: Chị Minh Anh">
+            <div style="margin-bottom:20px; padding:16px 18px; border-radius:20px; background:var(--grad-sunny-world); display:flex; align-items:center; justify-content:space-between; gap:14px; flex-wrap:wrap;">
+              <div>
+                <strong style="display:block; font-size:0.96rem;">Trò chuyện cùng Chuyên gia Dinh dưỡng</strong>
+                <span style="font-size:0.84rem; color:var(--color-text-secondary);">Hỗ trợ giải đáp kiến thức miễn phí qua Zalo</span>
               </div>
+              <a href="https://hieucontugoc.online/zalo" target="_blank" rel="noopener" class="btn btn--sunny">
+                <span>💬 Tư vấn Online</span>
+                <span class="btn__icon-circle" aria-hidden="true">↗</span>
+              </a>
+            </div>
 
+            <form data-miwako-lead-form>
               <div style="display:grid;grid-template-columns:1fr 1fr;gap:14px;">
                 <div class="form-group">
-                  <label class="form-label" for="lead-phone">Số điện thoại / Zalo *</label>
-                  <input class="form-control" id="lead-phone" name="phone" type="tel" required placeholder="09xx xxx xxx">
+                  <label class="form-label" for="lead-name">Họ tên Ba/Mẹ *</label>
+                  <input class="form-control" id="lead-name" name="parentName" type="text" required placeholder="Ví dụ: Chị Minh Anh">
                 </div>
                 <div class="form-group">
                   <label class="form-label" for="lead-age">Độ tuổi của bé</label>
@@ -552,21 +558,26 @@
               </div>
 
               <div class="form-group">
-                <label class="form-label" for="lead-product">Dòng sản phẩm quan tâm</label>
+                <label class="form-label" for="lead-email">Địa chỉ Email nhận cẩm nang *</label>
+                <input class="form-control" id="lead-email" name="email" type="email" required placeholder="vidu@gmail.com">
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="lead-product">Chủ đề thông tin quan tâm</label>
                 <select class="form-control" id="lead-product" name="productInterest">
-                  <option value="Cả hai dòng Miwako & Miwako A+">Tư vấn chọn giữa Miwako và Miwako A+</option>
-                  <option value="Miwako (Lon 700g / 400g)">Miwako — Dinh dưỡng hạt hữu cơ hàng ngày</option>
-                  <option value="Miwako A+ (Lon 700g)">Miwako A+ — Tăng cường 22 Vitamin &amp; Choline</option>
+                  <option value="Cẩm nang dinh dưỡng Miwako & Miwako A+">Cẩm nang dinh dưỡng Miwako &amp; Miwako A+</option>
+                  <option value="Chế độ dinh dưỡng cho trẻ dị ứng đạm bò / Lactose">Chế độ dinh dưỡng cho trẻ dị ứng đạm bò / Lactose</option>
+                  <option value="Thực đơn bữa phụ sữa hạt cho bé 1-6 tuổi">Thực đơn bữa phụ sữa hạt cho bé 1–6 tuổi</option>
                 </select>
               </div>
 
               <div class="form-group">
-                <label class="form-label" for="lead-concern">Nhu cầu dinh dưỡng của bé</label>
-                <textarea class="form-control" id="lead-concern" name="concern" rows="2" placeholder="Ví dụ: Bé dị ứng đạm bò, cần tăng cân hoặc ngủ ngon hơn..."></textarea>
+                <label class="form-label" for="lead-concern">Thông tin cơ bản hoặc câu hỏi của Ba/Mẹ</label>
+                <textarea class="form-control" id="lead-concern" name="concern" rows="2" placeholder="Chia sẻ thêm thông tin cơ bản về bé (không cần để lại số điện thoại)..."></textarea>
               </div>
 
               <button type="submit" class="btn btn--primary" style="width:100%;">
-                <span>Gửi yêu cầu tư vấn ngay</span>
+                <span>Đăng ký nhận cẩm nang qua Email</span>
                 <span class="btn__icon-circle" aria-hidden="true">↗</span>
               </button>
 

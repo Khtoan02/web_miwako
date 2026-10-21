@@ -5,13 +5,13 @@
  */
 
 const DB_KEYS = {
-    BOOKINGS: 'miwako_bookings_v2',
-    LEADS: 'miwako_leads_v2',
-    ANALYTICS: 'miwako_analytics_v2',
-    LIVE_HEARTBEATS: 'miwako_live_heartbeats_v2',
-    SETTINGS: 'miwako_settings_v2',
-    ADMIN_CRED: 'miwako_admin_cred_v2',
-    INIT_FLAG: 'miwako_db_initialized_v2'
+    BOOKINGS: 'miwako_bookings_v3',
+    LEADS: 'miwako_leads_v3',
+    ANALYTICS: 'miwako_analytics_v3',
+    LIVE_HEARTBEATS: 'miwako_live_heartbeats_v3',
+    SETTINGS: 'miwako_settings_v3',
+    ADMIN_CRED: 'miwako_admin_cred_v3',
+    INIT_FLAG: 'miwako_db_initialized_v3'
 };
 
 const DB_SESSION = {
@@ -65,12 +65,11 @@ class MiwakoDatabase {
 
         if (!settings.social) {
             settings.social = {
-                phone: '0869.858.268',
-                zalo: 'https://zalo.me/0869858268',
+                zalo: 'https://hieucontugoc.online/zalo',
                 facebook: 'https://www.facebook.com/miwakovietnam',
-                messenger: 'https://m.me/miwakovietnam',
-                email: 'contact@miwako.vn',
-                address: 'Trung Tâm Tư Vấn Dinh Dưỡng Miwako Việt Nam - Hà Nội & TP. Hồ Chí Minh'
+                messenger: 'https://hieucontugoc.online/zalo',
+                email: 'info@miwako.vn',
+                address: 'Trung Tâm Thông Tin Dinh Dưỡng Miwako Việt Nam'
             };
             changed = true;
         }
@@ -125,10 +124,10 @@ class MiwakoDatabase {
                 message: 'Chuyên mục Cẩm nang Dinh dưỡng đang cập nhật bài viết mới.'
             },
             'dat-lich': {
-                name: 'Đăng Ký Tư Vấn & Đặt Hàng Chính Hãng',
+                name: 'Nhận Thông Tin Qua Email & Xác Thực Chính Hãng',
                 path: '/dat-lich',
                 status: 'active',
-                message: 'Cổng đăng ký tư vấn đang nâng cấp. Quý khách vui lòng liên hệ Hotline 0869.858.268.'
+                message: 'Cổng thông tin đang nâng cấp. Quý phụ huynh vui lòng kết nối qua Tư vấn Online: hieucontugoc.online/zalo.'
             }
         };
     }
@@ -145,10 +144,10 @@ class MiwakoDatabase {
             {
                 id: 'MWK-9041',
                 parentName: 'Chị Nguyễn Minh Hạnh',
-                phone: '0912485920',
+                email: 'minhhanh.nguyen@gmail.com',
                 childAge: '28 tháng tuổi',
-                productInterest: 'Miwako A+ (Lon 700g - Tăng cường Choline, GABA & Lợi khuẩn)',
-                concern: 'Bé dị ứng đạm sữa bò (CMPA) và đang can thiệp chậm nói, muốn tìm hiểu lộ trình dùng Miwako A+ thay thế sữa công thức thông thường.',
+                productInterest: 'Miwako A+ (Lon 700g - Tăng cường Choline, GABA & 22 Vi chất)',
+                concern: 'Bé dị ứng đạm sữa bò (CMPA), muốn nhận tài liệu khoa học về lộ trình bổ sung dinh dưỡng hạt Miwako A+.',
                 status: 'new',
                 notes: '',
                 source: 'Trang Miwako A+',
@@ -157,48 +156,48 @@ class MiwakoDatabase {
             {
                 id: 'MWK-9038',
                 parentName: 'Anh Trần Quốc Bảo',
-                phone: '0987612340',
+                email: 'quocbao.tran@gmail.com',
                 childAge: '18 tháng tuổi',
-                productInterest: 'Miwako Vani Hữu Cơ (Lon 700g - Dành cho bé từ 1 tuổi)',
-                concern: 'Bé hay đầy bụng, bất dung nạp Lactose khi uống sữa động vật. Cần tư vấn cách chuyển đổi sang sữa hạt hữu cơ Miwako.',
+                productInterest: 'Miwako Hữu Cơ (Lon 700g - Dành cho bé từ 1 tuổi)',
+                concern: 'Bé hay đầy bụng, bất dung nạp Lactose. Muốn nhận cẩm nang hướng dẫn pha và chuyển đổi sang sữa hạt hữu cơ Miwako.',
                 status: 'contacted',
-                notes: 'Chuyên viên Dinh dưỡng Miwako đã gọi tư vấn cách pha ấm 40-45 độ C, gửi bảng thành phần qua Zalo.',
+                notes: 'Đã gửi cẩm nang pha ấm 40-45 độ C và bảng thành phần chi tiết qua Email.',
                 source: 'Trang Miwako',
                 createdAt: d2
             },
             {
                 id: 'MWK-9032',
-                parentName: 'Chị Lê Thu Trang (Hệ thống Mẹ & Bé)',
-                phone: '0904511288',
-                childAge: 'Đối tác Đại lý / Nhà thuốc',
-                productInterest: 'Đăng ký Đối tác / Đại lý Miwako & Miwako A+',
-                concern: 'Muốn nhận chính sách hợp tác đại lý chính hãng và bộ tài liệu chuyên môn sản phẩm Miwako & Miwako A+.',
+                parentName: 'Chị Lê Thu Trang',
+                email: 'thutrang.le@outlook.com',
+                childAge: '3 tuổi',
+                productInterest: 'Cẩm nang tổng hợp Miwako & Miwako A+',
+                concern: 'Muốn tìm hiểu sự khác nhau giữa dòng Miwako lon xanh và Miwako A+ lon vàng cho bé mẫu giáo.',
                 status: 'completed',
-                notes: 'Đã bàn giao cho bộ phận Phát triển Đối tác Thương hiệu Miwako Việt Nam.',
-                source: 'Trang Đặt Lịch',
+                notes: 'Đã gửi bộ tài liệu so sánh chuyên môn qua Email.',
+                source: 'Trang Liên Hệ',
                 createdAt: d3
             },
             {
                 id: 'MWK-9025',
                 parentName: 'Chị Phạm Hoàng Yến',
-                phone: '0938192837',
+                email: 'hoangyen.pham@gmail.com',
                 childAge: '4 tuổi',
-                productInterest: 'Combo Dùng Thử Miwako & Miwako A+',
-                concern: 'Bé theo chế độ ăn GFCF (Không Gluten - Không Casein), cần tư vấn hàm lượng vi chất 36 mục trong Miwako A+.',
+                productInterest: 'Cẩm nang dinh dưỡng thực vật GFCF (Không Gluten - Không Casein)',
+                concern: 'Bé theo chế độ ăn GFCF, cần tham khảo bảng vi chất và hướng dẫn khẩu phần hàng ngày.',
                 status: 'completed',
-                notes: 'Đã gửi hồ sơ công bố kèm hướng dẫn khẩu phần 3 muỗng/lần.',
+                notes: 'Đã gửi hồ sơ tự công bố kèm thực đơn bữa phụ qua Email.',
                 source: 'Trang Chủ',
                 createdAt: d4
             },
             {
                 id: 'MWK-9019',
                 parentName: 'Chị Vũ Ngọc Lan',
-                phone: '0973849201',
+                email: 'ngoclan.vu@gmail.com',
                 childAge: '15 tháng tuổi',
-                productInterest: 'Miwako Vani Hữu Cơ (Hộp 400g)',
-                concern: 'Bé nhẹ cân, tiêu hóa kém, muốn dùng thử hộp 400g trước khi chuyển sang lon 700g.',
+                productInterest: 'Miwako Hữu Cơ (Lon 400g & 700g)',
+                concern: 'Bé có hệ tiêu hóa nhạy cảm, muốn nhận thực đơn 5 món bữa phụ kết hợp cùng bột hạt Miwako.',
                 status: 'contacted',
-                notes: 'Đã hướng dẫn đặt hàng chính hãng tại khu vực TP.HCM.',
+                notes: 'Đã gửi cẩm nang bữa phụ qua Email.',
                 source: 'Trang Dinh Dưỡng',
                 createdAt: d5
             }
@@ -208,24 +207,24 @@ class MiwakoDatabase {
             {
                 id: 'LEAD-4012',
                 name: 'Chị Hoàng Mai Anh',
-                contact: '0918273645',
+                contact: 'maianh.hoang@gmail.com',
                 productDoc: 'Hồ sơ Công Bố Miwako A+ & Cẩm Nang GFCF',
-                source: 'Modal Tải Hồ Sơ - Trang Chủ',
+                source: 'Trang Chủ',
                 createdAt: d1
             },
             {
                 id: 'LEAD-4009',
                 name: 'BS. Nguyễn Thanh Tùng',
                 contact: 'bstrung.nhi@gmail.com',
-                productDoc: 'Bảng 36 Chỉ Tiêu Dinh Dưỡng Miwako A+ & Chứng Nhận USDA/GMP',
+                productDoc: 'Bảng Chỉ Tiêu Dinh Dưỡng Miwako A+ & Chứng Nhận USDA/GMP',
                 source: 'Trang Miwako A+',
                 createdAt: d2
             },
             {
                 id: 'LEAD-4004',
                 name: 'Chị Đỗ Bích Ngọc',
-                contact: '0983112233',
-                productDoc: 'Hồ sơ Công Bố Sản Phẩm Miwako (Vani)',
+                contact: 'bichngoc.do@gmail.com',
+                productDoc: 'Hồ sơ Công Bố Sản Phẩm Miwako',
                 source: 'Trang Miwako',
                 createdAt: d3
             }
@@ -332,12 +331,11 @@ class MiwakoDatabase {
                 autoRedirect: true
             },
             social: {
-                phone: '0869.858.268',
-                zalo: 'https://zalo.me/0869858268',
+                zalo: 'https://hieucontugoc.online/zalo',
                 facebook: 'https://www.facebook.com/miwakovietnam',
-                messenger: 'https://m.me/miwakovietnam',
-                email: 'contact@miwako.vn',
-                address: 'Trung Tâm Tư Vấn Dinh Dưỡng Miwako Việt Nam - Hà Nội & TP. Hồ Chí Minh'
+                messenger: 'https://hieucontugoc.online/zalo',
+                email: 'info@miwako.vn',
+                address: 'Trung Tâm Thông Tin Dinh Dưỡng Miwako Việt Nam'
             },
             tracking: {
                 ga4Id: '',
@@ -363,12 +361,13 @@ class MiwakoDatabase {
 
     addBooking(bookingData) {
         const bookings = this.getBookings();
+        const emailVal = (bookingData.email || '').trim();
         const newBooking = {
             id: 'MWK-' + Math.floor(1000 + Math.random() * 9000),
             parentName: (bookingData.parentName || '').trim(),
-            phone: (bookingData.phone || '').trim(),
+            email: emailVal,
             childAge: (bookingData.childAge || 'Chưa rõ').trim(),
-            productInterest: bookingData.productInterest || 'Tư vấn chung Miwako & Miwako A+',
+            productInterest: bookingData.productInterest || 'Cẩm nang dinh dưỡng Miwako & Miwako A+',
             concern: (bookingData.concern || '').trim(),
             status: 'new',
             notes: '',
@@ -379,7 +378,7 @@ class MiwakoDatabase {
         bookings.unshift(newBooking);
         localStorage.setItem(DB_KEYS.BOOKINGS, JSON.stringify(bookings));
 
-        this.recordConversion('bookings', `Đăng ký tư vấn: ${newBooking.productInterest} (${newBooking.parentName})`);
+        this.recordConversion('bookings', `Đăng ký nhận thông tin: ${newBooking.productInterest} (${newBooking.parentName})`);
         this.sendEmailNotification('booking', newBooking);
 
         return newBooking;
@@ -945,7 +944,7 @@ window.MiwakoDB = {
     addLead(payload) {
         return window.miwakoDB.addBooking({
             parentName: payload.parentName,
-            phone: payload.phone,
+            email: payload.email,
             childAge: payload.childAge,
             productInterest: payload.productInterest,
             concern: payload.concern,
