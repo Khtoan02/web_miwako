@@ -9,7 +9,7 @@
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="preload" href="../assets/fonts/fz-dom-casual.otf" as="font" type="font/otf" crossorigin>
 
     <script src="https://cdn.tailwindcss.com"></script>
@@ -18,7 +18,7 @@
             theme: {
                 extend: {
                     fontFamily: {
-                        sans: ['"Be Vietnam Pro"', 'sans-serif'],
+                        sans: ['"Nunito Sans"', 'sans-serif'],
                         dom: ['"Fz Dom Casual"', 'cursive', 'sans-serif']
                     }
                 }
@@ -32,13 +32,13 @@
     <!-- ================================================================== -->
     <!-- 1. LOGIN SCREEN OVERLAY                                            -->
     <!-- ================================================================== -->
-    <div id="admin-login-screen" class="fixed inset-0 z-50 bg-[#0D3B2E] flex items-center justify-center p-4" style="background-image: url('../assets/images/miwako-hero-bg.webp'); background-size: cover; background-position: center;">
+    <div id="admin-login-screen" class="fixed inset-0 z-50 bg-[#253D49] flex items-center justify-center p-4" style="background-image: url('../assets/images/miwako-paper-bg.webp'); background-size: cover; background-position: center;">
         <div class="absolute inset-0 bg-[#08271E]/85 backdrop-blur-sm"></div>
         <div class="relative z-10 max-w-md w-full bg-white rounded-[2rem] p-8 sm:p-10 shadow-2xl border border-stone-200">
             <div class="text-center mb-7">
-                <div class="inline-flex items-center justify-center px-5 py-2 rounded-2xl bg-[#0D3B2E] mb-4">
+                <div class="inline-flex items-center justify-center px-5 py-2 rounded-2xl bg-[#253D49] mb-4">
                     <span class="font-dom text-3xl tracking-wider">
-                        <span style="color: #FFFFFF;">MI</span><span style="color: #C5E1C6;">WA</span><span style="color: #E8E286;">KO</span>
+                        <span style="color: #FFFFFF;">MI</span><span style="color: #83C3E8;">WA</span><span style="color: #FDC671;">KO</span>
                     </span>
                 </div>
                 <h1 class="text-xl font-extrabold text-stone-900">Cổng Quản Trị Miwako Việt Nam</h1>
@@ -48,23 +48,23 @@
             <form id="admin-login-form" class="space-y-4">
                 <div>
                     <label class="block text-xs font-bold uppercase tracking-wider text-stone-700 mb-1">Tài khoản Quản trị</label>
-                    <input type="text" id="login-username" value="admin" required class="w-full px-4 py-3 rounded-xl border border-stone-300 text-sm focus:outline-none focus:border-[#0D3B2E]">
+                    <input type="text" id="login-username" value="admin" required class="w-full px-4 py-3 rounded-xl border border-stone-300 text-sm focus:outline-none focus:border-[#253D49]">
                 </div>
                 <div>
                     <label class="block text-xs font-bold uppercase tracking-wider text-stone-700 mb-1">Mật khẩu</label>
-                    <input type="password" id="login-password" value="miwako2026" required class="w-full px-4 py-3 rounded-xl border border-stone-300 text-sm focus:outline-none focus:border-[#0D3B2E]">
+                    <input type="password" id="login-password" value="miwako2026" required class="w-full px-4 py-3 rounded-xl border border-stone-300 text-sm focus:outline-none focus:border-[#253D49]">
                 </div>
                 <p id="login-error" class="hidden text-xs font-bold text-red-600 bg-red-50 p-2.5 rounded-lg text-center">
                     Tài khoản hoặc mật khẩu không chính xác!
                 </p>
-                <button type="submit" class="w-full py-3.5 rounded-xl bg-[#0D3B2E] hover:bg-[#145744] text-[#E8E286] font-extrabold text-sm transition-all shadow-lg">
+                <button type="submit" class="w-full py-3.5 rounded-xl bg-[#253D49] hover:bg-[#1B2E38] text-[#FDC671] font-extrabold text-sm transition-all shadow-lg">
                     Đăng Nhập Quản Trị
                 </button>
             </form>
 
             <div class="mt-6 pt-5 border-t border-stone-200 flex items-center justify-between text-xs text-stone-500">
                 <span>Mặc định: <code class="font-bold text-stone-700">admin / miwako2026</code></span>
-                <a href="../" class="font-bold text-[#0D3B2E] hover:underline">← Về Trang Chủ</a>
+                <a href="../" class="font-bold text-[#253D49] hover:underline">← Về Trang Chủ</a>
             </div>
         </div>
     </div>
@@ -75,22 +75,22 @@
     <div id="admin-app" class="hidden min-h-screen flex flex-col lg:flex-row">
 
         <!-- Sidebar -->
-        <aside class="w-full lg:w-72 bg-[#0D3B2E] text-white shrink-0 flex flex-col justify-between border-r border-white/10">
+        <aside class="w-full lg:w-72 bg-[#253D49] text-white shrink-0 flex flex-col justify-between border-r border-white/10">
             <div>
                 <!-- Brand Header -->
                 <div class="p-6 border-b border-white/10 flex items-center justify-between">
                     <a href="../" class="flex items-center gap-2.5">
                         <span class="font-dom text-3xl tracking-wider">
-                            <span style="color: #FFFFFF;">MI</span><span style="color: #C5E1C6;">WA</span><span style="color: #E8E286;">KO</span>
+                            <span style="color: #FFFFFF;">MI</span><span style="color: #83C3E8;">WA</span><span style="color: #FDC671;">KO</span>
                         </span>
-                        <span class="px-2 py-0.5 rounded text-[10px] font-extrabold bg-[#E8E286] text-[#0D3B2E]">ADMIN</span>
+                        <span class="px-2 py-0.5 rounded text-[10px] font-extrabold bg-[#FDC671] text-[#253D49]">ADMIN</span>
                     </a>
                     <span class="text-[11px] text-white/60 font-semibold">Miwako Việt Nam</span>
                 </div>
 
                 <!-- Navigation Tabs -->
                 <nav class="p-4 space-y-1.5" aria-label="Admin Navigation">
-                    <button type="button" onclick="switchAdminTab('overview')" data-tab-btn="overview" class="admin-tab-btn w-full flex items-center justify-between px-4 py-3 rounded-xl text-xs sm:text-sm font-bold transition-all bg-white/15 text-[#E8E286]">
+                    <button type="button" onclick="switchAdminTab('overview')" data-tab-btn="overview" class="admin-tab-btn w-full flex items-center justify-between px-4 py-3 rounded-xl text-xs sm:text-sm font-bold transition-all bg-white/15 text-[#FDC671]">
                         <span>📊 Tổng Quan KPIs</span>
                     </button>
                     <button type="button" onclick="switchAdminTab('analytics')" data-tab-btn="analytics" class="admin-tab-btn w-full flex items-center justify-between px-4 py-3 rounded-xl text-xs sm:text-sm font-semibold text-white/80 hover:bg-white/10 transition-all">
@@ -98,7 +98,7 @@
                     </button>
                     <button type="button" onclick="switchAdminTab('bookings')" data-tab-btn="bookings" class="admin-tab-btn w-full flex items-center justify-between px-4 py-3 rounded-xl text-xs sm:text-sm font-semibold text-white/80 hover:bg-white/10 transition-all">
                         <span>📋 Tư Vấn &amp; Đặt Hàng</span>
-                        <span id="badge-new-bookings" class="px-2 py-0.5 rounded-full text-[10px] font-extrabold bg-[#E8E286] text-[#0D3B2E]">0</span>
+                        <span id="badge-new-bookings" class="px-2 py-0.5 rounded-full text-[10px] font-extrabold bg-[#FDC671] text-[#253D49]">0</span>
                     </button>
                     <button type="button" onclick="switchAdminTab('leads')" data-tab-btn="leads" class="admin-tab-btn w-full flex items-center justify-between px-4 py-3 rounded-xl text-xs sm:text-sm font-semibold text-white/80 hover:bg-white/10 transition-all">
                         <span>📥 Tải Hồ Sơ Công Bố (Leads)</span>
@@ -115,7 +115,7 @@
 
             <!-- Bottom Quick Links -->
             <div class="p-4 border-t border-white/10 space-y-2 text-xs">
-                <a href="../" target="_blank" class="block w-full py-2.5 px-4 rounded-xl bg-white/10 hover:bg-white/15 text-center font-bold text-[#C5E1C6]">
+                <a href="../" target="_blank" class="block w-full py-2.5 px-4 rounded-xl bg-white/10 hover:bg-white/15 text-center font-bold text-[#83C3E8]">
                     ↗ Xem Website Công Khai
                 </a>
                 <button type="button" onclick="logoutAdmin()" class="block w-full py-2.5 px-4 rounded-xl hover:bg-red-500/20 text-center font-semibold text-red-300">
@@ -130,7 +130,7 @@
             <!-- Topbar -->
             <header class="bg-white border-b border-stone-200 px-6 py-4 flex flex-wrap items-center justify-between gap-4">
                 <div>
-                    <h2 id="admin-page-title" class="text-lg sm:text-xl font-extrabold text-[#0D3B2E]">Tổng Quan Hệ Thống Miwako &amp; Miwako A+</h2>
+                    <h2 id="admin-page-title" class="text-lg sm:text-xl font-extrabold text-[#253D49]">Tổng Quan Hệ Thống Miwako &amp; Miwako A+</h2>
                     <p class="text-xs text-stone-500">Thương hiệu Miwako Chính Hãng (Miwako Việt Nam) • Dữ liệu đồng bộ thời gian thực</p>
                 </div>
                 <div class="flex items-center gap-3">
@@ -155,12 +155,12 @@
                     <div class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-5">
                         <div class="bg-white rounded-2xl p-5 border border-stone-200 shadow-sm">
                             <div class="text-xs font-bold uppercase tracking-wider text-stone-400">Tổng Lượt Xem Trang</div>
-                            <div id="kpi-total-views" class="text-3xl font-extrabold text-[#0D3B2E] mt-2">0</div>
+                            <div id="kpi-total-views" class="text-3xl font-extrabold text-[#253D49] mt-2">0</div>
                             <div class="text-xs text-emerald-700 font-semibold mt-1">✓ Bao gồm Miwako &amp; Miwako A+</div>
                         </div>
                         <div class="bg-white rounded-2xl p-5 border border-stone-200 shadow-sm">
                             <div class="text-xs font-bold uppercase tracking-wider text-stone-400">Khách Truy Cập Duy Nhất</div>
-                            <div id="kpi-unique-visitors" class="text-3xl font-extrabold text-[#0D3B2E] mt-2">0</div>
+                            <div id="kpi-unique-visitors" class="text-3xl font-extrabold text-[#253D49] mt-2">0</div>
                             <div class="text-xs text-stone-500 mt-1">Theo dõi qua Session &amp; Visitor ID</div>
                         </div>
                         <div class="bg-white rounded-2xl p-5 border border-stone-200 shadow-sm">
@@ -179,8 +179,8 @@
                     <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
                         <div class="lg:col-span-7 bg-white rounded-2xl p-6 border border-stone-200 shadow-sm">
                             <div class="flex items-center justify-between mb-4">
-                                <h3 class="font-bold text-base text-[#0D3B2E]">Yêu Cầu Tư Vấn &amp; Đặt Hàng Mới Nhất</h3>
-                                <button type="button" onclick="switchAdminTab('bookings')" class="text-xs font-bold text-[#0D3B2E] hover:underline">Xem tất cả →</button>
+                                <h3 class="font-bold text-base text-[#253D49]">Yêu Cầu Tư Vấn &amp; Đặt Hàng Mới Nhất</h3>
+                                <button type="button" onclick="switchAdminTab('bookings')" class="text-xs font-bold text-[#253D49] hover:underline">Xem tất cả →</button>
                             </div>
                             <div class="overflow-x-auto">
                                 <table class="w-full text-left border-collapse text-xs">
@@ -198,7 +198,7 @@
                         </div>
 
                         <div class="lg:col-span-5 bg-white rounded-2xl p-6 border border-stone-200 shadow-sm">
-                            <h3 class="font-bold text-base text-[#0D3B2E] mb-4">Nhật Ký Hoạt Động Gần Đây</h3>
+                            <h3 class="font-bold text-base text-[#253D49] mb-4">Nhật Ký Hoạt Động Gần Đây</h3>
                             <div id="overview-recent-events" class="space-y-3 max-h-80 overflow-y-auto pr-1"></div>
                         </div>
                     </div>
@@ -211,19 +211,19 @@
                     <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
                         <!-- Pageviews by Path -->
                         <div class="bg-white rounded-2xl p-6 border border-stone-200 shadow-sm">
-                            <h3 class="font-bold text-base text-[#0D3B2E] mb-4">Lượt Xem Theo Trang Sản Phẩm</h3>
+                            <h3 class="font-bold text-base text-[#253D49] mb-4">Lượt Xem Theo Trang Sản Phẩm</h3>
                             <div id="analytics-pages-list" class="space-y-3 text-xs"></div>
                         </div>
 
                         <!-- Traffic Sources -->
                         <div class="bg-white rounded-2xl p-6 border border-stone-200 shadow-sm">
-                            <h3 class="font-bold text-base text-[#0D3B2E] mb-4">Nguồn Truy Cập (Traffic Sources)</h3>
+                            <h3 class="font-bold text-base text-[#253D49] mb-4">Nguồn Truy Cập (Traffic Sources)</h3>
                             <div id="analytics-sources-list" class="space-y-3 text-xs"></div>
                         </div>
 
                         <!-- CTA Clicks -->
                         <div class="bg-white rounded-2xl p-6 border border-stone-200 shadow-sm">
-                            <h3 class="font-bold text-base text-[#0D3B2E] mb-4">Hành Vi Click Nút Chuyển Đổi (CTA)</h3>
+                            <h3 class="font-bold text-base text-[#253D49] mb-4">Hành Vi Click Nút Chuyển Đổi (CTA)</h3>
                             <div id="analytics-cta-list" class="space-y-3 text-xs"></div>
                         </div>
                     </div>
@@ -235,7 +235,7 @@
                 <section id="tab-bookings" class="admin-tab-panel hidden space-y-5">
                     <div class="bg-white rounded-2xl p-5 border border-stone-200 shadow-sm flex flex-wrap items-center justify-between gap-4">
                         <div class="flex flex-wrap items-center gap-3">
-                            <input type="text" id="booking-search" oninput="renderBookingsTable()" placeholder="Tìm theo tên, SĐT, sản phẩm..." class="px-4 py-2 rounded-xl border border-stone-300 text-xs sm:text-sm focus:outline-none focus:border-[#0D3B2E]">
+                            <input type="text" id="booking-search" oninput="renderBookingsTable()" placeholder="Tìm theo tên, SĐT, sản phẩm..." class="px-4 py-2 rounded-xl border border-stone-300 text-xs sm:text-sm focus:outline-none focus:border-[#253D49]">
                             <select id="booking-status-filter" onchange="renderBookingsTable()" class="px-3.5 py-2 rounded-xl border border-stone-300 text-xs sm:text-sm bg-white">
                                 <option value="all">Tất cả trạng thái</option>
                                 <option value="new">Mới đăng ký</option>
@@ -243,7 +243,7 @@
                                 <option value="completed">Đã chốt đơn / Hoàn tất</option>
                             </select>
                         </div>
-                        <button type="button" onclick="exportBookingsCSV()" class="px-4 py-2 rounded-xl bg-[#0D3B2E] text-[#E8E286] text-xs font-bold hover:bg-[#145744]">
+                        <button type="button" onclick="exportBookingsCSV()" class="px-4 py-2 rounded-xl bg-[#253D49] text-[#FDC671] text-xs font-bold hover:bg-[#1B2E38]">
                             ⬇ Xuất File CSV
                         </button>
                     </div>
@@ -275,10 +275,10 @@
                 <section id="tab-leads" class="admin-tab-panel hidden space-y-5">
                     <div class="bg-white rounded-2xl p-5 border border-stone-200 shadow-sm flex flex-wrap items-center justify-between gap-4">
                         <div>
-                            <h3 class="font-bold text-base text-[#0D3B2E]">Danh Sách Phụ Huynh &amp; Đối Tác Tải Hồ Sơ Công Bố (PDF)</h3>
+                            <h3 class="font-bold text-base text-[#253D49]">Danh Sách Phụ Huynh &amp; Đối Tác Tải Hồ Sơ Công Bố (PDF)</h3>
                             <p class="text-xs text-stone-500">Thu thập từ biểu mẫu tải Bản Tự Công Bố Miwako &amp; Miwako A+</p>
                         </div>
-                        <button type="button" onclick="exportLeadsCSV()" class="px-4 py-2 rounded-xl bg-[#0D3B2E] text-[#E8E286] text-xs font-bold hover:bg-[#145744]">
+                        <button type="button" onclick="exportLeadsCSV()" class="px-4 py-2 rounded-xl bg-[#253D49] text-[#FDC671] text-xs font-bold hover:bg-[#1B2E38]">
                             ⬇ Xuất Leads CSV
                         </button>
                     </div>
@@ -308,7 +308,7 @@
                 <!-- ====================================================== -->
                 <section id="tab-pages" class="admin-tab-panel hidden space-y-5">
                     <div class="bg-white rounded-2xl p-6 border border-stone-200 shadow-sm">
-                        <h3 class="font-bold text-base text-[#0D3B2E] mb-1">Quản Lý Trạng Thái Hiển Thị Các Trang Công Khai</h3>
+                        <h3 class="font-bold text-base text-[#253D49] mb-1">Quản Lý Trạng Thái Hiển Thị Các Trang Công Khai</h3>
                         <p class="text-xs text-stone-500 mb-6">Bật/tắt chế độ Hoạt động hoặc Bảo trì cho từng trang của thương hiệu Miwako Việt Nam.</p>
                         <div id="pages-config-grid" class="grid grid-cols-1 md:grid-cols-2 gap-5"></div>
                     </div>
@@ -321,7 +321,7 @@
                     <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
                         <!-- Contact & PDF Links -->
                         <div class="bg-white rounded-2xl p-6 border border-stone-200 shadow-sm space-y-4">
-                            <h3 class="font-bold text-base text-[#0D3B2E]">Thông Tin Liên Hệ Miwako Việt Nam &amp; Hồ Sơ PDF</h3>
+                            <h3 class="font-bold text-base text-[#253D49]">Thông Tin Liên Hệ Miwako Việt Nam &amp; Hồ Sơ PDF</h3>
                             <div>
                                 <label class="block text-xs font-bold uppercase text-stone-600 mb-1">Hotline Tư vấn</label>
                                 <input type="text" id="set-phone" class="w-full px-3.5 py-2.5 rounded-xl border border-stone-300 text-sm">
@@ -342,7 +342,7 @@
                                 <label class="block text-xs font-bold uppercase text-stone-600 mb-1">Link Bản Tự Công Bố Miwako A+ (PDF)</label>
                                 <input type="url" id="set-miwako-aplus-pdf" class="w-full px-3.5 py-2.5 rounded-xl border border-stone-300 text-sm">
                             </div>
-                            <button type="button" onclick="saveAdminSettings()" class="px-5 py-3 rounded-xl bg-[#0D3B2E] text-[#E8E286] font-bold text-xs sm:text-sm hover:bg-[#145744]">
+                            <button type="button" onclick="saveAdminSettings()" class="px-5 py-3 rounded-xl bg-[#253D49] text-[#FDC671] font-bold text-xs sm:text-sm hover:bg-[#1B2E38]">
                                 Lưu Cấu Hình Hệ Thống
                             </button>
                         </div>
@@ -350,7 +350,7 @@
                         <!-- Backup & Password -->
                         <div class="space-y-6">
                             <div class="bg-white rounded-2xl p-6 border border-stone-200 shadow-sm space-y-4">
-                                <h3 class="font-bold text-base text-[#0D3B2E]">Đổi Mật Khẩu Quản Trị Viên</h3>
+                                <h3 class="font-bold text-base text-[#253D49]">Đổi Mật Khẩu Quản Trị Viên</h3>
                                 <div>
                                     <label class="block text-xs font-bold uppercase text-stone-600 mb-1">Mật khẩu mới</label>
                                     <input type="password" id="new-admin-pass" placeholder="Nhập mật khẩu mới..." class="w-full px-3.5 py-2.5 rounded-xl border border-stone-300 text-sm">
@@ -361,10 +361,10 @@
                             </div>
 
                             <div class="bg-white rounded-2xl p-6 border border-stone-200 shadow-sm space-y-4">
-                                <h3 class="font-bold text-base text-[#0D3B2E]">Sao Lưu &amp; Khôi Phục Dữ Liệu</h3>
+                                <h3 class="font-bold text-base text-[#253D49]">Sao Lưu &amp; Khôi Phục Dữ Liệu</h3>
                                 <p class="text-xs text-stone-500">Xuất toàn bộ dữ liệu khách hàng tư vấn, leads và cấu hình ra tệp JSON hoặc khôi phục dữ liệu mẫu.</p>
                                 <div class="flex flex-wrap gap-3">
-                                    <button type="button" onclick="exportBackupJSON()" class="px-4 py-2.5 rounded-xl bg-[#0D3B2E] text-[#E8E286] font-bold text-xs">
+                                    <button type="button" onclick="exportBackupJSON()" class="px-4 py-2.5 rounded-xl bg-[#253D49] text-[#FDC671] font-bold text-xs">
                                         ⬇ Tải Bản Sao Lưu (.JSON)
                                     </button>
                                     <button type="button" onclick="resetDemoDatabase()" class="px-4 py-2.5 rounded-xl border border-red-300 text-red-700 hover:bg-red-50 font-bold text-xs">
@@ -427,10 +427,10 @@
 
             document.querySelectorAll('.admin-tab-btn').forEach(btn => {
                 if (btn.getAttribute('data-tab-btn') === tabName) {
-                    btn.classList.add('bg-white/15', 'text-[#E8E286]', 'font-bold');
+                    btn.classList.add('bg-white/15', 'text-[#FDC671]', 'font-bold');
                     btn.classList.remove('text-white/80');
                 } else {
-                    btn.classList.remove('bg-white/15', 'text-[#E8E286]', 'font-bold');
+                    btn.classList.remove('bg-white/15', 'text-[#FDC671]', 'font-bold');
                     btn.classList.add('text-white/80');
                 }
             });
@@ -469,7 +469,7 @@
             tbody.innerHTML = bookings.slice(0, 5).map(b => `
                 <tr>
                     <td class="py-2.5 px-2 font-bold text-stone-800">${b.parentName}</td>
-                    <td class="py-2.5 px-2 font-mono text-[#0D3B2E] font-bold">${b.phone}</td>
+                    <td class="py-2.5 px-2 font-mono text-[#253D49] font-bold">${b.phone}</td>
                     <td class="py-2.5 px-2 text-stone-600">${b.productInterest}</td>
                     <td class="py-2.5 px-2">${renderStatusBadge(b.status)}</td>
                 </tr>
@@ -494,7 +494,7 @@
             pagesEl.innerHTML = Object.entries(viewsByPath).sort((a,b) => b[1] - a[1]).map(([path, count]) => `
                 <div class="flex items-center justify-between p-2.5 rounded-xl bg-stone-50">
                     <span class="font-mono font-semibold text-stone-700">${path}</span>
-                    <span class="font-extrabold text-[#0D3B2E]">${count.toLocaleString('vi-VN')} lượt xem</span>
+                    <span class="font-extrabold text-[#253D49]">${count.toLocaleString('vi-VN')} lượt xem</span>
                 </div>
             `).join('');
 
@@ -537,9 +537,9 @@
                 <tr class="hover:bg-stone-50">
                     <td class="py-3.5 px-4 font-mono text-xs text-stone-500">${b.id}</td>
                     <td class="py-3.5 px-4 font-bold text-stone-900">${b.parentName}</td>
-                    <td class="py-3.5 px-4 font-mono font-bold text-[#0D3B2E]"><a href="tel:${b.phone}" class="hover:underline">${b.phone}</a></td>
+                    <td class="py-3.5 px-4 font-mono font-bold text-[#253D49]"><a href="tel:${b.phone}" class="hover:underline">${b.phone}</a></td>
                     <td class="py-3.5 px-4 text-stone-600">${b.childAge}</td>
-                    <td class="py-3.5 px-4 font-semibold text-[#0D3B2E]">${b.productInterest}</td>
+                    <td class="py-3.5 px-4 font-semibold text-[#253D49]">${b.productInterest}</td>
                     <td class="py-3.5 px-4 text-xs text-stone-600 max-w-xs">${b.concern || '—'}</td>
                     <td class="py-3.5 px-4">
                         <select onchange="changeBookingStatus('${b.id}', this.value)" class="px-2.5 py-1 rounded-lg border border-stone-300 text-xs font-bold bg-white">
@@ -574,7 +574,7 @@
                 <tr class="hover:bg-stone-50">
                     <td class="py-3.5 px-4 font-mono text-xs text-stone-500">${l.id}</td>
                     <td class="py-3.5 px-4 font-bold text-stone-900">${l.name}</td>
-                    <td class="py-3.5 px-4 font-mono font-bold text-[#0D3B2E]">${l.contact}</td>
+                    <td class="py-3.5 px-4 font-mono font-bold text-[#253D49]">${l.contact}</td>
                     <td class="py-3.5 px-4 font-semibold text-emerald-800">${l.productDoc}</td>
                     <td class="py-3.5 px-4 text-xs text-stone-500">${l.source}</td>
                     <td class="py-3.5 px-4 text-xs text-stone-500">${formatShortTime(l.createdAt)}</td>
@@ -600,7 +600,7 @@
                     <div class="flex items-start justify-between gap-3">
                         <div>
                             <div class="font-bold text-stone-900 text-sm">${cfg.name}</div>
-                            <a href="..${cfg.path === '/' ? '/' : cfg.path + '/'}" target="_blank" class="text-xs font-mono text-[#0D3B2E] hover:underline">${cfg.path} ↗</a>
+                            <a href="..${cfg.path === '/' ? '/' : cfg.path + '/'}" target="_blank" class="text-xs font-mono text-[#253D49] hover:underline">${cfg.path} ↗</a>
                         </div>
                         <select onchange="updatePageConfigStatus('${key}', this.value)" class="px-3 py-1.5 rounded-xl border border-stone-300 text-xs font-bold bg-white">
                             <option value="active" ${cfg.status === 'active' ? 'selected' : ''}>🟢 Đang hoạt động</option>

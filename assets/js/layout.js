@@ -1,6 +1,6 @@
 /**
  * Unified Layout Engine (Header, Footer, Lead Modal, Maintenance Gate, Tracking)
- * Brand: Miwako & Miwako A+ Vietnam Official (Dale & Cecil)
+ * Brand: Miwako & Miwako A+ Vietnam Official (Fresh Natural Minimalism)
  */
 
 function getBasePath() {
@@ -63,9 +63,7 @@ async function checkGlobalPageStatus() {
                 window.miwakoDB.saveSettings(localSettings);
             }
         }
-    } catch (e) {
-        // Fallback to LocalStorage config
-    }
+    } catch (e) {}
 
     const pageConfig = window.miwakoDB.getPageConfigByPathname(window.location.pathname);
     if (!pageConfig || pageConfig.status === 'active') return;
@@ -75,18 +73,18 @@ async function checkGlobalPageStatus() {
     const badgeText = isMaintenance ? 'BẢO TRÌ HỆ THỐNG' : 'TẠM NGƯNG TRUY CẬP';
 
     document.body.innerHTML = `
-        <div class="min-h-screen bg-[#0D3B2E] flex flex-col items-center justify-center p-6 text-center relative overflow-hidden">
-            <div class="max-w-lg w-full bg-white rounded-[2rem] p-8 sm:p-12 shadow-2xl relative z-10">
-                <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-xs font-bold uppercase tracking-widest bg-amber-100 text-amber-800 mb-6">
+        <div class="min-h-screen bg-[#F5F9F4] flex flex-col items-center justify-center p-6 text-center">
+            <div class="max-w-lg w-full bg-white rounded-[24px] p-8 sm:p-12 shadow-sm border border-[#253D49]/10">
+                <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-bold uppercase tracking-wider bg-[#FDC671]/30 text-[#253D49] mb-5">
                     ${badgeText}
                 </span>
-                <h1 class="font-dom text-3xl sm:text-4xl text-[#0D3B2E] mb-4">${title}</h1>
-                <p class="text-stone-600 text-base leading-relaxed mb-8">${pageConfig.message || 'Trang đang được cập nhật nội dung mới.'}</p>
+                <h1 class="text-2xl sm:text-3xl font-extrabold text-[#253D49] mb-3">${title}</h1>
+                <p class="text-[#253D49]/80 text-base leading-relaxed mb-8">${pageConfig.message || 'Trang đang được cập nhật nội dung mới.'}</p>
                 <div class="flex flex-col sm:flex-row gap-3 justify-center">
-                    <a href="/" class="px-6 py-3.5 rounded-full bg-[#0D3B2E] text-white font-bold text-sm hover:bg-[#145744] transition-all">
+                    <a href="/" class="btn-miwako-primary">
                         Về Trang Chủ Miwako
                     </a>
-                    <a href="tel:0869858268" class="px-6 py-3.5 rounded-full border border-stone-300 text-stone-700 font-bold text-sm hover:bg-stone-50 transition-all">
+                    <a href="tel:0869858268" class="btn-miwako-secondary">
                         Hotline: 0869.858.268
                     </a>
                 </div>
@@ -101,101 +99,82 @@ function renderHeader() {
     const base = getBasePath();
 
     headerPlaceholder.innerHTML = `
-        <header id="navbar" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 px-3 sm:px-6 lg:px-10 pt-3 sm:pt-4">
-            <div class="max-w-7xl mx-auto bg-[#0D3B2E]/95 backdrop-blur-xl border border-white/15 rounded-full px-4 sm:px-7 py-2.5 sm:py-3 shadow-[0_14px_38px_-10px_rgba(13,59,46,0.45)] flex items-center justify-between">
+        <header id="navbar" class="sticky top-0 left-0 right-0 z-50 bg-white/95 backdrop-blur-md border-b border-[#253D49]/10 transition-colors duration-200">
+            <div class="miwako-container h-20 flex items-center justify-between gap-6">
                 
-                <!-- Brand Lockup -->
-                <a href="${base === '.' ? '/' : '../'}" class="flex items-center gap-3 group focus:outline-none" aria-label="Trang chủ Miwako Việt Nam">
-                    <div class="flex items-center gap-2">
-                        <span class="font-dom text-2xl sm:text-3xl tracking-wider leading-none select-none drop-shadow-sm">
-                            <span style="color: #FFFFFF;">MI</span><span style="color: #C5E1C6;">WA</span><span style="color: #E8E286;">KO</span>
-                        </span>
-                        <span class="hidden xl:inline-flex items-center px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase tracking-widest bg-white/10 text-[#E8E286] border border-white/15">
-                            Malaysia Organic
-                        </span>
-                    </div>
+                <!-- Left: Official Miwako Logo Asset -->
+                <a href="${base === '.' ? '/' : '../'}" class="flex items-center gap-3 shrink-0 focus:outline-none" aria-label="Trang chủ Miwako Việt Nam">
+                    <img src="${base}/assets/images/logos/logo-miwako.webp" alt="MIWAKO" class="h-8 sm:h-9 w-auto object-contain">
                 </a>
 
-                <!-- Desktop Navigation -->
-                <nav class="hidden lg:flex items-center gap-1 xl:gap-2" aria-label="Menu chính">
-                    <a href="${base === '.' ? '/' : '../'}" data-nav="home" class="nav-link px-3.5 py-2 rounded-full text-sm font-semibold text-white/85 hover:text-white hover:bg-white/10 transition-all">
-                        Trang Chủ
-                    </a>
-                    <a href="${base}/miwako/" data-nav="miwako" class="nav-link px-3.5 py-2 rounded-full text-sm font-semibold text-white/85 hover:text-white hover:bg-white/10 transition-all flex items-center gap-1.5">
-                        <span class="w-2 h-2 rounded-full bg-[#C5E1C6]"></span>
-                        Miwako
-                    </a>
-                    <a href="${base}/miwako-a-plus/" data-nav="miwako-a-plus" class="nav-link px-3.5 py-2 rounded-full text-sm font-semibold text-white/85 hover:text-white hover:bg-white/10 transition-all flex items-center gap-1.5">
-                        <span class="w-2 h-2 rounded-full bg-[#E8E286]"></span>
-                        Miwako A+
-                        <span class="px-1.5 py-0.5 text-[10px] font-extrabold rounded bg-[#E8E286] text-[#0D3B2E] leading-none">A+</span>
-                    </a>
-                    <a href="${base}/cau-chuyen-thuong-hieu/" data-nav="cau-chuyen" class="nav-link px-3.5 py-2 rounded-full text-sm font-semibold text-white/85 hover:text-white hover:bg-white/10 transition-all">
-                        Câu Chuyện Thương Hiệu
-                    </a>
-                    <a href="${base}/dinh-duong/" data-nav="dinh-duong" class="nav-link px-3.5 py-2 rounded-full text-sm font-semibold text-white/85 hover:text-white hover:bg-white/10 transition-all">
-                        Dinh Dưỡng Hữu Cơ
-                    </a>
-                </nav>
+                <!-- Right: Concise Navigation & CTA -->
+                <div class="hidden lg:flex items-center gap-8">
+                    <nav class="flex items-center gap-7" aria-label="Menu chính">
+                        <a href="${base === '.' ? '/' : '../'}" data-nav="home" class="nav-link text-[15px] font-semibold text-[#253D49]/80 hover:text-[#253D49] transition-colors py-1">
+                            Trang chủ
+                        </a>
+                        <a href="${base}/miwako/" data-nav="miwako" class="nav-link text-[15px] font-semibold text-[#253D49]/80 hover:text-[#253D49] transition-colors py-1">
+                            Miwako
+                        </a>
+                        <a href="${base}/miwako-a-plus/" data-nav="miwako-a-plus" class="nav-link text-[15px] font-semibold text-[#253D49]/80 hover:text-[#253D49] transition-colors py-1">
+                            Miwako A+
+                        </a>
+                        <a href="${base}/dinh-duong/" data-nav="dinh-duong" class="nav-link text-[15px] font-semibold text-[#253D49]/80 hover:text-[#253D49] transition-colors py-1">
+                            Dinh dưỡng
+                        </a>
+                        <a href="${base}/cau-chuyen-thuong-hieu/" data-nav="cau-chuyen" class="nav-link text-[15px] font-semibold text-[#253D49]/80 hover:text-[#253D49] transition-colors py-1">
+                            Câu chuyện
+                        </a>
+                        <a href="${base}/dat-lich/" data-nav="dat-lich" class="nav-link text-[15px] font-semibold text-[#253D49]/80 hover:text-[#253D49] transition-colors py-1">
+                            Liên hệ
+                        </a>
+                    </nav>
 
-                <!-- Desktop Actions -->
-                <div class="hidden lg:flex items-center gap-2.5">
-                    <button type="button" onclick="openLeadModal('Hồ Sơ Công Bố & Cẩm Nang Miwako')" class="px-4 py-2 rounded-full text-xs font-bold text-[#E8E286] border border-[#E8E286]/40 hover:bg-[#E8E286]/15 transition-all flex items-center gap-1.5">
-                        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
-                        Hồ Sơ Công Bố
-                    </button>
-                    <a href="${base}/dat-lich/" data-nav="dat-lich" onclick="if(window.miwakoDB) window.miwakoDB.trackCTAClick('Header - Tư Vấn & Đặt Hàng')" class="px-5 py-2.5 rounded-full text-xs sm:text-sm font-bold bg-[#E8E286] text-[#0D3B2E] hover:bg-[#f3ee9c] transition-all shadow-md flex items-center gap-1.5">
-                        <span>Tư Vấn & Đặt Hàng</span>
-                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
-                    </a>
+                    <div class="flex items-center gap-3 pl-2 border-l border-[#253D49]/10">
+                        <a href="${base}/dat-lich/" onclick="if(window.miwakoDB) window.miwakoDB.trackCTAClick('Header - Tư Vấn Dinh Dưỡng')" class="px-5 py-2.5 rounded-[14px] text-[15px] font-bold bg-[#FDC671] text-[#253D49] hover:bg-[#f7bc60] transition-colors">
+                            Tư vấn dinh dưỡng
+                        </a>
+                    </div>
                 </div>
 
                 <!-- Mobile Menu Trigger -->
-                <div class="flex items-center gap-2 lg:hidden">
-                    <a href="${base}/dat-lich/" class="px-3.5 py-1.5 rounded-full text-xs font-bold bg-[#E8E286] text-[#0D3B2E]">
-                        Tư vấn
+                <div class="flex items-center gap-2.5 lg:hidden">
+                    <a href="${base}/dat-lich/" class="px-3.5 py-2 rounded-[12px] text-[14px] font-bold bg-[#FDC671] text-[#253D49]">
+                        Liên hệ
                     </a>
-                    <button id="mobile-menu-btn" type="button" class="w-10 h-10 rounded-full bg-white/10 text-white flex items-center justify-center focus:outline-none" aria-label="Mở menu">
-                        <svg id="menu-icon-open" class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M4 6h16M4 12h16M4 18h16"/></svg>
-                        <svg id="menu-icon-close" class="w-5 h-5 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M6 18L18 6M6 6l12 12"/></svg>
+                    <button id="mobile-menu-btn" type="button" class="w-10 h-10 rounded-[12px] bg-[#F5F9F4] text-[#253D49] border border-[#253D49]/10 flex items-center justify-center focus:outline-none" aria-label="Mở menu">
+                        <svg id="menu-icon-open" class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+                        <svg id="menu-icon-close" class="w-5 h-5 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
                     </button>
                 </div>
             </div>
 
             <!-- Mobile Drawer -->
-            <div id="mobile-menu" class="hidden lg:hidden mt-2 max-w-7xl mx-auto bg-[#0D3B2E] border border-white/15 rounded-3xl p-5 shadow-2xl text-white">
-                <div class="grid grid-cols-2 gap-3 mb-4">
-                    <a href="${base}/miwako/" class="bg-white/10 hover:bg-white/15 rounded-2xl p-3 flex items-center gap-3 border border-white/10">
-                        <img src="${base}/assets/images/products/miwako.webp" alt="Miwako" fetchpriority="low" class="w-12 h-12 object-contain shrink-0">
+            <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-[#253D49]/10 px-5 py-6 shadow-lg">
+                <div class="grid grid-cols-2 gap-3 mb-5">
+                    <a href="${base}/miwako/" class="bg-[#EBF5FB] rounded-[16px] p-3.5 flex items-center gap-3 border border-[#83C3E8]/30">
+                        <img src="${base}/assets/images/products/miwako.webp" alt="Thực phẩm bổ sung Miwako" fetchpriority="low" class="w-12 h-12 object-contain shrink-0">
                         <div>
-                            <div class="font-dom text-base text-[#C5E1C6]">MIWAKO</div>
-                            <div class="text-[11px] text-white/75">Vani Hữu Cơ • 1+ tuổi</div>
+                            <div class="text-[15px] font-extrabold text-[#253D49]">Miwako</div>
+                            <div class="text-[12px] text-[#253D49]/75">Dinh dưỡng nền tảng</div>
                         </div>
                     </a>
-                    <a href="${base}/miwako-a-plus/" class="bg-white/10 hover:bg-white/15 rounded-2xl p-3 flex items-center gap-3 border border-[#E8E286]/30">
-                        <img src="${base}/assets/images/products/miwako-a-plus-hero.webp" alt="Miwako A+" fetchpriority="low" class="w-12 h-12 object-contain shrink-0">
+                    <a href="${base}/miwako-a-plus/" class="bg-[#FFF7E8] rounded-[16px] p-3.5 flex items-center gap-3 border border-[#FDC671]/40">
+                        <img src="${base}/assets/images/products/miwako-a-plus.webp" alt="Thực phẩm bổ sung Miwako A+" fetchpriority="low" class="w-12 h-12 object-contain shrink-0">
                         <div>
-                            <div class="font-dom text-base text-[#E8E286]">MIWAKO A+</div>
-                            <div class="text-[11px] text-white/75">36 Vi chất • Chuyên biệt</div>
+                            <div class="text-[15px] font-extrabold text-[#253D49]">Miwako A+</div>
+                            <div class="text-[12px] text-[#253D49]/75">Công thức 36 vi chất</div>
                         </div>
                     </a>
                 </div>
-                <div class="flex flex-col space-y-1 border-t border-white/10 pt-3">
-                    <a href="${base === '.' ? '/' : '../'}" class="px-4 py-2.5 rounded-xl text-sm font-semibold hover:bg-white/10">Trang Chủ Thương Hiệu</a>
-                    <a href="${base}/miwako/" class="px-4 py-2.5 rounded-xl text-sm font-semibold hover:bg-white/10">Sản Phẩm Miwako (Vani Tự Nhiên)</a>
-                    <a href="${base}/miwako-a-plus/" class="px-4 py-2.5 rounded-xl text-sm font-semibold hover:bg-white/10">Sản Phẩm Miwako A+ (Công Thức 36 Vi Chất)</a>
-                    <a href="${base}/cau-chuyen-thuong-hieu/" class="px-4 py-2.5 rounded-xl text-sm font-semibold hover:bg-white/10">Câu Chuyện Thương Hiệu Dale & Cecil</a>
-                    <a href="${base}/dinh-duong/" class="px-4 py-2.5 rounded-xl text-sm font-semibold hover:bg-white/10">Cẩm Nang Dinh Dưỡng Hữu Cơ</a>
-                    <a href="${base}/dat-lich/" class="px-4 py-2.5 rounded-xl text-sm font-semibold hover:bg-white/10 text-[#E8E286]">Đăng Ký Tư Vấn & Đặt Hàng</a>
-                </div>
-                <div class="mt-4 pt-3 border-t border-white/10 flex flex-col sm:flex-row gap-2.5">
-                    <button type="button" onclick="openLeadModal('Hồ Sơ Công Bố & Cẩm Nang Miwako')" class="w-full py-3 rounded-xl text-xs font-bold bg-white/10 text-[#E8E286] border border-[#E8E286]/30">
-                        Tải Hồ Sơ Công Bố (PDF)
-                    </button>
-                    <a href="tel:0869858268" class="w-full py-3 rounded-xl text-xs font-bold bg-[#E8E286] text-[#0D3B2E] text-center">
-                        Gọi Hotline: 0869.858.268
-                    </a>
-                </div>
+                <nav class="flex flex-col space-y-1">
+                    <a href="${base === '.' ? '/' : '../'}" class="px-3 py-2.5 rounded-[12px] text-[15px] font-semibold text-[#253D49] hover:bg-[#F5F9F4]">Trang chủ</a>
+                    <a href="${base}/miwako/" class="px-3 py-2.5 rounded-[12px] text-[15px] font-semibold text-[#253D49] hover:bg-[#F5F9F4]">Sản phẩm Miwako</a>
+                    <a href="${base}/miwako-a-plus/" class="px-3 py-2.5 rounded-[12px] text-[15px] font-semibold text-[#253D49] hover:bg-[#F5F9F4]">Sản phẩm Miwako A+</a>
+                    <a href="${base}/dinh-duong/" class="px-3 py-2.5 rounded-[12px] text-[15px] font-semibold text-[#253D49] hover:bg-[#F5F9F4]">Kiến thức dinh dưỡng</a>
+                    <a href="${base}/cau-chuyen-thuong-hieu/" class="px-3 py-2.5 rounded-[12px] text-[15px] font-semibold text-[#253D49] hover:bg-[#F5F9F4]">Câu chuyện thương hiệu</a>
+                    <a href="${base}/dat-lich/" class="px-3 py-2.5 rounded-[12px] text-[15px] font-semibold text-[#253D49] hover:bg-[#F5F9F4]">Liên hệ & Tư vấn</a>
+                </nav>
             </div>
         </header>
     `;
@@ -207,86 +186,77 @@ function renderFooter() {
     const base = getBasePath();
 
     footerPlaceholder.innerHTML = `
-        <footer class="bg-[#08271E] text-white pt-16 pb-12 border-t border-white/10 relative overflow-hidden">
-            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        <footer class="bg-[#253D49] text-white pt-16 pb-12 border-t border-[#253D49]">
+            <div class="miwako-container">
                 
-                <!-- Top Partner Banner -->
-                <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 pb-12 border-b border-white/10 items-start">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 pb-12 border-b border-white/12 items-start">
                     
-                    <!-- Col 1: Brand Lockup & Story -->
+                    <!-- Col 1: Official Logo & Brand Positioning -->
                     <div class="lg:col-span-5 space-y-4">
-                        <div class="flex items-center gap-3">
-                            <span class="font-dom text-3xl sm:text-4xl tracking-wider">
-                                <span style="color: #FFFFFF;">MI</span><span style="color: #C5E1C6;">WA</span><span style="color: #E8E286;">KO</span>
-                            </span>
-                            <span class="px-3 py-1 rounded-full text-xs font-bold bg-white/10 text-[#C5E1C6] border border-white/15">
-                                Dale & Cecil • Since 2012
-                            </span>
-                        </div>
-                        <p class="text-white/80 text-sm leading-relaxed max-w-md">
-                            Thương hiệu dinh dưỡng thực vật hữu cơ hàng đầu từ hạt Quinoa, hạt Kê và Gạo lứt nảy mầm. Không Đạm Sữa Bò (Casein), Không Lactose, Không Đậu Nành, Không Gluten — êm dịu cho hệ tiêu hóa và sự phát triển toàn diện của trẻ.
+                        <a href="${base === '.' ? '/' : '../'}" class="inline-block">
+                            <img src="${base}/assets/images/logos/logo-miwako-light.webp" alt="MIWAKO" loading="lazy" class="h-9 w-auto object-contain">
+                        </a>
+                        <p class="text-white/80 text-[15px] leading-relaxed max-w-md">
+                            Thương hiệu thực phẩm bổ sung dinh dưỡng thực vật hữu cơ từ hạt Diêm Mạch (Quinoa), hạt Kê và Gạo lứt nảy mầm — nghiên cứu bởi Dale &amp; Cecil (Malaysia), đồng hành cùng sự phát triển tự nhiên của trẻ em Việt Nam.
                         </p>
-                        <div class="flex flex-wrap items-center gap-4 pt-2">
-                            <div class="bg-white rounded-xl px-3.5 py-2 flex items-center justify-center h-11">
-                                <img src="${base}/assets/images/logos/logo-dalececil.svg" alt="Dale & Cecil Malaysia" loading="lazy" class="h-7 w-auto object-contain">
+                        <div class="flex flex-wrap items-center gap-3 pt-2">
+                            <div class="bg-white rounded-[12px] px-3.5 py-2 flex items-center justify-center h-10">
+                                <img src="${base}/assets/images/logos/logo-dalececil.svg" alt="Dale & Cecil Malaysia" loading="lazy" class="h-6 w-auto object-contain">
                             </div>
-                            <div class="bg-white rounded-xl px-3.5 py-2 flex items-center justify-center h-11">
-                                <img src="${base}/assets/images/logos/logo-omega.webp" alt="Omega Health Products" loading="lazy" class="h-7 w-auto object-contain">
+                            <div class="bg-white rounded-[12px] px-3.5 py-2 flex items-center justify-center h-10">
+                                <img src="${base}/assets/images/logos/logo-omega.webp" alt="Omega Health Products" loading="lazy" class="h-6 w-auto object-contain">
                             </div>
                         </div>
                     </div>
 
-                    <!-- Col 2: Dòng Sản Phẩm & Hồ Sơ Pháp Lý -->
+                    <!-- Col 2: Sản Phẩm & Kiến Thức -->
                     <div class="lg:col-span-3 space-y-3">
-                        <h3 class="text-xs font-bold uppercase tracking-widest text-[#E8E286]">Sản Phẩm & Hồ Sơ Công Bố</h3>
-                        <ul class="space-y-2.5 text-sm text-white/80">
-                            <li><a href="${base}/miwako/" class="hover:text-[#E8E286] transition-colors">Thực phẩm bổ sung Miwako (Vani)</a></li>
-                            <li><a href="${base}/miwako-a-plus/" class="hover:text-[#E8E286] transition-colors">Thực phẩm bổ sung Miwako A+</a></li>
-                            <li><a href="${base}/cau-chuyen-thuong-hieu/" class="hover:text-[#E8E286] transition-colors">Nhà máy Omega & Dale & Cecil</a></li>
-                            <li><a href="${base}/dinh-duong/" class="hover:text-[#E8E286] transition-colors">Chế độ ăn GFCF & Dị ứng đạm sữa bò</a></li>
+                        <h3 class="text-[14px] font-bold uppercase tracking-wider text-[#FDC671]">Danh mục thông tin</h3>
+                        <ul class="space-y-2.5 text-[15px] text-white/80">
+                            <li><a href="${base}/miwako/" class="hover:text-white transition-colors">Thực phẩm bổ sung Miwako</a></li>
+                            <li><a href="${base}/miwako-a-plus/" class="hover:text-white transition-colors">Thực phẩm bổ sung Miwako A+</a></li>
+                            <li><a href="${base}/dinh-duong/" class="hover:text-white transition-colors">Kiến thức dinh dưỡng thực vật</a></li>
+                            <li><a href="${base}/cau-chuyen-thuong-hieu/" class="hover:text-white transition-colors">Câu chuyện thương hiệu</a></li>
                             <li>
-                                <a href="https://drive.google.com/file/d/1uQc18biNd6Yfw6cq32k9QAtRF247rU5k/view" target="_blank" rel="noopener" class="text-[#C5E1C6] hover:underline flex items-center gap-1.5">
-                                    <span>📄 Hồ Sơ Công Bố Miwako (PDF)</span>
+                                <a href="https://drive.google.com/file/d/1uQc18biNd6Yfw6cq32k9QAtRF247rU5k/view" target="_blank" rel="noopener" class="text-[#B9D39A] hover:underline">
+                                    Hồ sơ công bố Miwako (PDF)
                                 </a>
                             </li>
                             <li>
-                                <a href="https://drive.google.com/file/d/1IiShj06_KwHANPHp41j4aC8J0YSSTDN3/view" target="_blank" rel="noopener" class="text-[#E8E286] hover:underline flex items-center gap-1.5">
-                                    <span>📄 Hồ Sơ Công Bố Miwako A+ (PDF)</span>
+                                <a href="https://drive.google.com/file/d/1IiShj06_KwHANPHp41j4aC8J0YSSTDN3/view" target="_blank" rel="noopener" class="text-[#FDC671] hover:underline">
+                                    Hồ sơ công bố Miwako A+ (PDF)
                                 </a>
                             </li>
                         </ul>
                     </div>
 
-                    <!-- Col 3: Trung Tâm Tư Vấn Thương Hiệu Miwako Việt Nam -->
+                    <!-- Col 3: Liên Hệ Chính Thức -->
                     <div class="lg:col-span-4 space-y-3">
-                        <h3 class="text-xs font-bold uppercase tracking-widest text-[#E8E286]">Thương Hiệu Miwako Chính Hãng Việt Nam</h3>
-                        <div class="bg-white/5 border border-white/10 rounded-2xl p-4 space-y-2 text-xs sm:text-sm text-white/85">
-                            <p class="font-bold text-white">MIWAKO VIỆT NAM (DALE &amp; CECIL OFFICIAL)</p>
-                            <p>Nghiên cứu &amp; Sản xuất: <span class="font-semibold text-[#C5E1C6]">Dale &amp; Cecil • Omega Health (Malaysia)</span></p>
-                            <p>Văn phòng đại diện: <span data-social-address>Trung Tâm Tư Vấn Dinh Dưỡng Miwako Việt Nam</span></p>
-                            <p>Hotline Chuyên gia: <a href="tel:0869858268" data-social-phone class="font-bold text-[#E8E286] hover:underline">0869.858.268</a></p>
+                        <h3 class="text-[14px] font-bold uppercase tracking-wider text-[#FDC671]">Miwako Việt Nam</h3>
+                        <div class="bg-white/6 border border-white/12 rounded-[20px] p-5 space-y-2.5 text-[14px] text-white/85">
+                            <p class="font-bold text-white text-[15px]">TRUNG TÂM TƯ VẤN DINH DƯỠNG MIWAKO VIỆT NAM</p>
+                            <p>Xuất xứ: <span class="font-semibold text-[#B9D39A]">Dale &amp; Cecil • Omega Health (Malaysia)</span></p>
+                            <p>Địa chỉ: <span data-social-address>Hà Nội &amp; TP. Hồ Chí Minh</span></p>
+                            <p>Hotline tư vấn: <a href="tel:0869858268" data-social-phone class="font-bold text-[#FDC671] hover:underline">0869.858.268</a></p>
                             <p>Email: <a href="mailto:contact@miwako.vn" data-social-email class="hover:underline">contact@miwako.vn</a></p>
                         </div>
                     </div>
                 </div>
 
-                <!-- Mandatory Food Safety & Medical Disclaimer -->
-                <div class="mt-8 bg-white/5 border border-white/10 rounded-2xl p-4 sm:p-5 text-xs text-white/75 leading-relaxed">
-                    <p class="font-bold text-[#E8E286] uppercase tracking-wider mb-1">Khuyến cáo & Lưu ý Pháp lý:</p>
+                <!-- Mandatory Legal Notice -->
+                <div class="mt-8 bg-white/5 border border-white/10 rounded-[18px] p-4 sm:p-5 text-[13px] text-white/75 leading-relaxed">
+                    <p class="font-bold text-[#FDC671] mb-1">Khuyến cáo &amp; Lưu ý Pháp lý:</p>
                     <p>
-                        Sản phẩm <strong>Miwako</strong> và <strong>Miwako A+</strong> là thực phẩm bổ sung dinh dưỡng từ thực vật hữu cơ nhập khẩu nguyên lon từ Malaysia, <strong>không phải là thuốc và không có tác dụng thay thế thuốc chữa bệnh</strong>. Sữa mẹ là thức ăn tốt nhất cho sức khỏe và sự phát triển toàn diện của trẻ nhỏ. Mọi thông tin dinh dưỡng trên website mang tính chất tham khảo khoa học, không thay thế chẩn đoán hay chỉ định y khoa cá nhân.
+                        Thực phẩm bổ sung <strong>Miwako</strong> và <strong>Miwako A+</strong> là sản phẩm dinh dưỡng từ thực vật hữu cơ nhập khẩu nguyên hộp từ Malaysia, <strong>không phải là thuốc và không có tác dụng thay thế thuốc chữa bệnh</strong>. Sữa mẹ là thức ăn tốt nhất cho sức khỏe và sự phát triển toàn diện của trẻ nhỏ.
                     </p>
                 </div>
 
-                <!-- Bottom Copyright & Admin Link -->
-                <div class="mt-8 pt-6 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-white/60">
-                    <p>© 2026 Bản quyền thuộc Thương hiệu Miwako Việt Nam (Dale &amp; Cecil Malaysia). Bảo lưu mọi quyền.</p>
-                    <div class="flex items-center gap-5">
-                        <a href="${base}/dat-lich/" class="hover:text-white transition-colors">Đăng ký Đối tác / Đại lý</a>
-                        <a href="${base}/admin/" class="hover:text-[#E8E286] transition-colors flex items-center gap-1">
-                            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/></svg>
-                            Quản trị hệ thống (Admin)
-                        </a>
+                <!-- Bottom Copyright -->
+                <div class="mt-8 pt-6 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-4 text-[13px] text-white/65">
+                    <p>© 2026 Bản quyền thuộc Thương hiệu Miwako Việt Nam (Dale &amp; Cecil). Bảo lưu mọi quyền.</p>
+                    <div class="flex items-center gap-6">
+                        <a href="${base}/dat-lich/" class="hover:text-white transition-colors">Liên hệ đối tác</a>
+                        <a href="${base}/admin/" class="hover:text-[#FDC671] transition-colors">Quản trị hệ thống</a>
                     </div>
                 </div>
 
@@ -300,45 +270,48 @@ function renderLeadModal() {
     const base = getBasePath();
 
     const modalHTML = `
-        <div id="ebook-modal" class="fixed inset-0 z-[9999] hidden items-center justify-center p-4 bg-black/75 backdrop-blur-sm">
-            <div class="bg-white rounded-[2rem] max-w-lg w-full p-6 sm:p-8 shadow-2xl relative border border-stone-200 animate-fade-in">
-                <button type="button" onclick="closeLeadModal()" class="absolute top-4 right-4 w-9 h-9 rounded-full bg-stone-100 hover:bg-stone-200 text-stone-700 flex items-center justify-center font-bold" aria-label="Đóng">
+        <div id="ebook-modal" class="fixed inset-0 z-[9999] hidden items-center justify-center p-4 bg-[#253D49]/60 backdrop-blur-sm">
+            <div class="bg-white rounded-[24px] max-w-lg w-full p-6 sm:p-8 shadow-xl relative border border-[#253D49]/10">
+                <button type="button" onclick="closeLeadModal()" class="absolute top-4 right-4 w-9 h-9 rounded-full bg-[#F5F9F4] hover:bg-[#EBF5FB] text-[#253D49] flex items-center justify-center font-bold" aria-label="Đóng">
                     ✕
                 </button>
-                <div class="flex items-center gap-3 mb-4">
-                    <img src="${base}/assets/images/products/miwako-group.webp" alt="Miwako & Miwako A+" fetchpriority="low" class="w-16 h-16 object-contain rounded-xl bg-[#F4F7F4] p-1.5 border border-stone-200">
+                <div class="flex items-center gap-4 mb-4">
+                    <div class="flex items-center -space-x-2 bg-[#F5F9F4] p-2 rounded-[16px] border border-[#253D49]/10 shrink-0">
+                        <img src="${base}/assets/images/products/miwako.webp" alt="Miwako" fetchpriority="low" class="w-11 h-12 object-contain">
+                        <img src="${base}/assets/images/products/miwako-a-plus.webp" alt="Miwako A+" fetchpriority="low" class="w-11 h-12 object-contain">
+                    </div>
                     <div>
-                        <span class="inline-block px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase tracking-wider bg-[#0D3B2E] text-[#E8E286]">
-                            Tài Liệu Khoa Học Chính Thức Miwako
+                        <span class="inline-block px-2.5 py-0.5 rounded-full text-[12px] font-bold bg-[#EBF5FB] text-[#253D49]">
+                            Tài liệu xác thực chính thức
                         </span>
-                        <h3 id="lead-modal-title" class="font-dom text-xl sm:text-2xl text-[#0D3B2E] mt-1">
-                            Hồ Sơ Công Bố & Cẩm Nang Miwako
+                        <h3 id="lead-modal-title" class="text-[20px] sm:text-[22px] font-bold text-[#253D49] mt-1">
+                            Hồ Sơ Công Bố &amp; Cẩm Nang Miwako
                         </h3>
                     </div>
                 </div>
-                <p class="text-stone-600 text-sm leading-relaxed mb-5">
-                    Nhập số điện thoại Zalo hoặc Email để tải ngay <strong>Bản Công Bố Sản Phẩm (PDF)</strong>, bảng phân tích <strong>36 chỉ tiêu dinh dưỡng Miwako A+</strong> và hướng dẫn pha chuẩn từ chuyên gia dinh dưỡng Miwako Việt Nam.
+                <p class="text-[#253D49]/80 text-[15px] leading-relaxed mb-5">
+                    Nhập số điện thoại Zalo hoặc Email để xem ngay <strong>Bản Công Bố Sản Phẩm (PDF)</strong>, bảng phân tích <strong>36 chỉ tiêu dinh dưỡng Miwako A+</strong> và hướng dẫn sử dụng chuẩn.
                 </p>
-                <form id="global-lead-form" class="space-y-3.5">
+                <form id="global-lead-form" class="space-y-4">
                     <input type="hidden" id="lead-doc-name" value="Hồ Sơ Công Bố & Cẩm Nang Miwako">
                     <div>
-                        <label class="block text-xs font-bold uppercase tracking-wider text-stone-700 mb-1">Họ tên Phụ huynh / Đối tác *</label>
-                        <input type="text" id="lead-name" required placeholder="VD: Chị Minh Anh" class="w-full px-4 py-3 rounded-xl border border-stone-300 text-sm focus:outline-none focus:border-[#0D3B2E]">
+                        <label class="block text-[13px] font-bold text-[#253D49] mb-1">Họ và tên *</label>
+                        <input type="text" id="lead-name" required placeholder="VD: Chị Minh Anh" class="w-full px-4 py-3 rounded-[12px] border border-[#253D49]/20 text-[15px] text-[#253D49] focus:outline-none focus:border-[#83C3E8]">
                     </div>
                     <div>
-                        <label class="block text-xs font-bold uppercase tracking-wider text-stone-700 mb-1">Số điện thoại Zalo hoặc Email *</label>
-                        <input type="text" id="lead-contact" required placeholder="VD: 0912 xxx xxx" class="w-full px-4 py-3 rounded-xl border border-stone-300 text-sm focus:outline-none focus:border-[#0D3B2E]">
+                        <label class="block text-[13px] font-bold text-[#253D49] mb-1">Số điện thoại Zalo hoặc Email *</label>
+                        <input type="text" id="lead-contact" required placeholder="VD: 0912 xxx xxx" class="w-full px-4 py-3 rounded-[12px] border border-[#253D49]/20 text-[15px] text-[#253D49] focus:outline-none focus:border-[#83C3E8]">
                     </div>
                     <div>
-                        <label class="block text-xs font-bold uppercase tracking-wider text-stone-700 mb-1">Tài liệu muốn xem ngay</label>
-                        <select id="lead-doc-select" class="w-full px-4 py-3 rounded-xl border border-stone-300 text-sm focus:outline-none focus:border-[#0D3B2E] bg-white">
-                            <option value="miwako-a-plus">Hồ Sơ Công Bố Miwako A+ (Lon 700g - 36 Chỉ tiêu)</option>
-                            <option value="miwako">Hồ Sơ Công Bố Miwako Vani (Lon 700g & Hộp 400g)</option>
-                            <option value="both">Trọn bộ Hồ Sơ Công Bố Miwako & Miwako A+</option>
+                        <label class="block text-[13px] font-bold text-[#253D49] mb-1">Tài liệu muốn xem</label>
+                        <select id="lead-doc-select" class="w-full px-4 py-3 rounded-[12px] border border-[#253D49]/20 text-[15px] text-[#253D49] focus:outline-none focus:border-[#83C3E8] bg-white">
+                            <option value="miwako-a-plus">Hồ sơ công bố Miwako A+ (Lon 700g - 36 chỉ tiêu)</option>
+                            <option value="miwako">Hồ sơ công bố Miwako (Lon 700g &amp; Hộp 400g)</option>
+                            <option value="both">Trọn bộ Hồ sơ công bố Miwako &amp; Miwako A+</option>
                         </select>
                     </div>
-                    <button type="submit" class="w-full py-3.5 rounded-xl bg-[#0D3B2E] hover:bg-[#145744] text-[#E8E286] font-bold text-sm transition-all shadow-lg">
-                        Mở Xem Hồ Sơ PDF Ngay
+                    <button type="submit" class="w-full btn-miwako-primary">
+                        Mở Xem Tài Liệu PDF Ngay
                     </button>
                 </form>
             </div>
@@ -354,7 +327,7 @@ function renderLeadModal() {
             const contact = document.getElementById('lead-contact').value;
             const selected = document.getElementById('lead-doc-select').value;
             const docLabel = selected === 'miwako'
-                ? 'Hồ Sơ Công Bố Miwako (Vani)'
+                ? 'Hồ Sơ Công Bố Miwako'
                 : selected === 'miwako-a-plus'
                     ? 'Hồ Sơ Công Bố Miwako A+ (36 Vi Chất)'
                     : 'Trọn Bộ Hồ Sơ Công Bố Miwako & Miwako A+';
@@ -411,13 +384,13 @@ function renderFloatingQuickActions() {
     if (document.getElementById('floating-quick-actions')) return;
 
     const html = `
-        <div id="floating-quick-actions" class="fixed bottom-5 right-4 sm:right-6 z-40 flex flex-col gap-2.5">
-            <a href="https://zalo.me/0869858268" target="_blank" rel="noopener" data-social-zalo onclick="if(window.miwakoDB) window.miwakoDB.trackCTAClick('Floating Zalo Miwako Official')" class="group flex items-center gap-2 bg-[#0068FF] text-white px-4 py-2.5 rounded-full shadow-xl hover:scale-105 transition-all text-xs font-bold">
-                <span class="w-2 h-2 rounded-full bg-emerald-300 animate-ping"></span>
-                <span>Zalo Miwako</span>
+        <div id="floating-quick-actions" class="fixed bottom-5 right-5 z-40 flex flex-col gap-2.5">
+            <a href="https://zalo.me/0869858268" target="_blank" rel="noopener" data-social-zalo onclick="if(window.miwakoDB) window.miwakoDB.trackCTAClick('Floating Zalo Miwako Official')" class="flex items-center gap-2 bg-white text-[#253D49] border border-[#253D49]/15 px-4 py-2.5 rounded-[14px] shadow-md hover:-translate-y-0.5 transition-all text-[13px] font-bold">
+                <span class="w-2 h-2 rounded-full bg-[#83C3E8]"></span>
+                <span>Zalo Tư Vấn</span>
             </a>
-            <a href="tel:0869858268" data-social-phone-href onclick="if(window.miwakoDB) window.miwakoDB.trackCTAClick('Floating Hotline 0869.858.268')" class="flex items-center gap-2 bg-[#0D3B2E] text-[#E8E286] border border-[#E8E286]/40 px-4 py-2.5 rounded-full shadow-xl hover:scale-105 transition-all text-xs font-bold">
-                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+            <a href="tel:0869858268" data-social-phone-href onclick="if(window.miwakoDB) window.miwakoDB.trackCTAClick('Floating Hotline 0869.858.268')" class="flex items-center gap-2 bg-[#253D49] text-white px-4 py-2.5 rounded-[14px] shadow-md hover:-translate-y-0.5 transition-all text-[13px] font-bold">
+                <svg class="w-3.5 h-3.5 text-[#FDC671]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
                 <span>0869.858.268</span>
             </a>
         </div>
@@ -458,8 +431,8 @@ function highlightActiveNav() {
 
     document.querySelectorAll('.nav-link').forEach(link => {
         if (link.getAttribute('data-nav') === activeKey) {
-            link.classList.add('bg-white/15', 'text-[#E8E286]', 'font-bold');
-            link.classList.remove('text-white/85');
+            link.classList.add('text-[#253D49]', 'font-extrabold', 'border-b-2', 'border-[#83C3E8]');
+            link.classList.remove('text-[#253D49]/80');
         }
     });
 }

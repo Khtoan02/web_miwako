@@ -98,7 +98,7 @@ window.showToast = function (message, type = 'success') {
     }
 
     const toast = document.createElement('div');
-    const bgClass = type === 'error' ? 'bg-red-800 text-white' : 'bg-[#0D3B2E] text-[#E8E286] border border-[#E8E286]/40';
+    const bgClass = type === 'error' ? 'bg-red-800 text-white' : 'bg-[#253D49] text-[#FDC671] border border-[#FDC671]/40';
     toast.className = `${bgClass} px-5 py-3.5 rounded-2xl shadow-2xl text-xs sm:text-sm font-bold flex items-center justify-between gap-3 pointer-events-auto transition-all duration-300`;
     toast.innerHTML = `
         <span>${message}</span>
