@@ -39,7 +39,7 @@ const DEFAULT_PAGES = [
         enabled: true,
         can_disable: true,
         category: 'Thương Hiệu & Xuất Xứ',
-        description: 'Nguồn gốc Dale & Cecil (Malaysia), Nhà máy Omega Health & Phân phối độc quyền NP FOOD'
+        description: 'Nguồn gốc Dale & Cecil (Malaysia), Nhà máy Omega Health & Phân phối độc quyền Miwako Việt Nam'
     },
     {
         id: 'dinh-duong',
@@ -59,7 +59,7 @@ const DEFAULT_PAGES = [
         enabled: true,
         can_disable: true,
         category: 'Tư Vấn & Đặt Hàng',
-        description: 'Biểu mẫu đăng ký tư vấn dinh dưỡng 1:1 và liên hệ đặt mua chính hãng NP FOOD'
+        description: 'Biểu mẫu đăng ký tư vấn dinh dưỡng 1:1 và liên hệ đặt mua chính hãng Miwako Việt Nam'
     }
 ];
 

@@ -62,7 +62,7 @@ function initBookingForms() {
                 form.classList.add('hidden');
                 successBox.classList.remove('hidden');
             } else {
-                window.showToast('Đăng ký thành công! Chuyên viên Dinh dưỡng NP FOOD sẽ liên hệ sớm nhất.');
+                window.showToast('Đăng ký thành công! Chuyên viên Dinh dưỡng Miwako Việt Nam sẽ liên hệ sớm nhất.');
                 form.reset();
             }
         });

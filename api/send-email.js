@@ -86,11 +86,11 @@ module.exports = async function handler(req, res) {
                 secure: smtp?.secure !== undefined ? smtp.secure : true,
                 user: smtp?.user || process.env.SMTP_USER,
                 pass: smtp?.pass || process.env.SMTP_PASS,
-                from_name: smtp?.from_name || process.env.SMTP_FROM_NAME || 'Miwako Vietnam - NP FOOD',
+                from_name: smtp?.from_name || process.env.SMTP_FROM_NAME || 'Miwako Vietnam - Miwako Việt Nam',
                 from_email: smtp?.from_email || process.env.SMTP_FROM_EMAIL || process.env.SMTP_USER
             };
             if (!to) {
-                to = process.env.ADMIN_NOTIFY_EMAIL || process.env.SMTP_USER || 'npnutri1908@gmail.com';
+                to = process.env.ADMIN_NOTIFY_EMAIL || process.env.SMTP_USER || 'contact@miwako.vn';
             }
         }
 
@@ -117,7 +117,7 @@ module.exports = async function handler(req, res) {
         const cleanUser = String(smtp.user || '').trim();
         const cleanPass = String(smtp.pass || '').replace(/\s+/g, '');
 
-        const senderName = sanitizeHeader(from_name || smtp.from_name || smtp.fromName || 'Miwako Vietnam - NP FOOD');
+        const senderName = sanitizeHeader(from_name || smtp.from_name || smtp.fromName || 'Miwako Vietnam - Miwako Việt Nam');
         const rawSenderEmail = from_email || smtp.from_email || smtp.fromEmail || (isValidEmail(cleanUser) ? cleanUser : '');
         const senderEmail = sanitizeHeader(rawSenderEmail);
 
@@ -162,7 +162,7 @@ module.exports = async function handler(req, res) {
             }
         }
 
-        const cleanSubject = sanitizeHeader(subject || 'Thông báo từ Website Miwako Vietnam - NP FOOD').substring(0, 200);
+        const cleanSubject = sanitizeHeader(subject || 'Thông báo từ Website Miwako Vietnam - Miwako Việt Nam').substring(0, 200);
         const cleanText = String(text || '').substring(0, 200000);
         const cleanHtml = html ? String(html).substring(0, 200000) : cleanText.replace(/\n/g, '<br>');
 

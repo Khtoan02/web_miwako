@@ -1,6 +1,6 @@
 /**
  * Unified Layout Engine (Header, Footer, Lead Modal, Maintenance Gate, Tracking)
- * Brand: Miwako & Miwako A+ Vietnam (NP FOOD)
+ * Brand: Miwako & Miwako A+ Vietnam Official (Dale & Cecil)
  */
 
 function getBasePath() {
@@ -14,14 +14,10 @@ function getBasePath() {
         path.includes('/dat-lich') ||
         path.includes('/home')
     ) {
-        // Check if path has subdirectory depth
         const segments = path.split('/').filter(Boolean);
-        // If served from root domain (e.g. /miwako/ or /miwako/index.html)
         if (segments.length >= 1 && (path.endsWith('/') || path.endsWith('.html'))) {
-            // Determine if we are inside a subfolder
             const subDirs = ['miwako', 'miwako-a-plus', 'cau-chuyen-thuong-hieu', 'dinh-duong', 'dat-lich', 'home'];
             if (subDirs.some(dir => segments.includes(dir))) {
-                // Only use '..' if the URL actually has a slash after the subdir or ends with index.html
                 if (path.endsWith('/') || path.endsWith('.html')) {
                     return '..';
                 }
@@ -144,7 +140,7 @@ function renderHeader() {
 
                 <!-- Desktop Actions -->
                 <div class="hidden lg:flex items-center gap-2.5">
-                    <button type="button" onclick="openLeadModal('Hồ Sơ Tự Công Bố & Cẩm Nang Miwako')" class="px-4 py-2 rounded-full text-xs font-bold text-[#E8E286] border border-[#E8E286]/40 hover:bg-[#E8E286]/15 transition-all flex items-center gap-1.5">
+                    <button type="button" onclick="openLeadModal('Hồ Sơ Công Bố & Cẩm Nang Miwako')" class="px-4 py-2 rounded-full text-xs font-bold text-[#E8E286] border border-[#E8E286]/40 hover:bg-[#E8E286]/15 transition-all flex items-center gap-1.5">
                         <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
                         Hồ Sơ Công Bố
                     </button>
@@ -193,8 +189,8 @@ function renderHeader() {
                     <a href="${base}/dat-lich/" class="px-4 py-2.5 rounded-xl text-sm font-semibold hover:bg-white/10 text-[#E8E286]">Đăng Ký Tư Vấn & Đặt Hàng</a>
                 </div>
                 <div class="mt-4 pt-3 border-t border-white/10 flex flex-col sm:flex-row gap-2.5">
-                    <button type="button" onclick="openLeadModal('Hồ Sơ Tự Công Bố & Cẩm Nang Miwako')" class="w-full py-3 rounded-xl text-xs font-bold bg-white/10 text-[#E8E286] border border-[#E8E286]/30">
-                        Tải Hồ Sơ Tự Công Bố (PDF)
+                    <button type="button" onclick="openLeadModal('Hồ Sơ Công Bố & Cẩm Nang Miwako')" class="w-full py-3 rounded-xl text-xs font-bold bg-white/10 text-[#E8E286] border border-[#E8E286]/30">
+                        Tải Hồ Sơ Công Bố (PDF)
                     </button>
                     <a href="tel:0869858268" class="w-full py-3 rounded-xl text-xs font-bold bg-[#E8E286] text-[#0D3B2E] text-center">
                         Gọi Hotline: 0869.858.268
@@ -228,17 +224,14 @@ function renderFooter() {
                             </span>
                         </div>
                         <p class="text-white/80 text-sm leading-relaxed max-w-md">
-                            Giải pháp dinh dưỡng thực vật hữu cơ từ hạt Quinoa, hạt Kê và Gạo lứt nảy mầm. Không Đạm Sữa Bò (Casein), Không Lactose, Không Đậu Nành, Không Gluten — êm dịu cho hệ tiêu hóa và sự phát triển toàn diện của trẻ.
+                            Thương hiệu dinh dưỡng thực vật hữu cơ hàng đầu từ hạt Quinoa, hạt Kê và Gạo lứt nảy mầm. Không Đạm Sữa Bò (Casein), Không Lactose, Không Đậu Nành, Không Gluten — êm dịu cho hệ tiêu hóa và sự phát triển toàn diện của trẻ.
                         </p>
                         <div class="flex flex-wrap items-center gap-4 pt-2">
-                            <div class="bg-white rounded-xl px-3 py-2 flex items-center justify-center h-11">
-                                <img src="${base}/assets/images/logos/logo-dalececil.svg" alt="Dale & Cecil" loading="lazy" class="h-7 w-auto object-contain">
+                            <div class="bg-white rounded-xl px-3.5 py-2 flex items-center justify-center h-11">
+                                <img src="${base}/assets/images/logos/logo-dalececil.svg" alt="Dale & Cecil Malaysia" loading="lazy" class="h-7 w-auto object-contain">
                             </div>
-                            <div class="bg-white rounded-xl px-3 py-2 flex items-center justify-center h-11">
+                            <div class="bg-white rounded-xl px-3.5 py-2 flex items-center justify-center h-11">
                                 <img src="${base}/assets/images/logos/logo-omega.webp" alt="Omega Health Products" loading="lazy" class="h-7 w-auto object-contain">
-                            </div>
-                            <div class="bg-white rounded-xl px-3 py-2 flex items-center justify-center h-11">
-                                <img src="${base}/assets/images/logos/logo-npfood.webp" alt="NP FOOD Việt Nam" loading="lazy" class="h-7 w-auto object-contain">
                             </div>
                         </div>
                     </div>
@@ -253,26 +246,26 @@ function renderFooter() {
                             <li><a href="${base}/dinh-duong/" class="hover:text-[#E8E286] transition-colors">Chế độ ăn GFCF & Dị ứng đạm sữa bò</a></li>
                             <li>
                                 <a href="https://drive.google.com/file/d/1uQc18biNd6Yfw6cq32k9QAtRF247rU5k/view" target="_blank" rel="noopener" class="text-[#C5E1C6] hover:underline flex items-center gap-1.5">
-                                    <span>📄 Bản Tự Công Bố Miwako (PDF)</span>
+                                    <span>📄 Hồ Sơ Công Bố Miwako (PDF)</span>
                                 </a>
                             </li>
                             <li>
                                 <a href="https://drive.google.com/file/d/1IiShj06_KwHANPHp41j4aC8J0YSSTDN3/view" target="_blank" rel="noopener" class="text-[#E8E286] hover:underline flex items-center gap-1.5">
-                                    <span>📄 Bản Tự Công Bố Miwako A+ (PDF)</span>
+                                    <span>📄 Hồ Sơ Công Bố Miwako A+ (PDF)</span>
                                 </a>
                             </li>
                         </ul>
                     </div>
 
-                    <!-- Col 3: Đơn Vị Nhập Khẩu & Phân Phối Độc Quyền -->
+                    <!-- Col 3: Trung Tâm Tư Vấn Thương Hiệu Miwako Việt Nam -->
                     <div class="lg:col-span-4 space-y-3">
-                        <h3 class="text-xs font-bold uppercase tracking-widest text-[#E8E286]">Đơn Vị Nhập Khẩu & Phân Phối Chính Hãng</h3>
+                        <h3 class="text-xs font-bold uppercase tracking-widest text-[#E8E286]">Thương Hiệu Miwako Chính Hãng Việt Nam</h3>
                         <div class="bg-white/5 border border-white/10 rounded-2xl p-4 space-y-2 text-xs sm:text-sm text-white/85">
-                            <p class="font-bold text-white">CÔNG TY TNHH THỰC PHẨM NP (NP FOOD)</p>
-                            <p>Mã số doanh nghiệp: <span class="font-semibold text-[#E8E286]">0109082378</span></p>
-                            <p>Địa chỉ: <span data-social-address>489 Hoàng Quốc Việt, Cầu Giấy, Hà Nội</span></p>
-                            <p>Hotline tư vấn: <a href="tel:0869858268" data-social-phone class="font-bold text-[#E8E286] hover:underline">0869.858.268</a></p>
-                            <p>Email: <a href="mailto:npnutri1908@gmail.com" data-social-email class="hover:underline">npnutri1908@gmail.com</a></p>
+                            <p class="font-bold text-white">MIWAKO VIỆT NAM (DALE &amp; CECIL OFFICIAL)</p>
+                            <p>Nghiên cứu &amp; Sản xuất: <span class="font-semibold text-[#C5E1C6]">Dale &amp; Cecil • Omega Health (Malaysia)</span></p>
+                            <p>Văn phòng đại diện: <span data-social-address>Trung Tâm Tư Vấn Dinh Dưỡng Miwako Việt Nam</span></p>
+                            <p>Hotline Chuyên gia: <a href="tel:0869858268" data-social-phone class="font-bold text-[#E8E286] hover:underline">0869.858.268</a></p>
+                            <p>Email: <a href="mailto:contact@miwako.vn" data-social-email class="hover:underline">contact@miwako.vn</a></p>
                         </div>
                     </div>
                 </div>
@@ -287,9 +280,9 @@ function renderFooter() {
 
                 <!-- Bottom Copyright & Admin Link -->
                 <div class="mt-8 pt-6 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-white/60">
-                    <p>© 2026 Bản quyền thuộc Công ty TNHH Thực Phẩm NP (NP FOOD) - Đại diện phân phối Miwako & Miwako A+ tại Việt Nam.</p>
+                    <p>© 2026 Bản quyền thuộc Thương hiệu Miwako Việt Nam (Dale &amp; Cecil Malaysia). Bảo lưu mọi quyền.</p>
                     <div class="flex items-center gap-5">
-                        <a href="${base}/dat-lich/" class="hover:text-white transition-colors">Đăng ký Đại lý</a>
+                        <a href="${base}/dat-lich/" class="hover:text-white transition-colors">Đăng ký Đối tác / Đại lý</a>
                         <a href="${base}/admin/" class="hover:text-[#E8E286] transition-colors flex items-center gap-1">
                             <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/></svg>
                             Quản trị hệ thống (Admin)
@@ -316,18 +309,18 @@ function renderLeadModal() {
                     <img src="${base}/assets/images/products/miwako-group.webp" alt="Miwako & Miwako A+" fetchpriority="low" class="w-16 h-16 object-contain rounded-xl bg-[#F4F7F4] p-1.5 border border-stone-200">
                     <div>
                         <span class="inline-block px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase tracking-wider bg-[#0D3B2E] text-[#E8E286]">
-                            Tài Liệu Chính Thức NP FOOD
+                            Tài Liệu Khoa Học Chính Thức Miwako
                         </span>
                         <h3 id="lead-modal-title" class="font-dom text-xl sm:text-2xl text-[#0D3B2E] mt-1">
-                            Hồ Sơ Tự Công Bố & Cẩm Nang Miwako
+                            Hồ Sơ Công Bố & Cẩm Nang Miwako
                         </h3>
                     </div>
                 </div>
                 <p class="text-stone-600 text-sm leading-relaxed mb-5">
-                    Nhập số điện thoại Zalo hoặc Email để tải ngay <strong>Bản Tự Công Bố Sản Phẩm (PDF)</strong>, bảng phân tích <strong>36 chỉ tiêu dinh dưỡng Miwako A+</strong> và hướng dẫn pha chuẩn từ chuyên gia NP FOOD.
+                    Nhập số điện thoại Zalo hoặc Email để tải ngay <strong>Bản Công Bố Sản Phẩm (PDF)</strong>, bảng phân tích <strong>36 chỉ tiêu dinh dưỡng Miwako A+</strong> và hướng dẫn pha chuẩn từ chuyên gia dinh dưỡng Miwako Việt Nam.
                 </p>
                 <form id="global-lead-form" class="space-y-3.5">
-                    <input type="hidden" id="lead-doc-name" value="Hồ Sơ Tự Công Bố & Cẩm Nang Miwako">
+                    <input type="hidden" id="lead-doc-name" value="Hồ Sơ Công Bố & Cẩm Nang Miwako">
                     <div>
                         <label class="block text-xs font-bold uppercase tracking-wider text-stone-700 mb-1">Họ tên Phụ huynh / Đối tác *</label>
                         <input type="text" id="lead-name" required placeholder="VD: Chị Minh Anh" class="w-full px-4 py-3 rounded-xl border border-stone-300 text-sm focus:outline-none focus:border-[#0D3B2E]">
@@ -339,8 +332,8 @@ function renderLeadModal() {
                     <div>
                         <label class="block text-xs font-bold uppercase tracking-wider text-stone-700 mb-1">Tài liệu muốn xem ngay</label>
                         <select id="lead-doc-select" class="w-full px-4 py-3 rounded-xl border border-stone-300 text-sm focus:outline-none focus:border-[#0D3B2E] bg-white">
-                            <option value="miwako-a-plus">Bản Tự Công Bố Miwako A+ (Lon 700g - 36 Chỉ tiêu)</option>
-                            <option value="miwako">Bản Tự Công Bố Miwako Vani (Lon 700g & Hộp 400g)</option>
+                            <option value="miwako-a-plus">Hồ Sơ Công Bố Miwako A+ (Lon 700g - 36 Chỉ tiêu)</option>
+                            <option value="miwako">Hồ Sơ Công Bố Miwako Vani (Lon 700g & Hộp 400g)</option>
                             <option value="both">Trọn bộ Hồ Sơ Công Bố Miwako & Miwako A+</option>
                         </select>
                     </div>
@@ -361,9 +354,9 @@ function renderLeadModal() {
             const contact = document.getElementById('lead-contact').value;
             const selected = document.getElementById('lead-doc-select').value;
             const docLabel = selected === 'miwako'
-                ? 'Hồ Sơ Tự Công Bố Miwako (Vani)'
+                ? 'Hồ Sơ Công Bố Miwako (Vani)'
                 : selected === 'miwako-a-plus'
-                    ? 'Hồ Sơ Tự Công Bố Miwako A+ (36 Vi Chất)'
+                    ? 'Hồ Sơ Công Bố Miwako A+ (36 Vi Chất)'
                     : 'Trọn Bộ Hồ Sơ Công Bố Miwako & Miwako A+';
 
             if (window.miwakoDB) {
@@ -377,7 +370,7 @@ function renderLeadModal() {
 
             closeLeadModal();
             if (typeof window.showToast === 'function') {
-                window.showToast('Đã lưu thông tin! Đang mở Hồ sơ Tự Công Bố PDF...');
+                window.showToast('Đã lưu thông tin! Đang mở Hồ sơ Công Bố PDF...');
             }
 
             const settings = window.miwakoDB ? window.miwakoDB.getSettings() : {};
@@ -419,9 +412,9 @@ function renderFloatingQuickActions() {
 
     const html = `
         <div id="floating-quick-actions" class="fixed bottom-5 right-4 sm:right-6 z-40 flex flex-col gap-2.5">
-            <a href="https://zalo.me/0869858268" target="_blank" rel="noopener" data-social-zalo onclick="if(window.miwakoDB) window.miwakoDB.trackCTAClick('Floating Zalo NP FOOD')" class="group flex items-center gap-2 bg-[#0068FF] text-white px-4 py-2.5 rounded-full shadow-xl hover:scale-105 transition-all text-xs font-bold">
+            <a href="https://zalo.me/0869858268" target="_blank" rel="noopener" data-social-zalo onclick="if(window.miwakoDB) window.miwakoDB.trackCTAClick('Floating Zalo Miwako Official')" class="group flex items-center gap-2 bg-[#0068FF] text-white px-4 py-2.5 rounded-full shadow-xl hover:scale-105 transition-all text-xs font-bold">
                 <span class="w-2 h-2 rounded-full bg-emerald-300 animate-ping"></span>
-                <span>Zalo NP FOOD</span>
+                <span>Zalo Miwako</span>
             </a>
             <a href="tel:0869858268" data-social-phone-href onclick="if(window.miwakoDB) window.miwakoDB.trackCTAClick('Floating Hotline 0869.858.268')" class="flex items-center gap-2 bg-[#0D3B2E] text-[#E8E286] border border-[#E8E286]/40 px-4 py-2.5 rounded-full shadow-xl hover:scale-105 transition-all text-xs font-bold">
                 <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>

@@ -1,17 +1,17 @@
 /**
- * Miwako Vietnam (NP FOOD) - Client-Side Database & Analytics Engine
+ * Miwako Vietnam Official Brand - Client-Side Database & Analytics Engine
  * Simulates a persistent backend using LocalStorage with cross-tab sync,
  * real-time heartbeat tracking, marketing attribution, and email dispatch.
  */
 
 const DB_KEYS = {
-    BOOKINGS: 'miwako_bookings_v1',
-    LEADS: 'miwako_leads_v1',
-    ANALYTICS: 'miwako_analytics_v1',
-    LIVE_HEARTBEATS: 'miwako_live_heartbeats_v1',
-    SETTINGS: 'miwako_settings_v1',
-    ADMIN_CRED: 'miwako_admin_cred_v1',
-    INIT_FLAG: 'miwako_db_initialized_v1'
+    BOOKINGS: 'miwako_bookings_v2',
+    LEADS: 'miwako_leads_v2',
+    ANALYTICS: 'miwako_analytics_v2',
+    LIVE_HEARTBEATS: 'miwako_live_heartbeats_v2',
+    SETTINGS: 'miwako_settings_v2',
+    ADMIN_CRED: 'miwako_admin_cred_v2',
+    INIT_FLAG: 'miwako_db_initialized_v2'
 };
 
 const DB_SESSION = {
@@ -54,7 +54,7 @@ class MiwakoDatabase {
 
         if (!settings.ebook) {
             settings.ebook = {
-                title: 'Hồ Sơ Tự Công Bố & Cẩm Nang Dinh Dưỡng Thực Vật Miwako - Miwako A+',
+                title: 'Hồ Sơ Công Bố & Cẩm Nang Dinh Dưỡng Thực Vật Miwako - Miwako A+',
                 miwakoPdfUrl: 'https://drive.google.com/file/d/1uQc18biNd6Yfw6cq32k9QAtRF247rU5k/view',
                 miwakoAPlusPdfUrl: 'https://drive.google.com/file/d/1IiShj06_KwHANPHp41j4aC8J0YSSTDN3/view',
                 guideUrl: 'https://drive.google.com/file/d/1IiShj06_KwHANPHp41j4aC8J0YSSTDN3/view',
@@ -69,8 +69,8 @@ class MiwakoDatabase {
                 zalo: 'https://zalo.me/0869858268',
                 facebook: 'https://www.facebook.com/miwakovietnam',
                 messenger: 'https://m.me/miwakovietnam',
-                email: 'npnutri1908@gmail.com',
-                address: 'Số 489 Hoàng Quốc Việt, Phường Cổ Nhuế 1, Quận Bắc Từ Liêm, Hà Nội'
+                email: 'contact@miwako.vn',
+                address: 'Trung Tâm Tư Vấn Dinh Dưỡng Miwako Việt Nam - Hà Nội & TP. Hồ Chí Minh'
             };
             changed = true;
         }
@@ -150,19 +150,19 @@ class MiwakoDatabase {
                 productInterest: 'Miwako Vani Hữu Cơ (Lon 700g - Dành cho bé từ 1 tuổi)',
                 concern: 'Bé hay đầy bụng, bất dung nạp Lactose khi uống sữa động vật. Cần tư vấn cách chuyển đổi sang sữa hạt hữu cơ Miwako.',
                 status: 'contacted',
-                notes: 'Chuyên viên NP FOOD đã gọi tư vấn cách pha ấm 40-45 độ C, gửi bảng thành phần qua Zalo.',
+                notes: 'Chuyên viên Dinh dưỡng Miwako đã gọi tư vấn cách pha ấm 40-45 độ C, gửi bảng thành phần qua Zalo.',
                 source: 'Trang Miwako',
                 createdAt: d2
             },
             {
                 id: 'MWK-9032',
-                parentName: 'Chị Lê Thu Trang (Nhà thuốc Minh Tâm)',
+                parentName: 'Chị Lê Thu Trang (Hệ thống Mẹ & Bé)',
                 phone: '0904511288',
                 childAge: 'Đối tác Đại lý / Nhà thuốc',
-                productInterest: 'Đăng ký Đại lý Phân phối Miwako & Miwako A+',
-                concern: 'Muốn nhận chính sách chiết khấu đại lý nhà thuốc và đầy đủ giấy tờ công bố, hóa đơn VAT từ NP FOOD tại khu vực Quận Cầu Giấy.',
+                productInterest: 'Đăng ký Đối tác / Đại lý Miwako & Miwako A+',
+                concern: 'Muốn nhận chính sách hợp tác đại lý chính hãng và bộ tài liệu chuyên môn sản phẩm Miwako & Miwako A+.',
                 status: 'completed',
-                notes: 'Đã bàn giao cho bộ phận Kinh doanh B2B NP FOOD gửi báo giá đại lý.',
+                notes: 'Đã bàn giao cho bộ phận Phát triển Đối tác Thương hiệu Miwako Việt Nam.',
                 source: 'Trang Đặt Lịch',
                 createdAt: d3
             },
@@ -174,7 +174,7 @@ class MiwakoDatabase {
                 productInterest: 'Combo Dùng Thử Miwako & Miwako A+',
                 concern: 'Bé theo chế độ ăn GFCF (Không Gluten - Không Casein), cần tư vấn hàm lượng vi chất 36 mục trong Miwako A+.',
                 status: 'completed',
-                notes: 'Đã gửi hồ sơ tự công bố kèm hướng dẫn khẩu phần 3 muỗng/lần.',
+                notes: 'Đã gửi hồ sơ công bố kèm hướng dẫn khẩu phần 3 muỗng/lần.',
                 source: 'Trang Chủ',
                 createdAt: d4
             },
@@ -183,10 +183,10 @@ class MiwakoDatabase {
                 parentName: 'Chị Vũ Ngọc Lan',
                 phone: '0973849201',
                 childAge: '15 tháng tuổi',
-                productInterest: 'Miwako Vani Hữu Cơ (Gói 400g)',
+                productInterest: 'Miwako Vani Hữu Cơ (Hộp 400g)',
                 concern: 'Bé nhẹ cân, tiêu hóa kém, muốn dùng thử hộp 400g trước khi chuyển sang lon 700g.',
                 status: 'contacted',
-                notes: 'Đã hướng dẫn điểm bán chính hãng gần nhất tại TP.HCM.',
+                notes: 'Đã hướng dẫn đặt hàng chính hãng tại khu vực TP.HCM.',
                 source: 'Trang Dinh Dưỡng',
                 createdAt: d5
             }
@@ -197,7 +197,7 @@ class MiwakoDatabase {
                 id: 'LEAD-4012',
                 name: 'Chị Hoàng Mai Anh',
                 contact: '0918273645',
-                productDoc: 'Hồ sơ Tự Công Bố Miwako A+ & Cẩm Nang GFCF',
+                productDoc: 'Hồ sơ Công Bố Miwako A+ & Cẩm Nang GFCF',
                 source: 'Modal Tải Hồ Sơ - Trang Chủ',
                 createdAt: d1
             },
@@ -213,13 +213,12 @@ class MiwakoDatabase {
                 id: 'LEAD-4004',
                 name: 'Chị Đỗ Bích Ngọc',
                 contact: '0983112233',
-                productDoc: 'Hồ sơ Tự Công Bố Sản Phẩm Miwako (Vani)',
+                productDoc: 'Hồ sơ Công Bố Sản Phẩm Miwako (Vani)',
                 source: 'Trang Miwako',
                 createdAt: d3
             }
         ];
 
-        // Generate 14 days of realistic analytics history
         const dailyStats = {};
         const pageViewsByPath = {
             '/': 642,
@@ -252,16 +251,16 @@ class MiwakoDatabase {
             sources: {
                 'Google Search (Organic)': 940,
                 'Facebook / Cộng đồng Mẹ & Bé': 720,
-                'Zalo OA / Trực tiếp (Direct)': 490,
+                'Zalo Official / Trực tiếp (Direct)': 490,
                 'Giới thiệu từ Bác sĩ / Chuyên gia': 244
             },
             ctaClicks: {
                 'Xem chi tiết Miwako A+': 312,
                 'Xem chi tiết Miwako': 264,
-                'Tải Hồ Sơ Tự Công Bố': 198,
+                'Tải Hồ Sơ Công Bố': 198,
                 'Mở khóa Bảng Dinh Dưỡng 36 Chỉ Tiêu': 276,
                 'Đăng ký Tư vấn Dinh dưỡng': 164,
-                'Liên hệ Zalo NP FOOD': 142
+                'Liên hệ Zalo Miwako Official': 142
             },
             recentEvents: [
                 {
@@ -285,7 +284,7 @@ class MiwakoDatabase {
                 {
                     id: 'EVT-103',
                     type: 'lead',
-                    label: 'Tải Hồ Sơ Tự Công Bố Miwako A+ (Chị Hoàng Mai Anh)',
+                    label: 'Tải Hồ Sơ Công Bố Miwako A+ (Chị Hoàng Mai Anh)',
                     path: '/',
                     device: 'Desktop',
                     source: 'Google Search (Organic)',
@@ -297,25 +296,24 @@ class MiwakoDatabase {
                     label: 'Xem trang Câu Chuyện Thương Hiệu Dale & Cecil',
                     path: '/cau-chuyen-thuong-hieu',
                     device: 'Mobile',
-                    source: 'Zalo OA / Trực tiếp (Direct)',
+                    source: 'Zalo Official / Trực tiếp (Direct)',
                     timestamp: d2
                 }
             ]
         };
 
         const defaultSettings = {
-            brandName: 'MIWAKO VIỆT NAM - NP FOOD',
-            companyName: 'CÔNG TY TNHH THỰC PHẨM NP (NP FOOD)',
-            taxId: '0109082378',
+            brandName: 'MIWAKO VIỆT NAM - OFFICIAL BRAND',
+            companyName: 'THƯƠNG HIỆU MIWAKO VIỆT NAM (DALE & CECIL)',
             pageConfigs: this.getDefaultPageConfigs(),
             emailNotification: {
                 enabled: true,
-                recipientEmail: 'npnutri1908@gmail.com',
+                recipientEmail: 'contact@miwako.vn',
                 notifyOnBooking: true,
                 notifyOnLead: true
             },
             ebook: {
-                title: 'Hồ Sơ Tự Công Bố & Cẩm Nang Dinh Dưỡng Thực Vật Miwako - Miwako A+',
+                title: 'Hồ Sơ Công Bố & Cẩm Nang Dinh Dưỡng Thực Vật Miwako - Miwako A+',
                 miwakoPdfUrl: 'https://drive.google.com/file/d/1uQc18biNd6Yfw6cq32k9QAtRF247rU5k/view',
                 miwakoAPlusPdfUrl: 'https://drive.google.com/file/d/1IiShj06_KwHANPHp41j4aC8J0YSSTDN3/view',
                 guideUrl: 'https://drive.google.com/file/d/1IiShj06_KwHANPHp41j4aC8J0YSSTDN3/view',
@@ -326,8 +324,8 @@ class MiwakoDatabase {
                 zalo: 'https://zalo.me/0869858268',
                 facebook: 'https://www.facebook.com/miwakovietnam',
                 messenger: 'https://m.me/miwakovietnam',
-                email: 'npnutri1908@gmail.com',
-                address: 'Số 489 Hoàng Quốc Việt, Phường Cổ Nhuế 1, Quận Bắc Từ Liêm, Hà Nội'
+                email: 'contact@miwako.vn',
+                address: 'Trung Tâm Tư Vấn Dinh Dưỡng Miwako Việt Nam - Hà Nội & TP. Hồ Chí Minh'
             },
             tracking: {
                 ga4Id: '',
@@ -343,9 +341,6 @@ class MiwakoDatabase {
         localStorage.setItem(DB_KEYS.SETTINGS, JSON.stringify(defaultSettings));
     }
 
-    // =========================================================================
-    // BOOKINGS / CONSULTATION & ORDER REQUESTS
-    // =========================================================================
     getBookings() {
         try {
             return JSON.parse(localStorage.getItem(DB_KEYS.BOOKINGS)) || [];
@@ -372,10 +367,7 @@ class MiwakoDatabase {
         bookings.unshift(newBooking);
         localStorage.setItem(DB_KEYS.BOOKINGS, JSON.stringify(bookings));
 
-        // Record analytics conversion
         this.recordConversion('bookings', `Đăng ký tư vấn: ${newBooking.productInterest} (${newBooking.parentName})`);
-
-        // Trigger email notification asynchronously
         this.sendEmailNotification('booking', newBooking);
 
         return newBooking;
@@ -399,9 +391,6 @@ class MiwakoDatabase {
         localStorage.setItem(DB_KEYS.BOOKINGS, JSON.stringify(bookings));
     }
 
-    // =========================================================================
-    // LEADS (PDF SELF-DECLARATION & NUTRITION GUIDE DOWNLOADS)
-    // =========================================================================
     getLeads() {
         try {
             return JSON.parse(localStorage.getItem(DB_KEYS.LEADS)) || [];
@@ -416,7 +405,7 @@ class MiwakoDatabase {
             id: 'LEAD-' + Math.floor(1000 + Math.random() * 9000),
             name: (leadData.name || 'Phụ huynh quan tâm').trim(),
             contact: (leadData.contact || '').trim(),
-            productDoc: leadData.productDoc || 'Hồ Sơ Tự Công Bố & Cẩm Nang Miwako',
+            productDoc: leadData.productDoc || 'Hồ Sơ Công Bố & Cẩm Nang Miwako',
             source: leadData.source || window.location.pathname,
             createdAt: new Date().toISOString()
         };
@@ -435,9 +424,6 @@ class MiwakoDatabase {
         localStorage.setItem(DB_KEYS.LEADS, JSON.stringify(leads));
     }
 
-    // =========================================================================
-    // ANALYTICS & REALTIME HEARTBEAT
-    // =========================================================================
     getAnalytics() {
         try {
             return JSON.parse(localStorage.getItem(DB_KEYS.ANALYTICS)) || {};
@@ -468,11 +454,11 @@ class MiwakoDatabase {
         const utmSource = (params.get('utm_source') || '').toLowerCase();
         const ref = (document.referrer || '').toLowerCase();
 
-        if (utmSource.includes('zalo') || ref.includes('zalo')) return 'Zalo OA / Trực tiếp (Direct)';
+        if (utmSource.includes('zalo') || ref.includes('zalo')) return 'Zalo Official / Trực tiếp (Direct)';
         if (utmSource.includes('fb') || utmSource.includes('facebook') || ref.includes('facebook')) return 'Facebook / Cộng đồng Mẹ & Bé';
         if (utmSource.includes('google') || ref.includes('google')) return 'Google Search (Organic)';
         if (utmSource.includes('doctor') || utmSource.includes('expert')) return 'Giới thiệu từ Bác sĩ / Chuyên gia';
-        return 'Zalo OA / Trực tiếp (Direct)';
+        return 'Zalo Official / Trực tiếp (Direct)';
     }
 
     trackPageView(customPath) {
@@ -595,7 +581,6 @@ class MiwakoDatabase {
         }
 
         const now = Date.now();
-        // Clean stale sessions (> 60 seconds)
         Object.keys(heartbeats).forEach(id => {
             if (now - heartbeats[id].lastSeen > 60000) {
                 delete heartbeats[id];
@@ -626,9 +611,6 @@ class MiwakoDatabase {
         };
     }
 
-    // =========================================================================
-    // SETTINGS & PAGE STATUS CONTROL
-    // =========================================================================
     getSettings() {
         try {
             return JSON.parse(localStorage.getItem(DB_KEYS.SETTINGS)) || {};
@@ -672,9 +654,6 @@ class MiwakoDatabase {
         return null;
     }
 
-    // =========================================================================
-    // EMAIL NOTIFICATION DISPATCH
-    // =========================================================================
     async sendEmailNotification(type, payload) {
         const settings = this.getSettings();
         const emailCfg = settings.emailNotification || {};
@@ -686,7 +665,7 @@ class MiwakoDatabase {
                 headers: { 'Content-Type': 'application/json' },
                 body: JSON.stringify({
                     type,
-                    recipientEmail: emailCfg.recipientEmail || 'npnutri1908@gmail.com',
+                    recipientEmail: emailCfg.recipientEmail || 'contact@miwako.vn',
                     data: payload
                 })
             });
@@ -695,18 +674,13 @@ class MiwakoDatabase {
         }
     }
 
-    // =========================================================================
-    // ADMIN AUTHENTICATION
-    // =========================================================================
     verifyAdmin(username, password) {
         const saved = localStorage.getItem(DB_KEYS.ADMIN_CRED);
         if (saved) {
             try {
                 const cred = JSON.parse(saved);
                 return cred.username === username && cred.password === password;
-            } catch (e) {
-                // fallback
-            }
+            } catch (e) {}
         }
         return username === 'admin' && (password === 'miwako2026' || password === 'thuhien2026');
     }
@@ -715,13 +689,10 @@ class MiwakoDatabase {
         localStorage.setItem(DB_KEYS.ADMIN_CRED, JSON.stringify({ username, password: newPassword }));
     }
 
-    // =========================================================================
-    // DATA BACKUP / RESET
-    // =========================================================================
     exportAllData() {
         return {
             exportedAt: new Date().toISOString(),
-            brand: 'Miwako Vietnam (NP FOOD)',
+            brand: 'Miwako Vietnam Official (Dale & Cecil)',
             bookings: this.getBookings(),
             leads: this.getLeads(),
             analytics: this.getAnalytics(),
@@ -744,4 +715,4 @@ class MiwakoDatabase {
 }
 
 window.miwakoDB = new MiwakoDatabase();
-window.thuhienDB = window.miwakoDB; // Alias compatibility
+window.thuhienDB = window.miwakoDB;
