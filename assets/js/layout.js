@@ -82,8 +82,8 @@
                       </div>
                       <div class="nav-product-card__info">
                         <span class="nav-product-card__badge">Từ 12 tháng &amp; Gia đình</span>
-                        <strong>Thực phẩm bổ sung Miwako</strong>
-                        <p>Dinh dưỡng hạt hữu cơ nảy mầm giàu GABA thanh mát hàng ngày</p>
+                        <strong>Miwako</strong>
+                        <p>Sữa hạt hữu cơ nảy mầm thanh mát mỗi ngày</p>
                       </div>
                     </a>
 
@@ -93,14 +93,10 @@
                       </div>
                       <div class="nav-product-card__info">
                         <span class="nav-product-card__badge nav-product-card__badge--sunny">Chuyên biệt 1 – 6 tuổi</span>
-                        <strong>Thực phẩm bổ sung Miwako A+</strong>
-                        <p>Tăng cường 22 Vitamin &amp; Khoáng chất, Choline, Selen &amp; chất xơ FOS</p>
+                        <strong>Miwako A+</strong>
+                        <p>Tăng cường 22 Vitamin, Khoáng chất &amp; Choline</p>
                       </div>
                     </a>
-                  </div>
-                  <div class="nav-dropdown__footer">
-                    <span>Tiêu chuẩn 100% Thuận thực vật • 6 Không an toàn</span>
-                    <a href="${prefix}cau-chuyen-thuong-hieu/index.html">Khám phá Nghệ thuật Hạt Hữu Cơ →</a>
                   </div>
                 </div>
               </div>
@@ -121,21 +117,21 @@
                     <span class="nav-menu-item__dot nav-menu-item__dot--green"></span>
                     <div>
                       <strong>Chứng nhận &amp; 6 Biểu tượng</strong>
-                      <p>Giải mã USDA Organic, GMP, Super Health Brand &amp; chuẩn 6 Không</p>
+                      <p>USDA Organic, GMP &amp; chuẩn 6 Không</p>
                     </div>
                   </a>
                   <a href="${prefix}thuat-ngu/index.html" class="nav-menu-item ${isGlossary ? 'is-current' : ''}">
                     <span class="nav-menu-item__dot nav-menu-item__dot--sky"></span>
                     <div>
-                      <strong>Từ điển Thuật ngữ Dinh dưỡng</strong>
-                      <p>Tra cứu khoa học về GABA, Choline, FOS, CMPA, Lactose &amp; G6PD</p>
+                      <strong>Từ điển Thuật ngữ</strong>
+                      <p>Giải mã GABA, Choline, FOS, Lactose</p>
                     </div>
                   </a>
                   <a href="${prefix}dat-lich/index.html" class="nav-menu-item">
                     <span class="nav-menu-item__dot nav-menu-item__dot--sunny"></span>
                     <div>
                       <strong>Hồ sơ Công bố &amp; Xác thực</strong>
-                      <p>Tra cứu bản tự công bố PDF chính thức và nhận diện hàng chính hãng</p>
+                      <p>Bản tự công bố PDF &amp; nhận diện chính hãng</p>
                     </div>
                   </a>
                 </div>
@@ -282,59 +278,57 @@
         <div class="container">
           <div class="site-footer__grid">
             <div class="site-footer__brand">
-              <a href="${prefix}index.html" aria-label="Miwako Việt Nam">
-                <img src="${prefix}assets/images/logos/logo-miwako-light.webp" alt="MIWAKO" width="160" height="42" loading="lazy" decoding="async">
+              <a href="${prefix}index.html" class="site-logo" aria-label="Miwako Việt Nam">
+                <img src="${prefix}assets/images/logos/logo-miwako.webp" alt="MIWAKO" width="150" height="38" loading="lazy" decoding="async">
               </a>
               <p>
-                Chuyên trang thông tin chính thức về dinh dưỡng thực vật hữu cơ từ hạt nảy mầm Miwako &amp; Miwako A+, đồng hành chia sẻ kiến thức nuôi dưỡng con yêu khỏe mạnh tự nhiên.
+                Dinh dưỡng thực vật hữu cơ từ hạt nảy mầm dịu lành cho bé yêu.
               </p>
-              <div style="display:flex; gap:12px; margin-top:20px; align-items:center;">
+              <div style="display:flex; gap:10px; margin-top:16px; align-items:center;">
                 <a href="${prefix}chung-nhan/index.html#usda-organic" aria-label="Chứng nhận USDA Organic">
-                  <img src="${prefix}assets/images/badges/badge-usda-organic.webp" alt="USDA Organic" width="42" height="42" loading="lazy" style="background:#fff; border-radius:50%; padding:3px;">
+                  <img src="${prefix}assets/images/badges/badge-usda-organic.webp" alt="USDA Organic" width="40" height="40" loading="lazy">
                 </a>
                 <a href="${prefix}chung-nhan/index.html#gmp-certified" aria-label="Chứng nhận GMP">
-                  <img src="${prefix}assets/images/badges/badge-gmp-certified.webp" alt="GMP Certified" width="42" height="42" loading="lazy" style="background:#fff; border-radius:50%; padding:3px;">
+                  <img src="${prefix}assets/images/badges/badge-gmp-certified.webp" alt="GMP Certified" width="40" height="40" loading="lazy">
                 </a>
                 <a href="${prefix}chung-nhan/index.html#super-health-brand" aria-label="Giải thưởng Asia Pacific Super Health Brand">
-                  <img src="${prefix}assets/images/badges/badge-health-brand.webp" alt="Super Health Brand" width="42" height="42" loading="lazy" style="background:#fff; border-radius:50%; padding:3px;">
+                  <img src="${prefix}assets/images/badges/badge-health-brand.webp" alt="Super Health Brand" width="40" height="40" loading="lazy">
                 </a>
               </div>
             </div>
 
             <div>
-              <h3 class="site-footer__title">Dòng sản phẩm</h3>
+              <h3 class="site-footer__title">Sản phẩm</h3>
               <div class="site-footer__links">
-                <a href="${prefix}miwako/index.html">Thực phẩm bổ sung Miwako</a>
-                <a href="${prefix}miwako-a-plus/index.html">Thực phẩm bổ sung Miwako A+</a>
-                <a href="${prefix}cau-chuyen-thuong-hieu/index.html">Nghệ thuật hạt mầm hữu cơ</a>
-                <a href="${prefix}index.html#lookbook">Thư viện hình ảnh Mẹ &amp; Bé</a>
+                <a href="${prefix}miwako/index.html">Miwako (Từ 12 tháng &amp; Gia đình)</a>
+                <a href="${prefix}miwako-a-plus/index.html">Miwako A+ (Chuyên biệt 1 – 6 tuổi)</a>
+                <a href="${prefix}cau-chuyen-thuong-hieu/index.html">Hạt hữu cơ nảy mầm</a>
               </div>
             </div>
 
             <div>
-              <h3 class="site-footer__title">Cẩm nang khoa học</h3>
+              <h3 class="site-footer__title">Cẩm nang</h3>
               <div class="site-footer__links">
-                <a href="${prefix}chung-nhan/index.html">Giải mã Chứng nhận &amp; Biểu tượng</a>
-                <a href="${prefix}thuat-ngu/index.html">Từ điển Thuật ngữ Dinh dưỡng</a>
-                <a href="${prefix}dinh-duong/index.html">Chuyên mục Dinh dưỡng &amp; Sức khỏe</a>
-                <a href="https://drive.google.com/file/d/1uQc18biNd6Yfw6cq32k9QAtRF247rU5k/view" target="_blank" rel="noopener">Hồ sơ tự công bố (PDF)</a>
+                <a href="${prefix}chung-nhan/index.html">Chứng nhận &amp; 6 Biểu tượng</a>
+                <a href="${prefix}thuat-ngu/index.html">Từ điển Thuật ngữ</a>
+                <a href="${prefix}dinh-duong/index.html">Góc Dinh dưỡng</a>
               </div>
             </div>
 
             <div>
-              <h3 class="site-footer__title">Đồng hành cùng Cha Mẹ</h3>
+              <h3 class="site-footer__title">Liên hệ</h3>
               <div class="site-footer__links">
-                <a href="https://hieucontugoc.online/zalo" target="_blank" rel="noopener" style="color:var(--color-sunny-yellow); font-weight:800;">Tư vấn Online trực tiếp (Zalo) ↗</a>
-                <a href="mailto:hello@miwako.vn">Email: hello@miwako.vn</a>
-                <a href="${prefix}dat-lich/index.html">Đăng ký nhận bản tin qua Email</a>
-                <a href="${prefix}admin/index.html">Cổng Quản Trị Nội Dung</a>
+                <a href="https://hieucontugoc.online/zalo" target="_blank" rel="noopener" style="color:var(--color-sky-blue-deep); font-weight:700;">Tư vấn Online (Zalo) ↗</a>
+                <a href="mailto:hello@miwako.vn">hello@miwako.vn</a>
+                <a href="${prefix}dat-lich/index.html">Hồ sơ công bố &amp; Bản tin</a>
+                <a href="${prefix}admin/index.html">Quản trị</a>
               </div>
             </div>
           </div>
 
           <div class="site-footer__bottom">
-            <p>© 2026 MIWAKO Việt Nam. Website cung cấp thông tin khoa học và nhận diện sản phẩm chính hãng, không trực tiếp bán hàng.</p>
-            <p>Thực phẩm bổ sung dinh dưỡng từ thực vật hữu cơ. Sản phẩm không phải là thuốc.</p>
+            <p>© 2026 MIWAKO Việt Nam. Chuyên trang thông tin thương hiệu chính thức.</p>
+            <p>Thực phẩm bổ sung dinh dưỡng thực vật hữu cơ.</p>
           </div>
         </div>
       </footer>

@@ -172,7 +172,7 @@
     const prefix = getPrefix();
     const posts = window.MiwakoDB.getPublishedPosts();
 
-    function buildCardHTML(post) {
+    function buildCardHTML(post, isCompact) {
       const imgUrl = resolveImagePath(post.image);
       const targetHref = homeMount
         ? `${prefix}dinh-duong/index.html#post-${post.id}`
@@ -184,16 +184,13 @@
             <img src="${imgUrl}" alt="${post.title}" width="640" height="400" loading="lazy" decoding="async">
           </a>
           <div class="editorial-card__body">
-            <div style="display:flex; align-items:center; justify-content:space-between; gap:8px; margin-bottom:10px;">
-              <span class="editorial-card__tag" style="margin-bottom:0;">${post.category}</span>
-              <span class="caption" style="color:var(--color-text-muted);">${post.readTime || '5 phút đọc'}</span>
-            </div>
+            <span class="editorial-card__tag">${post.category}</span>
             <h3 class="editorial-card__title">
               <a href="${targetHref}" data-post-id="${post.id}">${post.title}</a>
             </h3>
-            <p class="editorial-card__excerpt">${post.excerpt}</p>
-            <a href="${targetHref}" class="editorial-card__link" data-post-id="${post.id}">
-              Đọc chi tiết bài viết <span aria-hidden="true">→</span>
+            ${isCompact ? '' : `<p class="editorial-card__excerpt">${post.excerpt}</p>`}
+            <a href="${targetHref}" class="editorial-card__link" data-post-id="${post.id}" style="margin-top:auto;">
+              Xem bài viết <span aria-hidden="true">→</span>
             </a>
           </div>
         </article>
@@ -201,7 +198,7 @@
     }
 
     if (homeMount) {
-      homeMount.innerHTML = posts.slice(0, 3).map(buildCardHTML).join('');
+      homeMount.innerHTML = posts.slice(0, 3).map((p) => buildCardHTML(p, true)).join('');
     }
 
     if (featuredMount && posts.length) {
