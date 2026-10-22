@@ -195,7 +195,7 @@
             <!-- 2. CENTER ZONE: Official 3-Color MIWAKO Brand Logo -->
             <div class="site-header__center">
               <a href="${prefix}index.html" class="site-logo ${isHome ? 'is-home' : ''}" aria-label="Trang chủ Miwako Việt Nam">
-                <img src="${prefix}assets/images/logos/logo-miwako.webp" alt="MIWAKO" width="164" height="42" fetchpriority="high" decoding="async">
+                <img src="${prefix}assets/images/logos/logo-miwako-pastel.webp" alt="MIWAKO" width="164" height="48" fetchpriority="high" decoding="async">
               </a>
             </div>
 
@@ -351,7 +351,7 @@
           <div class="site-footer__grid">
             <div class="site-footer__brand">
               <a href="${prefix}index.html" class="site-logo" aria-label="Miwako Việt Nam">
-                <img src="${prefix}assets/images/logos/logo-miwako.webp" alt="MIWAKO" width="150" height="38" loading="lazy" decoding="async">
+                <img src="${prefix}assets/images/logos/logo-miwako-pastel.webp" alt="MIWAKO" width="150" height="44" loading="lazy" decoding="async">
               </a>
               <p>
                 Dinh dưỡng thực vật hữu cơ từ hạt nảy mầm dịu lành cho bé yêu.
