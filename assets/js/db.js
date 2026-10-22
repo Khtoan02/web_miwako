@@ -224,7 +224,7 @@ class MiwakoDatabase {
                 id: 'LEAD-4004',
                 name: 'Chị Đỗ Bích Ngọc',
                 contact: 'bichngoc.do@gmail.com',
-                productDoc: 'Hồ sơ Công Bố Sản Phẩm Miwako',
+                productDoc: 'Bản Tự Công Bố Sản Phẩm Miwako',
                 source: 'Trang Miwako',
                 createdAt: d3
             }

@@ -3,7 +3,7 @@
  * Signature Architecture:
  * - Left: List Menu & Rich Mega Menu (Products + Brand Knowledge Hub)
  * - Center: Official 3-Color MIWAKO Brand Logo (Enlarged & High-Contrast)
- * - Right: Social Channels (Facebook, Zalo, Email) + Online Consultation CTA
+ * - Right: Visual Social Channel Icons (Facebook, Zalo, Email) + Online Consultation CTA
  * - SEO Sitelinks Ready: Uses canonical clean URLs & Schema.org SiteNavigationElement
  */
 
@@ -143,8 +143,8 @@
                           <a href="${getPageUrl('dat-lich')}" itemprop="url" class="nav-menu-item">
                             <span class="nav-menu-item__dot nav-menu-item__dot--green"></span>
                             <div>
-                              <strong itemprop="name">Hồ sơ công bố &amp; Liên hệ tư vấn</strong>
-                              <p>Bản tự công bố PDF &amp; nhận diện chính hãng</p>
+                              <strong itemprop="name">Hồ sơ pháp lý &amp; Liên hệ tư vấn</strong>
+                              <p>Bản công bố Miwako A+, tự công bố Miwako &amp; xác thực</p>
                             </div>
                           </a>
                         </div>
@@ -182,8 +182,8 @@
                     <a href="${getPageUrl('dat-lich')}" class="nav-menu-item">
                       <span class="nav-menu-item__dot nav-menu-item__dot--sunny"></span>
                       <div>
-                        <strong>Hồ sơ công bố &amp; xác thực</strong>
-                        <p>Bản tự công bố PDF &amp; nhận diện chính hãng</p>
+                        <strong>Hồ sơ công bố &amp; tự công bố</strong>
+                        <p>Bản công bố Miwako A+, tự công bố Miwako &amp; xác thực</p>
                       </div>
                     </a>
                   </div>
@@ -196,28 +196,21 @@
             <!-- 2. CENTER ZONE: Official 3-Color MIWAKO Brand Logo -->
             <div class="site-header__center">
               <a href="${getPageUrl('/')}" class="site-logo ${isHome ? 'is-home' : ''}" aria-label="Trang chủ Miwako Việt Nam">
-                <img src="${prefix}assets/images/logos/logo-miwako-pastel.webp?v=20261022v5" alt="MIWAKO Việt Nam" width="192" height="54" fetchpriority="high" decoding="async">
+                <img src="${prefix}assets/images/logos/logo-miwako-pastel.webp?v=20261022v6" alt="MIWAKO Việt Nam" width="192" height="54" fetchpriority="high" decoding="async">
               </a>
             </div>
 
-            <!-- 3. RIGHT ZONE: Social Channels + Online Consultation Pill -->
+            <!-- 3. RIGHT ZONE: Visual Social Channel Icons + Online Consultation Pill -->
             <div class="site-header__actions">
               <div class="header-socials" aria-label="Kênh kết nối mạng xã hội Miwako">
                 <a href="https://www.facebook.com/miwakovietnam" target="_blank" rel="noopener" class="header-social-link" aria-label="Facebook Miwako Việt Nam" title="Facebook Miwako Việt Nam">
-                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                    <path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.326-.043-1.557-.14-2.857-.14C11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5Z"/>
-                  </svg>
+                  <img src="${prefix}assets/images/icons/social-facebook.webp?v=20261022v6" alt="Facebook Miwako Việt Nam" width="30" height="30" decoding="async">
                 </a>
                 <a href="https://hieucontugoc.online/zalo" target="_blank" rel="noopener" class="header-social-link" aria-label="Cộng đồng Zalo tư vấn dinh dưỡng" title="Zalo Miwako Việt Nam">
-                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                    <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5Z"/>
-                  </svg>
+                  <img src="${prefix}assets/images/icons/social-zalo.webp?v=20261022v6" alt="Zalo Miwako Việt Nam" width="30" height="30" decoding="async">
                 </a>
                 <a href="mailto:hello@miwako.vn" class="header-social-link" aria-label="Gửi email cho Miwako Việt Nam" title="Email: hello@miwako.vn">
-                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                    <rect x="2" y="4" width="20" height="16" rx="3"></rect>
-                    <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
-                  </svg>
+                  <img src="${prefix}assets/images/icons/social-email.webp?v=20261022v6" alt="Email Miwako Việt Nam" width="30" height="30" decoding="async">
                 </a>
               </div>
 
@@ -258,7 +251,7 @@
               <a href="${getPageUrl('chung-nhan')}" class="mobile-drawer__link ${isCert ? 'is-active' : ''}">Chứng nhận Quốc tế &amp; Giải thưởng</a>
               <a href="${getPageUrl('thuat-ngu')}" class="mobile-drawer__link ${isGlossary ? 'is-active' : ''}">Từ điển thuật ngữ dinh dưỡng</a>
               <a href="${getPageUrl('dinh-duong')}" class="mobile-drawer__link ${isNutrition ? 'is-active' : ''}">Chuyên mục bài viết dinh dưỡng</a>
-              <a href="${getPageUrl('dat-lich')}" class="mobile-drawer__link">Hồ sơ công bố &amp; xác thực chính hãng</a>
+              <a href="${getPageUrl('dat-lich')}" class="mobile-drawer__link">Hồ sơ công bố, tự công bố &amp; xác thực</a>
             </div>
 
             <div class="mobile-drawer__footer">
@@ -351,20 +344,20 @@
           <div class="site-footer__grid">
             <div class="site-footer__brand">
               <a href="${getPageUrl('/')}" class="site-logo" aria-label="Miwako Việt Nam">
-                <img src="${prefix}assets/images/logos/logo-miwako-pastel.webp?v=20261022v5" alt="MIWAKO Việt Nam" width="164" height="46" loading="lazy" decoding="async">
+                <img src="${prefix}assets/images/logos/logo-miwako-pastel.webp?v=20261022v6" alt="MIWAKO Việt Nam" width="164" height="46" loading="lazy" decoding="async">
               </a>
               <p>
                 Dinh dưỡng thực vật hữu cơ từ hạt nảy mầm dịu lành cho bé yêu.
               </p>
               <div style="display:flex; gap:10px; margin-top:16px; align-items:center;">
                 <a href="${getPageUrl('chung-nhan')}#usda-organic" aria-label="Chứng nhận USDA Organic">
-                  <img src="${prefix}assets/images/badges/badge-usda-organic.webp?v=20261022v5" alt="USDA Organic" width="44" height="44" loading="lazy">
+                  <img src="${prefix}assets/images/badges/badge-usda-organic.webp?v=20261022v6" alt="USDA Organic" width="44" height="44" loading="lazy">
                 </a>
                 <a href="${getPageUrl('chung-nhan')}#gmp-certified" aria-label="Chứng nhận GMP">
-                  <img src="${prefix}assets/images/badges/badge-gmp-certified.webp?v=20261022v5" alt="GMP Certified" width="44" height="44" loading="lazy">
+                  <img src="${prefix}assets/images/badges/badge-gmp-certified.webp?v=20261022v6" alt="GMP Certified" width="44" height="44" loading="lazy">
                 </a>
                 <a href="${getPageUrl('chung-nhan')}#super-health-brand" aria-label="Giải thưởng Asia Pacific Super Health Brand">
-                  <img src="${prefix}assets/images/badges/badge-health-brand.webp?v=20261022v5" alt="Super Health Brand" width="44" height="44" loading="lazy">
+                  <img src="${prefix}assets/images/badges/badge-health-brand.webp?v=20261022v6" alt="Super Health Brand" width="44" height="44" loading="lazy">
                 </a>
               </div>
             </div>
@@ -388,11 +381,21 @@
             </nav>
 
             <nav aria-label="Liên hệ & xác thực">
-              <h3 class="site-footer__title">HỒ SƠ &amp; LIÊN HỆ</h3>
+              <h3 class="site-footer__title">HỒ SƠ &amp; KẾT NỐI</h3>
               <div class="site-footer__links">
-                <a href="${getPageUrl('dat-lich')}">Hồ sơ công bố &amp; Xác thực chính hãng</a>
-                <a href="https://hieucontugoc.online/zalo" target="_blank" rel="noopener" style="color:var(--color-sky-blue-deep); font-weight:700;">Tư vấn online (Zalo) ↗</a>
-                <a href="mailto:hello@miwako.vn">hello@miwako.vn</a>
+                <a href="${getPageUrl('dat-lich')}">Hồ sơ công bố, tự công bố &amp; Xác thực</a>
+                <a href="https://hieucontugoc.online/zalo" target="_blank" rel="noopener" style="display:inline-flex; align-items:center; gap:8px; color:var(--color-sky-blue-deep); font-weight:700;">
+                  <img src="${prefix}assets/images/icons/social-zalo.webp?v=20261022v6" alt="Zalo" width="22" height="22" loading="lazy">
+                  <span>Tư vấn online (Zalo) ↗</span>
+                </a>
+                <a href="https://www.facebook.com/miwakovietnam" target="_blank" rel="noopener" style="display:inline-flex; align-items:center; gap:8px;">
+                  <img src="${prefix}assets/images/icons/social-facebook.webp?v=20261022v6" alt="Facebook" width="22" height="22" loading="lazy">
+                  <span>Facebook Miwako Việt Nam</span>
+                </a>
+                <a href="mailto:hello@miwako.vn" style="display:inline-flex; align-items:center; gap:8px;">
+                  <img src="${prefix}assets/images/icons/social-email.webp?v=20261022v6" alt="Email" width="22" height="22" loading="lazy">
+                  <span>hello@miwako.vn</span>
+                </a>
               </div>
             </nav>
           </div>
