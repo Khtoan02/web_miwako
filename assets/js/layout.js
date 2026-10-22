@@ -245,7 +245,7 @@
               <a href="${prefix}chung-nhan/index.html" class="mobile-drawer__link ${isCert ? 'is-active' : ''}">Giải mã chứng nhận &amp; 6 biểu tượng</a>
               <a href="${prefix}thuat-ngu/index.html" class="mobile-drawer__link ${isGlossary ? 'is-active' : ''}">Từ điển thuật ngữ dinh dưỡng</a>
               <a href="${prefix}dinh-duong/index.html" class="mobile-drawer__link ${isNutrition ? 'is-active' : ''}">Chuyên mục bài viết dinh dưỡng</a>
-              <a href="${prefix}dat-lich/index.html" class="mobile-drawer__link">Hồ sơ công bố &amp; nhận bản tin email</a>
+              <a href="${prefix}dat-lich/index.html" class="mobile-drawer__link">Hồ sơ công bố &amp; xác thực chính hãng</a>
             </div>
 
             <div class="mobile-drawer__footer">
@@ -380,7 +380,7 @@
               <div class="site-footer__links">
                 <a href="https://hieucontugoc.online/zalo" target="_blank" rel="noopener" style="color:var(--color-sky-blue-deep); font-weight:700;">Tư vấn online (Zalo) ↗</a>
                 <a href="mailto:hello@miwako.vn">hello@miwako.vn</a>
-                <a href="${prefix}dat-lich/index.html">Hồ sơ công bố &amp; bản tin</a>
+                <a href="${prefix}dat-lich/index.html">Hồ sơ công bố &amp; xác thực</a>
                 <a href="${prefix}admin/index.html">Quản trị</a>
               </div>
             </div>

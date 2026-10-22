@@ -9,8 +9,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Alata&display=swap" rel="stylesheet">
-  <link rel="preload" href="../assets/fonts/fz-dom-casual.otf?v=20261022v3" as="font" type="font/otf" crossorigin>
-  <link rel="stylesheet" href="../assets/css/style.css?v=20261022v3">
+  <link rel="preload" href="../assets/fonts/fz-dom-casual.otf?v=20261022v4" as="font" type="font/otf" crossorigin>
+  <link rel="stylesheet" href="../assets/css/style.css?v=20261022v4">
 </head>
 <body>
   <div id="site-header-mount"></div>
@@ -39,19 +39,18 @@
                 <div style="display:flex; align-items:center; justify-content:space-around; gap:16px; flex-wrap:wrap;">
                   <img src="../assets/images/products/miwako.webp" alt="Lon Miwako chính hãng" width="140" height="150" style="height:130px; width:auto; object-fit:contain;">
                   <img src="../assets/images/products/miwako-a-plus.webp" alt="Lon Miwako A+ chính hãng" width="140" height="150" style="height:130px; width:auto; object-fit:contain;">
-                  <img src="../assets/images/badges/badge-health-brand.webp" alt="Asia Pacific Super Health Brand" width="110" height="110" style="height:105px; width:auto; object-fit:contain;">
+                  <img src="../assets/images/badges/badge-health-brand.webp?v=20261022v4" alt="Asia Pacific Super Health Brand" width="110" height="110" style="height:105px; width:auto; object-fit:contain;">
                 </div>
               </div>
             </div>
 
-            <div style="padding:16px;border-radius:20px;background:#FFFFFF;margin-bottom:20px;">
-              <img
-                src="../assets/images/certifications/miwako-certifications.webp"
-                alt="Chứng nhận chất lượng quốc tế Miwako"
-                width="620"
-                height="160"
-                loading="lazy"
-              >
+            <div style="display:grid; grid-template-columns:repeat(6, 1fr); gap:10px; padding:16px; border-radius:20px; background:#FFFFFF; margin-bottom:20px; align-items:center;">
+              <img src="../assets/images/badges/badge-no-dairy.webp?v=20261022v4" alt="No Added Dairy" width="56" height="56" style="width:100%; max-width:54px; height:auto; margin:0 auto;">
+              <img src="../assets/images/badges/badge-no-lactose.webp?v=20261022v4" alt="No Added Lactose" width="56" height="56" style="width:100%; max-width:54px; height:auto; margin:0 auto;">
+              <img src="../assets/images/badges/badge-no-gluten.webp?v=20261022v4" alt="No Added Gluten" width="56" height="56" style="width:100%; max-width:54px; height:auto; margin:0 auto;">
+              <img src="../assets/images/badges/badge-no-soy.webp?v=20261022v4" alt="No Added Soy" width="56" height="56" style="width:100%; max-width:54px; height:auto; margin:0 auto;">
+              <img src="../assets/images/badges/badge-vegan.webp?v=20261022v4" alt="100% Vegan" width="56" height="56" style="width:100%; max-width:54px; height:auto; margin:0 auto;">
+              <img src="../assets/images/badges/badge-non-gmo.webp?v=20261022v4" alt="Non-GMO" width="56" height="56" style="width:100%; max-width:54px; height:auto; margin:0 auto;">
             </div>
 
             <div style="display:flex;flex-wrap:wrap;gap:12px;">
@@ -64,58 +63,36 @@
             </div>
           </div>
 
-          <div class="authenticity-card reveal is-visible">
-            <span class="eyebrow eyebrow--sky">TƯ VẤN ONLINE &amp; NHẬN BẢN TIN EMAIL</span>
-            <h2 style="font-size:1.65rem;margin-bottom:8px;">ĐỒNG HÀNH DINH DƯỠNG CÙNG CHA MẸ</h2>
-            <p style="color:var(--color-text-secondary);margin-bottom:18px;">
-              Website <strong>Miwako Việt Nam</strong> đóng vai trò cung cấp thông tin khoa học chính thống từ thương hiệu, <strong>không dùng để bán hàng</strong> và <strong>không thu thập số điện thoại</strong> của cha/mẹ.
-            </p>
+          <div class="authenticity-card reveal is-visible" style="display:flex; flex-direction:column; justify-content:space-between;">
+            <div>
+              <span class="eyebrow eyebrow--sky">KÊNH THÔNG TIN CHÍNH THỨC</span>
+              <h2 style="font-size:1.65rem;margin-bottom:10px;">ĐỒNG HÀNH DINH DƯỠNG CÙNG CHA MẸ</h2>
+              <p style="color:var(--color-text-secondary);margin-bottom:20px;">
+                Website <strong>Miwako Việt Nam</strong> là chuyên trang thông tin thương hiệu chính thức, cung cấp kiến thức khoa học về dinh dưỡng thực vật hữu cơ và <strong>không thu thập thông tin cá nhân</strong> của phụ huynh.
+              </p>
 
-            <div style="margin-bottom:22px;">
-              <a href="https://hieucontugoc.online/zalo" target="_blank" rel="noopener" class="btn btn--sunny" style="width:100%;">
-                <span>💬 Tư vấn online trực tiếp (Zalo)</span>
-                <span class="btn__icon-circle" aria-hidden="true">↗</span>
-              </a>
+              <div style="display:grid; gap:14px; margin-bottom:24px;">
+                <div style="padding:16px 20px; border-radius:20px; background:#F5F9F4;">
+                  <strong style="display:block; margin-bottom:4px;">💬 Kênh Zalo Tư Vấn Dinh Dưỡng 1:1</strong>
+                  <p style="font-size:0.9rem; color:var(--color-text-secondary);">Giải đáp trực tiếp về chế độ dinh dưỡng cho bé dị ứng đạm bò, bất dung nạp Lactose và thực đơn bữa phụ hạt hữu cơ.</p>
+                </div>
+                <div style="padding:16px 20px; border-radius:20px; background:#FFFDF7;">
+                  <strong style="display:block; margin-bottom:4px;">📘 Cẩm Nang &amp; Từ Điển Dinh Dưỡng Mở</strong>
+                  <p style="font-size:0.9rem; color:var(--color-text-secondary);">Tra cứu miễn phí toàn bộ bài viết chuyên sâu, ý nghĩa chứng nhận quốc tế và bảng thành phần từng dòng sản phẩm.</p>
+                </div>
+              </div>
             </div>
 
-            <form data-miwako-lead-form>
-              <div class="form-group">
-                <label class="form-label" for="c-name">Họ và tên phụ huynh *</label>
-                <input class="form-control" id="c-name" name="parentName" type="text" required placeholder="Ví dụ: Chị Thu Hà">
-              </div>
-
-              <div style="display:grid;grid-template-columns:1fr 1fr;gap:14px;">
-                <div class="form-group">
-                  <label class="form-label" for="c-email">Địa chỉ email nhận tài liệu *</label>
-                  <input class="form-control" id="c-email" name="email" type="email" required placeholder="name@email.com">
-                </div>
-                <div class="form-group">
-                  <label class="form-label" for="c-age">Độ tuổi của bé</label>
-                  <input class="form-control" id="c-age" name="childAge" type="text" placeholder="Ví dụ: 20 tháng">
-                </div>
-              </div>
-
-              <div class="form-group">
-                <label class="form-label" for="c-product">Chủ đề thông tin cần nhận</label>
-                <select class="form-control" id="c-product" name="productInterest">
-                  <option value="Cẩm nang dinh dưỡng Miwako & Miwako A+">Cẩm nang tổng hợp Miwako &amp; Miwako A+</option>
-                  <option value="Miwako — Dinh dưỡng hạt hữu cơ hàng ngày">Thông tin dòng Miwako (Lon 700g / 400g)</option>
-                  <option value="Miwako A+ — Tăng cường 22 Vitamin & Choline">Thông tin dòng Miwako A+ (Lon 700g)</option>
-                </select>
-              </div>
-
-              <div class="form-group">
-                <label class="form-label" for="c-concern">Thông tin cơ bản hoặc câu hỏi của cha/mẹ</label>
-                <textarea class="form-control" id="c-concern" name="concern" rows="3" placeholder="Ví dụ: Bé dị ứng đạm bò, muốn tìm hiểu thêm về chế độ dinh dưỡng thực vật..."></textarea>
-              </div>
-
-              <button type="submit" class="btn btn--primary" style="width:100%;">
-                <span>Đăng ký nhận thông tin qua email</span>
+            <div style="display:flex; flex-wrap:wrap; gap:12px;">
+              <a href="https://hieucontugoc.online/zalo" target="_blank" rel="noopener" class="btn btn--sunny" style="flex:1;">
+                <span>💬 Tư vấn online (Zalo)</span>
+                <span class="btn__icon-circle" aria-hidden="true">↗</span>
+              </a>
+              <a href="../dinh-duong/index.html" class="btn btn--primary" style="flex:1;">
+                <span>Xem góc dinh dưỡng</span>
                 <span class="btn__icon-circle" aria-hidden="true">→</span>
-              </button>
-
-              <p data-form-feedback style="display:none;margin-top:14px;padding:12px 16px;border-radius:14px;background:var(--color-organic-green-soft);color:var(--color-text-primary);font-weight:700;font-size:0.9rem;"></p>
-            </form>
+              </a>
+            </div>
           </div>
         </div>
       </div>
@@ -124,8 +101,8 @@
 
   <div id="site-footer-mount"></div>
 
-  <script src="../assets/js/db.js?v=20261022v3"></script>
-  <script src="../assets/js/layout.js?v=20261022v3"></script>
-  <script src="../assets/js/main.js?v=20261022v3"></script>
+  <script src="../assets/js/db.js?v=20261022v4"></script>
+  <script src="../assets/js/layout.js?v=20261022v4"></script>
+  <script src="../assets/js/main.js?v=20261022v4"></script>
 </body>
 </html>
