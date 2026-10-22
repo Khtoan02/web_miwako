@@ -46,6 +46,15 @@
     <image:image>
       <image:loc>https://www.miwako.vn/assets/images/story/character-dale-hd.webp</image:loc>
     </image:image>
+    <image:image>
+      <image:loc>https://www.miwako.vn/assets/images/story/story-family-portrait.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.miwako.vn/assets/images/story/story-family-reading.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.miwako.vn/assets/images/story/story-family-walk.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.miwako.vn/dinh-duong</loc>
