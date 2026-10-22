@@ -90,7 +90,7 @@ module.exports = async function handler(req, res) {
                 from_email: smtp?.from_email || process.env.SMTP_FROM_EMAIL || process.env.SMTP_USER
             };
             if (!to) {
-                to = process.env.ADMIN_NOTIFY_EMAIL || process.env.SMTP_USER || 'contact@miwako.vn';
+                to = process.env.ADMIN_NOTIFY_EMAIL || process.env.SMTP_USER || 'Cskh.miwako@gmail.com';
             }
         }
 

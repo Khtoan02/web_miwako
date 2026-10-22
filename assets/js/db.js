@@ -66,9 +66,10 @@ class MiwakoDatabase {
         if (!settings.social) {
             settings.social = {
                 zalo: 'https://hieucontugoc.online/zalo',
-                facebook: 'https://www.facebook.com/miwakovietnam',
+                facebook: 'https://www.facebook.com/miwakovietnam.official/',
                 messenger: 'https://hieucontugoc.online/zalo',
-                email: 'info@miwako.vn',
+                email: 'Cskh.miwako@gmail.com',
+                phone: '0987761161',
                 address: 'Trung Tâm Thông Tin Dinh Dưỡng Miwako Việt Nam'
             };
             changed = true;
@@ -319,7 +320,7 @@ class MiwakoDatabase {
             pageConfigs: this.getDefaultPageConfigs(),
             emailNotification: {
                 enabled: true,
-                recipientEmail: 'contact@miwako.vn',
+                recipientEmail: 'Cskh.miwako@gmail.com',
                 notifyOnBooking: true,
                 notifyOnLead: true
             },
@@ -332,9 +333,10 @@ class MiwakoDatabase {
             },
             social: {
                 zalo: 'https://hieucontugoc.online/zalo',
-                facebook: 'https://www.facebook.com/miwakovietnam',
+                facebook: 'https://www.facebook.com/miwakovietnam.official/',
                 messenger: 'https://hieucontugoc.online/zalo',
-                email: 'info@miwako.vn',
+                email: 'Cskh.miwako@gmail.com',
+                phone: '0987761161',
                 address: 'Trung Tâm Thông Tin Dinh Dưỡng Miwako Việt Nam'
             },
             tracking: {
@@ -676,7 +678,7 @@ class MiwakoDatabase {
                 headers: { 'Content-Type': 'application/json' },
                 body: JSON.stringify({
                     type,
-                    recipientEmail: emailCfg.recipientEmail || 'contact@miwako.vn',
+                    recipientEmail: emailCfg.recipientEmail || 'Cskh.miwako@gmail.com',
                     data: payload
                 })
             });

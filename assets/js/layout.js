@@ -56,6 +56,7 @@
     const isKnowledgeGroup = isCert || isGlossary;
 
     const isNutrition = /\/dinh-duong(\/|$)/.test(path);
+    const isContact = /\/dat-lich(\/|$)/.test(path);
 
     headerPlaceholder.innerHTML = `
       <header class="site-header" id="site-header" role="banner">
@@ -140,11 +141,11 @@
                               <p>Giải mã GABA, Choline, FOS, CMPA, Lactose</p>
                             </div>
                           </a>
-                          <a href="${getPageUrl('dat-lich')}" itemprop="url" class="nav-menu-item">
+                          <a href="${getPageUrl('dat-lich')}" itemprop="url" class="nav-menu-item ${isContact ? 'is-current' : ''}">
                             <span class="nav-menu-item__dot nav-menu-item__dot--green"></span>
                             <div>
-                              <strong itemprop="name">Thông tin công bố &amp; Tư vấn cùng Mẹ</strong>
-                              <p>Bản công bố Miwako A+, tự công bố Miwako &amp; kết nối 1:1</p>
+                              <strong itemprop="name">Liên hệ &amp; Thông tin công bố</strong>
+                              <p>SĐT: 0987 761 161 • Email, Fanpage &amp; bản công bố</p>
                             </div>
                           </a>
                         </div>
@@ -179,11 +180,11 @@
                         <p>Giải mã GABA, Choline, FOS, Lactose</p>
                       </div>
                     </a>
-                    <a href="${getPageUrl('dat-lich')}" class="nav-menu-item">
+                    <a href="${getPageUrl('dat-lich')}" class="nav-menu-item ${isContact ? 'is-current' : ''}">
                       <span class="nav-menu-item__dot nav-menu-item__dot--sunny"></span>
                       <div>
-                        <strong>Thông tin công bố &amp; Tư vấn</strong>
-                        <p>Bản công bố Miwako A+, tự công bố Miwako &amp; kết nối 1:1</p>
+                        <strong>Liên hệ &amp; Thông tin công bố</strong>
+                        <p>SĐT: 0987 761 161 • Email, Fanpage &amp; bản công bố</p>
                       </div>
                     </a>
                   </div>
@@ -196,26 +197,26 @@
             <!-- 2. CENTER ZONE: Official 3-Color MIWAKO Brand Logo -->
             <div class="site-header__center">
               <a href="${getPageUrl('/')}" class="site-logo ${isHome ? 'is-home' : ''}" aria-label="Trang chủ Miwako Việt Nam">
-                <img src="${prefix}assets/images/logos/logo-miwako-pastel.webp?v=20261022v8" alt="MIWAKO Việt Nam" width="192" height="54" fetchpriority="high" decoding="async">
+                <img src="${prefix}assets/images/logos/logo-miwako-pastel.webp?v=20261022v9" alt="MIWAKO Việt Nam" width="192" height="54" fetchpriority="high" decoding="async">
               </a>
             </div>
 
-            <!-- 3. RIGHT ZONE: Visual Social Channel Icons + Online Consultation Pill -->
+            <!-- 3. RIGHT ZONE: Visual Social Channel Icons + Contact & Consultation Pill -->
             <div class="site-header__actions">
               <div class="header-socials" aria-label="Kênh kết nối mạng xã hội Miwako">
-                <a href="https://www.facebook.com/miwakovietnam" target="_blank" rel="noopener" class="header-social-link" aria-label="Facebook Miwako Việt Nam" title="Facebook Miwako Việt Nam">
-                  <img src="${prefix}assets/images/icons/social-facebook.webp?v=20261022v8" alt="Facebook Miwako Việt Nam" width="30" height="30" decoding="async">
+                <a href="https://www.facebook.com/miwakovietnam.official/" target="_blank" rel="noopener" class="header-social-link" aria-label="Facebook Miwako Việt Nam" title="Facebook Miwako Việt Nam">
+                  <img src="${prefix}assets/images/icons/social-facebook.webp?v=20261022v9" alt="Facebook Miwako Việt Nam" width="30" height="30" decoding="async">
                 </a>
                 <a href="https://hieucontugoc.online/zalo" target="_blank" rel="noopener" class="header-social-link" aria-label="Cộng đồng Zalo tư vấn dinh dưỡng" title="Zalo Miwako Việt Nam">
-                  <img src="${prefix}assets/images/icons/social-zalo.webp?v=20261022v8" alt="Zalo Miwako Việt Nam" width="30" height="30" decoding="async">
+                  <img src="${prefix}assets/images/icons/social-zalo.webp?v=20261022v9" alt="Zalo Miwako Việt Nam" width="30" height="30" decoding="async">
                 </a>
-                <a href="mailto:hello@miwako.vn" class="header-social-link" aria-label="Gửi email cho Miwako Việt Nam" title="Email: hello@miwako.vn">
-                  <img src="${prefix}assets/images/icons/social-email.webp?v=20261022v8" alt="Email Miwako Việt Nam" width="30" height="30" decoding="async">
+                <a href="mailto:Cskh.miwako@gmail.com" class="header-social-link" aria-label="Gửi email cho Miwako Việt Nam" title="Email: Cskh.miwako@gmail.com">
+                  <img src="${prefix}assets/images/icons/social-email.webp?v=20261022v9" alt="Email Miwako Việt Nam" width="30" height="30" decoding="async">
                 </a>
               </div>
 
-              <a href="https://hieucontugoc.online/zalo" target="_blank" rel="noopener" class="header-cta-pill">
-                <span>Tư vấn online</span>
+              <a href="${getPageUrl('dat-lich')}" class="header-cta-pill">
+                <span>Liên hệ tư vấn</span>
                 <span class="header-cta-pill__icon" aria-hidden="true">
                   <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
                     <line x1="7" y1="17" x2="17" y2="7"></line>
@@ -251,11 +252,14 @@
               <a href="${getPageUrl('chung-nhan')}" class="mobile-drawer__link ${isCert ? 'is-active' : ''}">Chứng nhận Quốc tế &amp; Giải thưởng</a>
               <a href="${getPageUrl('thuat-ngu')}" class="mobile-drawer__link ${isGlossary ? 'is-active' : ''}">Từ điển thuật ngữ dinh dưỡng</a>
               <a href="${getPageUrl('dinh-duong')}" class="mobile-drawer__link ${isNutrition ? 'is-active' : ''}">Chuyên mục bài viết dinh dưỡng</a>
-              <a href="${getPageUrl('dat-lich')}" class="mobile-drawer__link">Thông tin công bố &amp; Tư vấn cùng Mẹ</a>
+              <a href="${getPageUrl('dat-lich')}" class="mobile-drawer__link ${isContact ? 'is-active' : ''}">Liên hệ tư vấn &amp; Thông tin công bố</a>
             </div>
 
             <div class="mobile-drawer__footer">
-              <a href="https://hieucontugoc.online/zalo" target="_blank" rel="noopener" class="btn btn--sunny" style="width:100%;">
+              <a href="tel:0987761161" class="btn btn--sunny" style="width:100%; margin-bottom:10px;">
+                <span>📞 SĐT tư vấn mua hàng: 0987 761 161</span>
+              </a>
+              <a href="https://hieucontugoc.online/zalo" target="_blank" rel="noopener" class="btn btn--primary" style="width:100%;">
                 <span>Tư vấn online trực tiếp (Zalo)</span>
                 <span class="btn__icon-circle" aria-hidden="true">↗</span>
               </a>
@@ -344,20 +348,20 @@
           <div class="site-footer__grid">
             <div class="site-footer__brand">
               <a href="${getPageUrl('/')}" class="site-logo" aria-label="Miwako Việt Nam">
-                <img src="${prefix}assets/images/logos/logo-miwako-pastel.webp?v=20261022v8" alt="MIWAKO Việt Nam" width="164" height="46" loading="lazy" decoding="async">
+                <img src="${prefix}assets/images/logos/logo-miwako-pastel.webp?v=20261022v9" alt="MIWAKO Việt Nam" width="164" height="46" loading="lazy" decoding="async">
               </a>
               <p>
                 Dinh dưỡng thực vật hữu cơ từ hạt nảy mầm dịu lành cho bé yêu.
               </p>
               <div style="display:flex; gap:10px; margin-top:16px; align-items:center;">
                 <a href="${getPageUrl('chung-nhan')}#usda-organic" aria-label="Chứng nhận USDA Organic">
-                  <img src="${prefix}assets/images/badges/badge-usda-organic.webp?v=20261022v8" alt="USDA Organic" width="44" height="44" loading="lazy">
+                  <img src="${prefix}assets/images/badges/badge-usda-organic.webp?v=20261022v9" alt="USDA Organic" width="44" height="44" loading="lazy">
                 </a>
                 <a href="${getPageUrl('chung-nhan')}#gmp-certified" aria-label="Chứng nhận GMP">
-                  <img src="${prefix}assets/images/badges/badge-gmp-certified.webp?v=20261022v8" alt="GMP Certified" width="44" height="44" loading="lazy">
+                  <img src="${prefix}assets/images/badges/badge-gmp-certified.webp?v=20261022v9" alt="GMP Certified" width="44" height="44" loading="lazy">
                 </a>
                 <a href="${getPageUrl('chung-nhan')}#super-health-brand" aria-label="Giải thưởng Asia Pacific Super Health Brand">
-                  <img src="${prefix}assets/images/badges/badge-health-brand.webp?v=20261022v8" alt="Super Health Brand" width="44" height="44" loading="lazy">
+                  <img src="${prefix}assets/images/badges/badge-health-brand.webp?v=20261022v9" alt="Super Health Brand" width="44" height="44" loading="lazy">
                 </a>
               </div>
             </div>
@@ -380,21 +384,24 @@
               </div>
             </nav>
 
-            <nav aria-label="Đồng hành & kết nối">
-              <h3 class="site-footer__title">ĐỒNG HÀNH &amp; KẾT NỐI</h3>
+            <nav aria-label="Liên hệ & kết nối">
+              <h3 class="site-footer__title">LIÊN HỆ &amp; KẾT NỐI</h3>
               <div class="site-footer__links">
-                <a href="${getPageUrl('dat-lich')}">Thông tin công bố &amp; Tư vấn cùng Mẹ</a>
-                <a href="https://hieucontugoc.online/zalo" target="_blank" rel="noopener" style="display:inline-flex; align-items:center; gap:8px; color:var(--color-sky-blue-deep); font-weight:700;">
-                  <img src="${prefix}assets/images/icons/social-zalo.webp?v=20261022v8" alt="Zalo" width="22" height="22" loading="lazy">
-                  <span>Tư vấn online (Zalo) ↗</span>
+                <a href="${getPageUrl('dat-lich')}" style="font-weight:700; color:var(--color-text-primary);">Trang Liên hệ &amp; Thông tin công bố →</a>
+                <a href="tel:0987761161" style="display:inline-flex; align-items:center; gap:8px; color:#7A4F08; font-weight:800;">
+                  <span>📞 Tư vấn mua hàng: 0987 761 161</span>
                 </a>
-                <a href="https://www.facebook.com/miwakovietnam" target="_blank" rel="noopener" style="display:inline-flex; align-items:center; gap:8px;">
-                  <img src="${prefix}assets/images/icons/social-facebook.webp?v=20261022v8" alt="Facebook" width="22" height="22" loading="lazy">
+                <a href="mailto:Cskh.miwako@gmail.com" style="display:inline-flex; align-items:center; gap:8px;">
+                  <img src="${prefix}assets/images/icons/social-email.webp?v=20261022v9" alt="Email" width="22" height="22" loading="lazy">
+                  <span>Cskh.miwako@gmail.com</span>
+                </a>
+                <a href="https://www.facebook.com/miwakovietnam.official/" target="_blank" rel="noopener" style="display:inline-flex; align-items:center; gap:8px;">
+                  <img src="${prefix}assets/images/icons/social-facebook.webp?v=20261022v9" alt="Facebook" width="22" height="22" loading="lazy">
                   <span>Facebook Miwako Việt Nam</span>
                 </a>
-                <a href="mailto:hello@miwako.vn" style="display:inline-flex; align-items:center; gap:8px;">
-                  <img src="${prefix}assets/images/icons/social-email.webp?v=20261022v8" alt="Email" width="22" height="22" loading="lazy">
-                  <span>hello@miwako.vn</span>
+                <a href="https://hieucontugoc.online/zalo" target="_blank" rel="noopener" style="display:inline-flex; align-items:center; gap:8px; color:var(--color-sky-blue-deep); font-weight:700;">
+                  <img src="${prefix}assets/images/icons/social-zalo.webp?v=20261022v9" alt="Zalo" width="22" height="22" loading="lazy">
+                  <span>Tư vấn online (Zalo) ↗</span>
                 </a>
               </div>
             </nav>
