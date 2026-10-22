@@ -4149,7 +4149,7 @@ dialog::backdrop {
   z-index: 1;
   background: transparent;
   border-radius: 0;
-  padding: clamp(12px, 2.5vw, 28px) 0;
+  padding: clamp(34px, 4.8vw, 58px) 0;
   box-shadow: none;
   border: none;
   display: grid;
@@ -4430,7 +4430,7 @@ dialog::backdrop {
   margin: 0 auto;
   background: transparent;
   border-radius: 0;
-  padding: clamp(16px, 3vw, 32px) 0;
+  padding: clamp(38px, 5vw, 62px) 0 24px;
   box-shadow: none;
   border: none;
   text-align: center;
