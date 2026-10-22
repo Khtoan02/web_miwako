@@ -3796,6 +3796,213 @@ dialog::backdrop {
 }
 
 /* ==========================================================================
+   14D. AUTHENTIC DALE & CECIL BRAND STORY PAGE (/cau-chuyen-thuong-hieu)
+   ========================================================================== */
+.story-characters-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 28px;
+  margin-top: 32px;
+}
+
+.story-character-card {
+  background: #FFFFFF;
+  border-radius: 30px;
+  padding: 32px 28px;
+  box-shadow: var(--shadow-card);
+  border: 2px solid rgba(114, 174, 216, 0.25);
+  display: grid;
+  grid-template-columns: 210px 1fr;
+  gap: 24px;
+  align-items: center;
+  transition: transform var(--dur-med) var(--ease-out), box-shadow var(--dur-med) var(--ease-out);
+}
+
+.story-character-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-card-hover);
+}
+
+.story-character-card--cecil {
+  background: linear-gradient(145deg, #F4FAFF 0%, #FFFFFF 65%);
+  border-color: rgba(114, 174, 216, 0.38);
+}
+
+.story-character-card--dale {
+  background: linear-gradient(145deg, #FFFDF4 0%, #FFFFFF 65%);
+  border-color: rgba(242, 189, 75, 0.45);
+}
+
+.story-character-card__portrait {
+  background: #FFFFFF;
+  border-radius: 24px;
+  padding: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 10px 26px -8px rgba(21, 58, 84, 0.1);
+  border: 1.5px solid rgba(114, 174, 216, 0.2);
+}
+
+.story-character-card--dale .story-character-card__portrait {
+  border-color: rgba(242, 189, 75, 0.35);
+}
+
+.story-character-card__portrait img {
+  width: 100%;
+  max-width: 175px;
+  height: 200px;
+  object-fit: contain;
+  display: block;
+}
+
+.story-character-card__name {
+  font-family: var(--font-display);
+  font-size: 1.75rem;
+  color: var(--color-text-primary);
+  margin: 8px 0 10px;
+}
+
+.story-character-card__desc {
+  font-size: 0.94rem;
+  color: var(--color-text-secondary);
+  line-height: 1.62;
+  margin: 0 0 12px;
+}
+
+.story-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+  margin-top: 28px;
+}
+
+.story-stat-card {
+  background: rgba(255, 255, 255, 0.96);
+  border-radius: 26px;
+  padding: 26px 22px;
+  box-shadow: var(--shadow-card);
+  border: 1.5px solid rgba(114, 174, 216, 0.24);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.story-stat-card__num {
+  font-family: var(--font-display);
+  font-size: 2.5rem;
+  line-height: 1.05;
+  color: var(--color-sky-blue-deep);
+}
+
+.story-stat-card--sunny .story-stat-card__num {
+  color: #B8790E;
+}
+
+.story-stat-card--green .story-stat-card__num {
+  color: #2D6A22;
+}
+
+.story-stat-card__title {
+  font-size: 1rem;
+  font-weight: 800;
+  color: var(--color-text-primary);
+  margin: 0;
+}
+
+.story-stat-card__desc {
+  font-size: 0.87rem;
+  color: var(--color-text-secondary);
+  line-height: 1.54;
+  margin: 0;
+}
+
+.story-vision-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+  margin-top: 28px;
+}
+
+.story-vision-card {
+  background: #FFFFFF;
+  border-radius: 28px;
+  padding: 32px 28px;
+  box-shadow: var(--shadow-card);
+  border: 2px solid rgba(114, 174, 216, 0.25);
+}
+
+.story-vision-card--mission {
+  background: linear-gradient(180deg, #F6FBF5 0%, #FFFFFF 100%);
+  border-color: rgba(117, 172, 102, 0.35);
+}
+
+.story-vision-card--vision {
+  background: linear-gradient(180deg, #FFFDF5 0%, #FFFFFF 100%);
+  border-color: rgba(242, 189, 75, 0.42);
+}
+
+.story-vision-quote {
+  font-size: 1.08rem;
+  font-weight: 700;
+  color: var(--color-text-primary);
+  line-height: 1.6;
+  margin: 12px 0;
+}
+
+.story-vision-en {
+  font-size: 0.86rem;
+  font-style: italic;
+  color: var(--color-text-secondary);
+  padding: 12px 16px;
+  border-radius: 14px;
+  background: rgba(21, 58, 84, 0.04);
+  margin: 0;
+}
+
+.story-references-box {
+  margin-top: 28px;
+  padding: 24px 28px;
+  border-radius: 24px;
+  background: rgba(255, 255, 255, 0.9);
+  border: 1.5px solid rgba(114, 174, 216, 0.24);
+}
+
+.story-references-list {
+  margin: 10px 0 0;
+  padding-left: 20px;
+  display: grid;
+  gap: 8px;
+  font-size: 0.84rem;
+  color: var(--color-text-secondary);
+  line-height: 1.55;
+}
+
+@media (max-width: 1080px) {
+  .story-characters-grid,
+  .story-vision-grid {
+    grid-template-columns: 1fr;
+  }
+  .story-stats-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  .story-character-card {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+  .story-character-card__portrait {
+    max-width: 200px;
+    margin: 0 auto;
+  }
+  .story-stats-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ==========================================================================
    15. MOTION & ACCESSIBILITY (PREFERS-REDUCED-MOTION)
    ========================================================================== */
 .reveal {
