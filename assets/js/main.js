@@ -48,7 +48,73 @@
   }
 
   function initLookbookAndLightbox() {
-    // 1. Category Filter for Bento Lookbook Gallery
+    // 1. Mobile Gallery Expander for Large Bento Galleries (prevents endless mobile scrolling)
+    const allBentoGalleries = document.querySelectorAll('.bento-gallery');
+    const MOBILE_INITIAL_LIMIT = 6;
+
+    allBentoGalleries.forEach((gallery) => {
+      const items = Array.from(gallery.querySelectorAll('.bento-item'));
+      if (items.length <= MOBILE_INITIAL_LIMIT) return;
+
+      let isExpanded = false;
+      const toggleWrap = document.createElement('div');
+      toggleWrap.className = 'bento-mobile-more-wrap';
+      const toggleBtn = document.createElement('button');
+      toggleBtn.type = 'button';
+      toggleBtn.className = 'btn btn--outline bento-mobile-more-btn';
+      toggleWrap.appendChild(toggleBtn);
+      gallery.parentNode.insertBefore(toggleWrap, gallery.nextSibling);
+
+      function syncGalleryMobileLimit() {
+        const isMobile = window.innerWidth <= 768;
+        const activeFilterBtn = document.querySelector('[data-lookbook-filter].is-active');
+        const activeCat = activeFilterBtn ? activeFilterBtn.getAttribute('data-lookbook-filter') : 'all';
+
+        const matchingItems = items.filter((item) => {
+          const itemCat = item.getAttribute('data-lookbook-cat');
+          return !itemCat || activeCat === 'all' || itemCat === activeCat;
+        });
+
+        items.forEach((item) => {
+          item.style.display = 'none';
+        });
+
+        if (!isMobile || isExpanded || matchingItems.length <= MOBILE_INITIAL_LIMIT) {
+          matchingItems.forEach((item) => {
+            item.style.display = '';
+          });
+          if (!isMobile || matchingItems.length <= MOBILE_INITIAL_LIMIT) {
+            toggleWrap.style.display = 'none';
+          } else {
+            toggleWrap.style.display = 'flex';
+            toggleBtn.innerHTML = '<span>Thu gọn thư viện ảnh ↑</span>';
+          }
+        } else {
+          matchingItems.slice(0, MOBILE_INITIAL_LIMIT).forEach((item) => {
+            item.style.display = '';
+          });
+          toggleWrap.style.display = 'flex';
+          toggleBtn.innerHTML = `<span>Xem trọn bộ ${matchingItems.length} hình ảnh (+${matchingItems.length - MOBILE_INITIAL_LIMIT}) ↓</span>`;
+        }
+      }
+
+      toggleBtn.addEventListener('click', function () {
+        isExpanded = !isExpanded;
+        syncGalleryMobileLimit();
+      });
+
+      gallery._syncMobileLimit = function (resetCollapse) {
+        if (resetCollapse) isExpanded = false;
+        syncGalleryMobileLimit();
+      };
+
+      syncGalleryMobileLimit();
+      window.addEventListener('resize', function () {
+        syncGalleryMobileLimit();
+      }, { passive: true });
+    });
+
+    // 2. Category Filter for Bento Lookbook Gallery
     const filterButtons = document.querySelectorAll('[data-lookbook-filter]');
     const bentoItems = document.querySelectorAll('[data-lookbook-cat]');
 
@@ -59,14 +125,19 @@
           filterButtons.forEach((b) => b.classList.remove('is-active'));
           btn.classList.add('is-active');
 
-          bentoItems.forEach((item) => {
-            const itemCat = item.getAttribute('data-lookbook-cat');
-            if (cat === 'all' || itemCat === cat) {
-              item.style.display = '';
-            } else {
-              item.style.display = 'none';
-            }
-          });
+          const parentGallery = bentoItems[0].closest('.bento-gallery');
+          if (parentGallery && typeof parentGallery._syncMobileLimit === 'function') {
+            parentGallery._syncMobileLimit(true);
+          } else {
+            bentoItems.forEach((item) => {
+              const itemCat = item.getAttribute('data-lookbook-cat');
+              if (cat === 'all' || itemCat === cat) {
+                item.style.display = '';
+              } else {
+                item.style.display = 'none';
+              }
+            });
+          }
         });
       });
     }
