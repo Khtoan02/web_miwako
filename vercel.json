@@ -2,6 +2,18 @@
   "version": 2,
   "cleanUrls": true,
   "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/home",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/home/index.html",
+      "destination": "/",
+      "permanent": true
+    }
+  ],
   "rewrites": [
     {
       "source": "/tu-van",
@@ -13,6 +25,10 @@
     },
     {
       "source": "/ve-miwako",
+      "destination": "/cau-chuyen-thuong-hieu"
+    },
+    {
+      "source": "/cau-chuyen-san-pham",
       "destination": "/cau-chuyen-thuong-hieu"
     }
   ],
@@ -36,6 +52,19 @@
         {
           "key": "Content-Type",
           "value": "text/plain; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/(favicon\\.ico|favicon.*\\.png|apple-touch-icon\\.png|site\\.webmanifest)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=86400, must-revalidate"
+        },
+        {
+          "key": "X-Robots-Tag",
+          "value": "all"
         }
       ]
     }

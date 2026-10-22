@@ -1,0 +1,38 @@
+{
+  "name": "Miwako & Miwako A+ Việt Nam — Dinh Dưỡng Sữa Hạt Hữu Cơ Cho Bé",
+  "short_name": "Miwako VN",
+  "description": "Chuyên trang chính thức thực phẩm bổ sung sữa hạt hữu cơ nảy mầm Miwako & Miwako A+ tại Việt Nam.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FAF6EE",
+  "theme_color": "#1E6FA8",
+  "icons": [
+    {
+      "src": "/favicon-48x48.png",
+      "sizes": "48x48",
+      "type": "image/png"
+    },
+    {
+      "src": "/favicon-96x96.png",
+      "sizes": "96x96",
+      "type": "image/png"
+    },
+    {
+      "src": "/favicon-144x144.png",
+      "sizes": "144x144",
+      "type": "image/png"
+    },
+    {
+      "src": "/favicon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/favicon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

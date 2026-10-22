@@ -1,39 +1,72 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
-    <loc>https://miwako.vn/</loc>
-    <lastmod>2026-10-21</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
+    <loc>https://www.miwako.vn/</loc>
+    <lastmod>2026-10-22</lastmod>
+    <image:image>
+      <image:loc>https://www.miwako.vn/assets/images/home-v2/hero-stage.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.miwako.vn/assets/images/products/miwako-a-plus.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.miwako.vn/assets/images/products/miwako.webp</image:loc>
+    </image:image>
   </url>
   <url>
-    <loc>https://miwako.vn/miwako/</loc>
-    <lastmod>2026-10-21</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.95</priority>
+    <loc>https://www.miwako.vn/miwako</loc>
+    <lastmod>2026-10-22</lastmod>
+    <image:image>
+      <image:loc>https://www.miwako.vn/assets/images/products/miwako.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.miwako.vn/assets/images/gallery/miwako/miwako-nutrition-showcase.webp</image:loc>
+    </image:image>
   </url>
   <url>
-    <loc>https://miwako.vn/miwako-a-plus/</loc>
-    <lastmod>2026-10-21</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.95</priority>
+    <loc>https://www.miwako.vn/miwako-a-plus</loc>
+    <lastmod>2026-10-22</lastmod>
+    <image:image>
+      <image:loc>https://www.miwako.vn/assets/images/products/miwako-a-plus.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.miwako.vn/assets/images/gallery/miwako-a/miwako-a-nutrition-showcase.webp</image:loc>
+    </image:image>
   </url>
   <url>
-    <loc>https://miwako.vn/cau-chuyen-thuong-hieu/</loc>
-    <lastmod>2026-10-21</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.85</priority>
+    <loc>https://www.miwako.vn/cau-chuyen-thuong-hieu</loc>
+    <lastmod>2026-10-22</lastmod>
+    <image:image>
+      <image:loc>https://www.miwako.vn/assets/images/gallery/miwako-a/miwako-a-04.webp</image:loc>
+    </image:image>
   </url>
   <url>
-    <loc>https://miwako.vn/dinh-duong/</loc>
-    <lastmod>2026-10-21</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
+    <loc>https://www.miwako.vn/dinh-duong</loc>
+    <lastmod>2026-10-22</lastmod>
+    <image:image>
+      <image:loc>https://www.miwako.vn/assets/images/gallery/miwako/miwako-16.webp</image:loc>
+    </image:image>
   </url>
   <url>
-    <loc>https://miwako.vn/dat-lich/</loc>
-    <lastmod>2026-10-21</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.90</priority>
+    <loc>https://www.miwako.vn/chung-nhan</loc>
+    <lastmod>2026-10-22</lastmod>
+    <image:image>
+      <image:loc>https://www.miwako.vn/assets/images/badges/badge-usda-organic.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.miwako.vn/assets/images/badges/badge-gmp-certified.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.miwako.vn/assets/images/badges/badge-health-brand.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.miwako.vn/thuat-ngu</loc>
+    <lastmod>2026-10-22</lastmod>
+  </url>
+  <url>
+    <loc>https://www.miwako.vn/dat-lich</loc>
+    <lastmod>2026-10-22</lastmod>
   </url>
 </urlset>
