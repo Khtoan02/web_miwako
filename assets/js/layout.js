@@ -9,21 +9,9 @@
 (function () {
   function getRootPrefix() {
     const path = window.location.pathname;
-    const subdirs = [
-      '/home/',
-      '/miwako/',
-      '/miwako-a-plus/',
-      '/cau-chuyen-thuong-hieu/',
-      '/chung-nhan/',
-      '/thuat-ngu/',
-      '/dinh-duong/',
-      '/dat-lich/',
-      '/admin/'
-    ];
-    for (const dir of subdirs) {
-      if (path.includes(dir)) {
-        return '../';
-      }
+    const subdirPattern = /\/(home|miwako|miwako-a-plus|cau-chuyen-thuong-hieu|chung-nhan|thuat-ngu|dinh-duong|dat-lich|admin)(\/|$)/;
+    if (subdirPattern.test(path)) {
+      return '../';
     }
     return './';
   }
@@ -44,17 +32,17 @@
         !path.includes('/thuat-ngu') &&
         !path.includes('/dinh-duong') &&
         !path.includes('/dat-lich')) ||
-      path.includes('/home/');
-    const isMiwako = path.includes('/miwako/') && !path.includes('/miwako-a-plus/');
-    const isMiwakoAPlus = path.includes('/miwako-a-plus/');
+      /\/home(\/|$)/.test(path);
+    const isMiwako = /\/miwako(\/|$)/.test(path) && !path.includes('/miwako-a-plus');
+    const isMiwakoAPlus = /\/miwako-a-plus(\/|$)/.test(path);
     const isProductGroup = isMiwako || isMiwakoAPlus;
 
-    const isStory = path.includes('/cau-chuyen-thuong-hieu/');
-    const isCert = path.includes('/chung-nhan/');
-    const isGlossary = path.includes('/thuat-ngu/');
+    const isStory = /\/cau-chuyen-thuong-hieu(\/|$)/.test(path);
+    const isCert = /\/chung-nhan(\/|$)/.test(path);
+    const isGlossary = /\/thuat-ngu(\/|$)/.test(path);
     const isKnowledgeGroup = isCert || isGlossary;
 
-    const isNutrition = path.includes('/dinh-duong/');
+    const isNutrition = /\/dinh-duong(\/|$)/.test(path);
 
     headerPlaceholder.innerHTML = `
       <header class="site-header" id="site-header">

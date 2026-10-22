@@ -10,20 +10,8 @@
 (function () {
   function getPrefix() {
     const path = window.location.pathname;
-    const subdirs = [
-      '/home/',
-      '/miwako/',
-      '/miwako-a-plus/',
-      '/cau-chuyen-thuong-hieu/',
-      '/chung-nhan/',
-      '/thuat-ngu/',
-      '/dinh-duong/',
-      '/dat-lich/',
-      '/admin/'
-    ];
-    for (const dir of subdirs) {
-      if (path.includes(dir)) return '../';
-    }
+    const subdirPattern = /\/(home|miwako|miwako-a-plus|cau-chuyen-thuong-hieu|chung-nhan|thuat-ngu|dinh-duong|dat-lich|admin)(\/|$)/;
+    if (subdirPattern.test(path)) return '../';
     return './';
   }
 

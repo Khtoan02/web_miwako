@@ -16,7 +16,7 @@
 
 @font-face {
   font-family: 'Fz Dom Casual';
-  src: url('../fonts/fz-dom-casual.otf') format('opentype');
+  src: url('../fonts/fz-dom-casual.otf?v=20261022v3') format('opentype');
   font-weight: 100 900;
   font-style: normal;
   font-display: swap;
@@ -1165,7 +1165,7 @@ h4, .h4 {
 .scenic-hero__content {
   position: absolute;
   top: 46%;
-  left: var(--container-pad);
+  left: clamp(24px, 6.5vw, 96px);
   transform: translateY(-50%) rotate(-3.5deg);
   z-index: 3;
   max-width: 46%;
@@ -1174,11 +1174,11 @@ h4, .h4 {
 
 .scenic-hero__headline {
   font-family: var(--font-display);
-  font-size: clamp(2.8rem, 6.8vw, 6.6rem);
-  line-height: 0.96;
+  font-size: clamp(2.4rem, 6.4vw, 6.2rem);
+  line-height: 1.1;
   letter-spacing: 0.02em;
   text-transform: uppercase;
-  margin: 0 0 clamp(14px, 2vw, 28px);
+  margin: 0 0 clamp(12px, 1.8vw, 24px);
 }
 
 .scenic-hero__line-white {
@@ -1514,10 +1514,8 @@ h4, .h4 {
 }
 
 .hero__title-highlight {
-  background: linear-gradient(120deg var(--in-oklab), #2980B9 0%, #48A0D8 100%);
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
+  display: inline;
+  color: #348AC7;
 }
 
 .hero__desc {
@@ -2803,8 +2801,8 @@ dialog::backdrop {
    15. MOTION & ACCESSIBILITY (PREFERS-REDUCED-MOTION)
    ========================================================================== */
 .reveal {
-  opacity: 0;
-  transform: translateY(18px);
+  opacity: 1;
+  transform: translateY(0);
   transition: opacity 420ms var(--ease-out), transform 420ms var(--ease-out);
 }
 
