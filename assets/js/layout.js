@@ -93,22 +93,22 @@
                         <div class="nav-product-grid">
                           <a href="${getPageUrl('miwako')}" itemprop="url" class="nav-product-card nav-product-card--sky ${isMiwako ? 'is-current' : ''}">
                             <div class="nav-product-card__thumb">
-                              <img src="${prefix}assets/images/products/miwako.webp" alt="Thực phẩm bổ sung Miwako" width="92" height="96" loading="lazy">
+                              <img src="${prefix}assets/images/products/miwako.webp" alt="Dinh dưỡng hữu cơ Miwako" width="92" height="96" loading="lazy">
                             </div>
                             <div class="nav-product-card__info">
                               <span class="nav-product-card__badge">TỪ 12 THÁNG &amp; GIA ĐÌNH</span>
-                              <strong itemprop="name">Thực phẩm bổ sung Miwako</strong>
-                              <p>Sữa hạt hữu cơ nảy mầm thanh mát mỗi ngày</p>
+                              <strong itemprop="name">Dinh dưỡng hữu cơ Miwako</strong>
+                              <p>Dinh dưỡng hạt mầm hữu cơ thanh mát mỗi ngày</p>
                             </div>
                           </a>
 
                           <a href="${getPageUrl('miwako-a-plus')}" itemprop="url" class="nav-product-card nav-product-card--sunny ${isMiwakoAPlus ? 'is-current' : ''}">
                             <div class="nav-product-card__thumb">
-                              <img src="${prefix}assets/images/products/miwako-a-plus.webp" alt="Thực phẩm bổ sung Miwako A+" width="92" height="96" loading="lazy">
+                              <img src="${prefix}assets/images/products/miwako-a-plus.webp" alt="Dinh dưỡng công thức hữu cơ Miwako A+" width="92" height="96" loading="lazy">
                             </div>
                             <div class="nav-product-card__info">
                               <span class="nav-product-card__badge nav-product-card__badge--sunny">CHUYÊN BIỆT 1 – 6 TUỔI</span>
-                              <strong itemprop="name">Thực phẩm bổ sung Miwako A+</strong>
+                              <strong itemprop="name">Dinh dưỡng công thức hữu cơ Miwako A+</strong>
                               <p>Tăng cường 22 vitamin, khoáng chất &amp; Choline</p>
                             </div>
                           </a>
@@ -143,8 +143,8 @@
                           <a href="${getPageUrl('dat-lich')}" itemprop="url" class="nav-menu-item">
                             <span class="nav-menu-item__dot nav-menu-item__dot--green"></span>
                             <div>
-                              <strong itemprop="name">Hồ sơ pháp lý &amp; Liên hệ tư vấn</strong>
-                              <p>Bản công bố Miwako A+, tự công bố Miwako &amp; xác thực</p>
+                              <strong itemprop="name">Thông tin công bố &amp; Tư vấn cùng Mẹ</strong>
+                              <p>Bản công bố Miwako A+, tự công bố Miwako &amp; kết nối 1:1</p>
                             </div>
                           </a>
                         </div>
@@ -182,8 +182,8 @@
                     <a href="${getPageUrl('dat-lich')}" class="nav-menu-item">
                       <span class="nav-menu-item__dot nav-menu-item__dot--sunny"></span>
                       <div>
-                        <strong>Hồ sơ công bố &amp; tự công bố</strong>
-                        <p>Bản công bố Miwako A+, tự công bố Miwako &amp; xác thực</p>
+                        <strong>Thông tin công bố &amp; Tư vấn</strong>
+                        <p>Bản công bố Miwako A+, tự công bố Miwako &amp; kết nối 1:1</p>
                       </div>
                     </a>
                   </div>
@@ -196,7 +196,7 @@
             <!-- 2. CENTER ZONE: Official 3-Color MIWAKO Brand Logo -->
             <div class="site-header__center">
               <a href="${getPageUrl('/')}" class="site-logo ${isHome ? 'is-home' : ''}" aria-label="Trang chủ Miwako Việt Nam">
-                <img src="${prefix}assets/images/logos/logo-miwako-pastel.webp?v=20261022v7" alt="MIWAKO Việt Nam" width="192" height="54" fetchpriority="high" decoding="async">
+                <img src="${prefix}assets/images/logos/logo-miwako-pastel.webp?v=20261022v8" alt="MIWAKO Việt Nam" width="192" height="54" fetchpriority="high" decoding="async">
               </a>
             </div>
 
@@ -204,13 +204,13 @@
             <div class="site-header__actions">
               <div class="header-socials" aria-label="Kênh kết nối mạng xã hội Miwako">
                 <a href="https://www.facebook.com/miwakovietnam" target="_blank" rel="noopener" class="header-social-link" aria-label="Facebook Miwako Việt Nam" title="Facebook Miwako Việt Nam">
-                  <img src="${prefix}assets/images/icons/social-facebook.webp?v=20261022v7" alt="Facebook Miwako Việt Nam" width="30" height="30" decoding="async">
+                  <img src="${prefix}assets/images/icons/social-facebook.webp?v=20261022v8" alt="Facebook Miwako Việt Nam" width="30" height="30" decoding="async">
                 </a>
                 <a href="https://hieucontugoc.online/zalo" target="_blank" rel="noopener" class="header-social-link" aria-label="Cộng đồng Zalo tư vấn dinh dưỡng" title="Zalo Miwako Việt Nam">
-                  <img src="${prefix}assets/images/icons/social-zalo.webp?v=20261022v7" alt="Zalo Miwako Việt Nam" width="30" height="30" decoding="async">
+                  <img src="${prefix}assets/images/icons/social-zalo.webp?v=20261022v8" alt="Zalo Miwako Việt Nam" width="30" height="30" decoding="async">
                 </a>
                 <a href="mailto:hello@miwako.vn" class="header-social-link" aria-label="Gửi email cho Miwako Việt Nam" title="Email: hello@miwako.vn">
-                  <img src="${prefix}assets/images/icons/social-email.webp?v=20261022v7" alt="Email Miwako Việt Nam" width="30" height="30" decoding="async">
+                  <img src="${prefix}assets/images/icons/social-email.webp?v=20261022v8" alt="Email Miwako Việt Nam" width="30" height="30" decoding="async">
                 </a>
               </div>
 
@@ -230,17 +230,17 @@
           <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
             <div class="mobile-drawer__products">
               <a href="${getPageUrl('miwako')}" class="mobile-product-pill mobile-product-pill--sky">
-                <img src="${prefix}assets/images/products/miwako.webp" alt="Miwako" width="52" height="56" loading="lazy">
+                <img src="${prefix}assets/images/products/miwako.webp" alt="Dinh dưỡng hữu cơ Miwako" width="52" height="56" loading="lazy">
                 <div>
                   <strong>MIWAKO</strong>
-                  <span>Từ 12 tháng &amp; gia đình</span>
+                  <span>Dinh dưỡng hữu cơ</span>
                 </div>
               </a>
               <a href="${getPageUrl('miwako-a-plus')}" class="mobile-product-pill mobile-product-pill--sunny">
-                <img src="${prefix}assets/images/products/miwako-a-plus.webp" alt="Miwako A+" width="52" height="56" loading="lazy">
+                <img src="${prefix}assets/images/products/miwako-a-plus.webp" alt="Dinh dưỡng công thức hữu cơ Miwako A+" width="52" height="56" loading="lazy">
                 <div>
                   <strong>MIWAKO A+</strong>
-                  <span>Chuyên biệt 1 – 6 tuổi</span>
+                  <span>Dinh dưỡng công thức hữu cơ</span>
                 </div>
               </a>
             </div>
@@ -251,7 +251,7 @@
               <a href="${getPageUrl('chung-nhan')}" class="mobile-drawer__link ${isCert ? 'is-active' : ''}">Chứng nhận Quốc tế &amp; Giải thưởng</a>
               <a href="${getPageUrl('thuat-ngu')}" class="mobile-drawer__link ${isGlossary ? 'is-active' : ''}">Từ điển thuật ngữ dinh dưỡng</a>
               <a href="${getPageUrl('dinh-duong')}" class="mobile-drawer__link ${isNutrition ? 'is-active' : ''}">Chuyên mục bài viết dinh dưỡng</a>
-              <a href="${getPageUrl('dat-lich')}" class="mobile-drawer__link">Hồ sơ công bố, tự công bố &amp; xác thực</a>
+              <a href="${getPageUrl('dat-lich')}" class="mobile-drawer__link">Thông tin công bố &amp; Tư vấn cùng Mẹ</a>
             </div>
 
             <div class="mobile-drawer__footer">
@@ -344,20 +344,20 @@
           <div class="site-footer__grid">
             <div class="site-footer__brand">
               <a href="${getPageUrl('/')}" class="site-logo" aria-label="Miwako Việt Nam">
-                <img src="${prefix}assets/images/logos/logo-miwako-pastel.webp?v=20261022v7" alt="MIWAKO Việt Nam" width="164" height="46" loading="lazy" decoding="async">
+                <img src="${prefix}assets/images/logos/logo-miwako-pastel.webp?v=20261022v8" alt="MIWAKO Việt Nam" width="164" height="46" loading="lazy" decoding="async">
               </a>
               <p>
                 Dinh dưỡng thực vật hữu cơ từ hạt nảy mầm dịu lành cho bé yêu.
               </p>
               <div style="display:flex; gap:10px; margin-top:16px; align-items:center;">
                 <a href="${getPageUrl('chung-nhan')}#usda-organic" aria-label="Chứng nhận USDA Organic">
-                  <img src="${prefix}assets/images/badges/badge-usda-organic.webp?v=20261022v7" alt="USDA Organic" width="44" height="44" loading="lazy">
+                  <img src="${prefix}assets/images/badges/badge-usda-organic.webp?v=20261022v8" alt="USDA Organic" width="44" height="44" loading="lazy">
                 </a>
                 <a href="${getPageUrl('chung-nhan')}#gmp-certified" aria-label="Chứng nhận GMP">
-                  <img src="${prefix}assets/images/badges/badge-gmp-certified.webp?v=20261022v7" alt="GMP Certified" width="44" height="44" loading="lazy">
+                  <img src="${prefix}assets/images/badges/badge-gmp-certified.webp?v=20261022v8" alt="GMP Certified" width="44" height="44" loading="lazy">
                 </a>
                 <a href="${getPageUrl('chung-nhan')}#super-health-brand" aria-label="Giải thưởng Asia Pacific Super Health Brand">
-                  <img src="${prefix}assets/images/badges/badge-health-brand.webp?v=20261022v7" alt="Super Health Brand" width="44" height="44" loading="lazy">
+                  <img src="${prefix}assets/images/badges/badge-health-brand.webp?v=20261022v8" alt="Super Health Brand" width="44" height="44" loading="lazy">
                 </a>
               </div>
             </div>
@@ -365,8 +365,8 @@
             <nav aria-label="Chuyên mục sản phẩm">
               <h3 class="site-footer__title">DÒNG SẢN PHẨM</h3>
               <div class="site-footer__links">
-                <a href="${getPageUrl('miwako')}">Thực phẩm bổ sung Miwako</a>
-                <a href="${getPageUrl('miwako-a-plus')}">Thực phẩm bổ sung Miwako A+</a>
+                <a href="${getPageUrl('miwako')}">Dinh dưỡng hữu cơ Miwako</a>
+                <a href="${getPageUrl('miwako-a-plus')}">Dinh dưỡng công thức hữu cơ Miwako A+</a>
                 <a href="${getPageUrl('cau-chuyen-thuong-hieu')}">Câu chuyện sản phẩm &amp; Hạt hữu cơ</a>
               </div>
             </nav>
@@ -380,20 +380,20 @@
               </div>
             </nav>
 
-            <nav aria-label="Liên hệ & xác thực">
-              <h3 class="site-footer__title">HỒ SƠ &amp; KẾT NỐI</h3>
+            <nav aria-label="Đồng hành & kết nối">
+              <h3 class="site-footer__title">ĐỒNG HÀNH &amp; KẾT NỐI</h3>
               <div class="site-footer__links">
-                <a href="${getPageUrl('dat-lich')}">Hồ sơ công bố, tự công bố &amp; Xác thực</a>
+                <a href="${getPageUrl('dat-lich')}">Thông tin công bố &amp; Tư vấn cùng Mẹ</a>
                 <a href="https://hieucontugoc.online/zalo" target="_blank" rel="noopener" style="display:inline-flex; align-items:center; gap:8px; color:var(--color-sky-blue-deep); font-weight:700;">
-                  <img src="${prefix}assets/images/icons/social-zalo.webp?v=20261022v7" alt="Zalo" width="22" height="22" loading="lazy">
+                  <img src="${prefix}assets/images/icons/social-zalo.webp?v=20261022v8" alt="Zalo" width="22" height="22" loading="lazy">
                   <span>Tư vấn online (Zalo) ↗</span>
                 </a>
                 <a href="https://www.facebook.com/miwakovietnam" target="_blank" rel="noopener" style="display:inline-flex; align-items:center; gap:8px;">
-                  <img src="${prefix}assets/images/icons/social-facebook.webp?v=20261022v7" alt="Facebook" width="22" height="22" loading="lazy">
+                  <img src="${prefix}assets/images/icons/social-facebook.webp?v=20261022v8" alt="Facebook" width="22" height="22" loading="lazy">
                   <span>Facebook Miwako Việt Nam</span>
                 </a>
                 <a href="mailto:hello@miwako.vn" style="display:inline-flex; align-items:center; gap:8px;">
-                  <img src="${prefix}assets/images/icons/social-email.webp?v=20261022v7" alt="Email" width="22" height="22" loading="lazy">
+                  <img src="${prefix}assets/images/icons/social-email.webp?v=20261022v8" alt="Email" width="22" height="22" loading="lazy">
                   <span>hello@miwako.vn</span>
                 </a>
               </div>
@@ -402,7 +402,7 @@
 
           <div class="site-footer__bottom">
             <p>© 2026 MIWAKO Việt Nam. Chuyên trang thông tin thương hiệu chính thức.</p>
-            <p>Thực phẩm bổ sung dinh dưỡng thực vật hữu cơ từ Dale &amp; Cecil (Malaysia).</p>
+            <p>Dinh dưỡng hữu cơ &amp; dinh dưỡng công thức hữu cơ từ Dale &amp; Cecil (Malaysia).</p>
           </div>
         </div>
       </footer>

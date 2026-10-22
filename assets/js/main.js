@@ -116,7 +116,7 @@
     lightboxTriggers.forEach((trigger) => {
       trigger.addEventListener('click', function () {
         const src = trigger.getAttribute('data-lightbox-src');
-        const title = trigger.getAttribute('data-lightbox-title') || 'Không gian dinh dưỡng sữa hạt Miwako';
+        const title = trigger.getAttribute('data-lightbox-title') || 'Không gian dinh dưỡng hữu cơ Miwako';
         const tag = trigger.getAttribute('data-lightbox-tag') || 'Miwako Visual Art';
         if (imgEl && src) {
           imgEl.src = src;

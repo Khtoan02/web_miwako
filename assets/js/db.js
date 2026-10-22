@@ -159,7 +159,7 @@ class MiwakoDatabase {
                 email: 'quocbao.tran@gmail.com',
                 childAge: '18 tháng tuổi',
                 productInterest: 'Miwako Hữu Cơ (Lon 700g - Dành cho bé từ 1 tuổi)',
-                concern: 'Bé hay đầy bụng, bất dung nạp Lactose. Muốn nhận cẩm nang hướng dẫn pha và chuyển đổi sang sữa hạt hữu cơ Miwako.',
+                concern: 'Bé hay đầy bụng, bất dung nạp Lactose. Muốn nhận cẩm nang hướng dẫn pha và chuyển đổi sang dinh dưỡng hữu cơ Miwako.',
                 status: 'contacted',
                 notes: 'Đã gửi cẩm nang pha ấm 40-45 độ C và bảng thành phần chi tiết qua Email.',
                 source: 'Trang Miwako',
@@ -733,7 +733,7 @@ const DEFAULT_EDITORIAL_POSTS = [
     {
         id: 'gaba-giac-ngu-va-tri-nao',
         title: 'Gạo lứt nảy mầm giàu GABA: Bí quyết giúp bé ngủ sâu giấc và phát triển trí não tự nhiên',
-        category: 'Dinh dưỡng sữa hạt',
+        category: 'Dinh dưỡng hạt hữu cơ',
         readTime: '5 phút đọc',
         publishedAt: '2026-10-20',
         featured: true,
@@ -791,14 +791,14 @@ const DEFAULT_EDITORIAL_POSTS = [
     {
         id: 'sieu-hat-quinoa-va-hat-ke-huu-co',
         title: 'Hạt Diêm Mạch (Quinoa) & Hạt Kê Hữu Cơ: Bộ đôi "siêu hạt" cung cấp đủ 9 axit amin thiết yếu',
-        category: 'Dinh dưỡng sữa hạt',
+        category: 'Dinh dưỡng hạt hữu cơ',
         readTime: '5 phút đọc',
         publishedAt: '2026-10-12',
         featured: false,
         status: 'published',
         author: 'Chuyên gia Dinh dưỡng Miwako',
         image: 'assets/images/gallery/miwako-a/miwako-a-04.webp',
-        excerpt: 'Khám phá lý do Tổ chức Lương thực và Nông nghiệp Liên Hợp Quốc (FAO) vinh danh Hạt Diêm Mạch là siêu thực phẩm vàng cho sự phát triển thể chất của trẻ nhỏ.',
+        excerpt: 'Khám phá lý do Tổ chức Lương thực và Nông nghiệp Liên Hợp Quốc (FAO) vinh danh Hạt Diêm Mạch là siêu hạt vàng cho sự phát triển thể chất của trẻ nhỏ.',
         content: `
             <p>Khác với các loại ngũ cốc thông thường vốn thiếu hụt Lysine hoặc Methionine, <strong>Hạt Diêm Mạch hữu cơ (Organic Quinoa)</strong> là nguồn đạm thực vật hoàn chỉnh hiếm hoi chứa đủ 9 axit amin thiết yếu.</p>
             <h3>Sự kết hợp hoàn hảo cùng Hạt Kê Vàng (Organic Millet)</h3>
@@ -828,7 +828,7 @@ const DEFAULT_EDITORIAL_POSTS = [
     {
         id: 'dam-dau-ha-lan-pea-protein-cho-be',
         title: 'Vì sao Đạm Đậu Hà Lan phân lập (Pea Protein) là nguồn đạm thực vật lý tưởng cho trẻ nhỏ?',
-        category: 'Dinh dưỡng sữa hạt',
+        category: 'Dinh dưỡng hạt hữu cơ',
         readTime: '5 phút đọc',
         publishedAt: '2026-10-06',
         featured: false,
@@ -867,9 +867,9 @@ const DEFAULT_EDITORIAL_POSTS = [
         status: 'published',
         author: 'Cộng đồng Mẹ Thông Thái Miwako',
         image: 'assets/images/gallery/miwako/miwako-06.webp',
-        excerpt: 'Hướng dẫn cha mẹ nguyên tắc chuyển đổi sữa hạt êm ái và cách theo dõi biểu hiện tiêu hóa của con trong 7–14 ngày đầu tiên.',
+        excerpt: 'Hướng dẫn cha mẹ nguyên tắc chuyển đổi dinh dưỡng hạt hữu cơ êm ái và cách theo dõi biểu hiện tiêu hóa của con trong 7–14 ngày đầu tiên.',
         content: `
-            <p>Với những em bé có hệ tiêu hóa nhạy cảm, việc lựa chọn thực phẩm bổ sung không chứa đạm bò, không Lactose và không Gluten giúp giảm tải đáng kể cho đường ruột.</p>
+            <p>Với những em bé có hệ tiêu hóa nhạy cảm, việc lựa chọn nguồn dinh dưỡng hữu cơ không chứa đạm bò, không Lactose và không Gluten giúp giảm tải đáng kể cho đường ruột.</p>
             <h3>Nguyên tắc pha và làm quen cho bé</h3>
             <p>Ba/Mẹ nên bắt đầu với lượng nhỏ trong 2–3 ngày đầu để vị giác và hệ enzyme của bé làm quen với hương vị thanh nhẹ của hạt hữu cơ, đồng thời luôn pha với nước ấm 40–45°C để bảo toàn dưỡng chất.</p>
         `
@@ -884,13 +884,13 @@ const DEFAULT_EDITORIAL_POSTS = [
         status: 'published',
         author: 'Cộng đồng Mẹ Thông Thái Miwako',
         image: 'assets/images/gallery/miwako/miwako-17.webp',
-        excerpt: 'Biến tấu bữa phụ của con với sinh tố bơ Miwako, bánh pancake hạt hữu cơ hay cháo yến mạch sữa hạt thơm lừng, giàu năng lượng.',
+        excerpt: 'Biến tấu bữa phụ của con với sinh tố bơ Miwako, bánh pancake hạt hữu cơ hay cháo yến mạch Miwako thơm lừng, giàu năng lượng.',
         content: `
             <p>Nhờ vị ngọt thanh tự nhiên từ các loại hạt hữu cơ nảy mầm và hương vani dịu nhẹ, mẹ có thể sáng tạo nhiều món bữa phụ bổ dưỡng:</p>
             <ul>
                 <li><strong>1. Sinh tố Bơ – Chuối – Miwako:</strong> Xay nhuyễn 1/4 quả bơ sáp, 1/2 quả chuối chín cùng 120ml Miwako đã pha ấm.</li>
                 <li><strong>2. Pudding Hạt Chia – Xoài – Miwako A+:</strong> Ngâm hạt chia trong Miwako A+ ấm 15 phút, thêm xoài chín cắt hạt lựu.</li>
-                <li><strong>3. Súp Bí Đỏ Sữa Hạt:</strong> Bí đỏ hấp chín nghiền mịn hòa cùng 2 muỗng bột Miwako tạo độ sánh béo tự nhiên không cần kem tươi động vật.</li>
+                <li><strong>3. Súp Bí Đỏ Hạt Hữu Cơ:</strong> Bí đỏ hấp chín nghiền mịn hòa cùng 2 muỗng bột Miwako tạo độ sánh béo tự nhiên không cần kem tươi động vật.</li>
             </ul>
         `
     }
@@ -899,13 +899,13 @@ const DEFAULT_EDITORIAL_POSTS = [
 window.MiwakoDB = {
     getPosts() {
         try {
-            const raw = localStorage.getItem('miwako_editorial_posts_v4');
+            const raw = localStorage.getItem('miwako_editorial_posts_v5');
             if (raw) {
                 const parsed = JSON.parse(raw);
                 if (Array.isArray(parsed) && parsed.length) return parsed;
             }
         } catch (e) {}
-        localStorage.setItem('miwako_editorial_posts_v4', JSON.stringify(DEFAULT_EDITORIAL_POSTS));
+        localStorage.setItem('miwako_editorial_posts_v5', JSON.stringify(DEFAULT_EDITORIAL_POSTS));
         return DEFAULT_EDITORIAL_POSTS;
     },
     getPublishedPosts() {
@@ -918,7 +918,7 @@ window.MiwakoDB = {
         const normalized = {
             id,
             title: (postData.title || '').trim(),
-            category: postData.category || 'Dinh dưỡng sữa hạt',
+            category: postData.category || 'Dinh dưỡng hạt hữu cơ',
             readTime: postData.readTime || '5 phút đọc',
             publishedAt: postData.publishedAt || new Date().toISOString().split('T')[0],
             featured: Boolean(postData.featured),
@@ -933,12 +933,12 @@ window.MiwakoDB = {
         } else {
             posts.unshift(normalized);
         }
-        localStorage.setItem('miwako_editorial_posts_v4', JSON.stringify(posts));
+        localStorage.setItem('miwako_editorial_posts_v5', JSON.stringify(posts));
         return normalized;
     },
     deletePost(id) {
         const posts = this.getPosts().filter(p => p.id !== id);
-        localStorage.setItem('miwako_editorial_posts_v4', JSON.stringify(posts));
+        localStorage.setItem('miwako_editorial_posts_v5', JSON.stringify(posts));
         return posts;
     },
     addLead(payload) {
