@@ -77,7 +77,45 @@ module.exports = async function handler(req, res) {
             }
         }
 
-        let { action, smtp, to, subject, html, text, from_name, from_email } = body || {};
+        let { action, smtp, to, subject, html, text, from_name, from_email, reply_to, attachments, type, recipientEmail, data } = body || {};
+
+        if (!to && recipientEmail) {
+            to = recipientEmail;
+        }
+
+        if (type === 'feedback' && data) {
+            if (!to) to = process.env.ADMIN_NOTIFY_EMAIL || 'Cskh.miwako@gmail.com';
+            const stars = '★'.repeat(Number(data.rating) || 5) + '☆'.repeat(Math.max(0, 5 - (Number(data.rating) || 5)));
+            subject = subject || `[Feedback Miwako] ${data.categoryLabel || 'Đánh giá khách hàng'} (${data.rating || 5}★) - ${data.customerName || 'Khách hàng'}`;
+            if (data.email && isValidEmail(data.email)) {
+                reply_to = data.email;
+            }
+            const tagsStr = Array.isArray(data.tags) && data.tags.length ? data.tags.join(', ') : 'Không chọn';
+            const filesCount = Array.isArray(data.attachments) ? data.attachments.length : 0;
+            html = html || `
+                <div style="font-family:Arial,sans-serif;max-width:640px;margin:0 auto;padding:24px;border:1px solid #d5e6f2;border-radius:16px;background:#fafdff;color:#153a54;">
+                    <h2 style="margin-top:0;color:#1e6fa8;">Đánh Giá &amp; Feedback Mới Từ Khách Hàng Miwako Việt Nam</h2>
+                    <table style="width:100%;border-collapse:collapse;margin-bottom:16px;">
+                        <tr><td style="padding:8px 0;font-weight:bold;width:170px;">Phân loại đánh giá:</td><td style="padding:8px 0;">${sanitizeHeader(data.categoryLabel || data.category)}</td></tr>
+                        <tr><td style="padding:8px 0;font-weight:bold;">Dòng sản phẩm:</td><td style="padding:8px 0;">${sanitizeHeader(data.product || 'Chung')}</td></tr>
+                        <tr><td style="padding:8px 0;font-weight:bold;">Mức độ hài lòng:</td><td style="padding:8px 0;color:#d99000;font-weight:bold;">${stars} (${Number(data.rating) || 5}/5 sao)</td></tr>
+                        <tr><td style="padding:8px 0;font-weight:bold;">Họ và tên khách hàng:</td><td style="padding:8px 0;">${sanitizeHeader(data.customerName)}</td></tr>
+                        <tr><td style="padding:8px 0;font-weight:bold;">Số điện thoại:</td><td style="padding:8px 0;"><a href="tel:${sanitizeHeader(data.phone)}">${sanitizeHeader(data.phone || 'Chưa cung cấp')}</a></td></tr>
+                        <tr><td style="padding:8px 0;font-weight:bold;">Email liên hệ:</td><td style="padding:8px 0;">${sanitizeHeader(data.email || 'Chưa cung cấp')}</td></tr>
+                        <tr><td style="padding:8px 0;font-weight:bold;">Kênh mua / Mã đơn:</td><td style="padding:8px 0;">${sanitizeHeader(data.purchaseChannel || 'Chưa cung cấp')}</td></tr>
+                        <tr><td style="padding:8px 0;font-weight:bold;">Điểm hài lòng nhanh:</td><td style="padding:8px 0;">${sanitizeHeader(tagsStr)}</td></tr>
+                        <tr><td style="padding:8px 0;font-weight:bold;">Tệp/Ảnh đính kèm:</td><td style="padding:8px 0;">${filesCount} tệp đính kèm</td></tr>
+                    </table>
+                    <div style="padding:16px;background:#ffffff;border-radius:12px;border:1px solid #e1eef7;">
+                        <strong style="display:block;margin-bottom:8px;">Nội dung chi tiết khách hàng gửi:</strong>
+                        <p style="margin:0;white-space:pre-wrap;line-height:1.6;">${String(data.message || '').replace(/</g, '&lt;').replace(/>/g, '&gt;')}</p>
+                    </div>
+                </div>
+            `;
+            if (!attachments && Array.isArray(data.attachments)) {
+                attachments = data.attachments;
+            }
+        }
 
         if ((!smtp || !smtp.user || !smtp.pass) && process.env.SMTP_USER && process.env.SMTP_PASS) {
             smtp = {
@@ -164,15 +202,30 @@ module.exports = async function handler(req, res) {
 
         const cleanSubject = sanitizeHeader(subject || 'Thông báo từ Website Miwako Vietnam - Miwako Việt Nam').substring(0, 200);
         const cleanText = String(text || '').substring(0, 200000);
-        const cleanHtml = html ? String(html).substring(0, 200000) : cleanText.replace(/\n/g, '<br>');
+        const cleanHtml = html ? String(html).substring(0, 500000) : cleanText.replace(/\n/g, '<br>');
 
-        const info = await transporter.sendMail({
+        const mailOptions = {
             from: `"${senderName}" <${senderEmail}>`,
             to: cleanRecipients.join(', '),
             subject: cleanSubject,
             text: cleanText,
             html: cleanHtml
-        });
+        };
+
+        if (reply_to && isValidEmail(reply_to)) {
+            mailOptions.replyTo = sanitizeHeader(reply_to);
+        }
+
+        if (Array.isArray(attachments) && attachments.length > 0) {
+            mailOptions.attachments = attachments.slice(0, 5).map((att, idx) => ({
+                filename: sanitizeHeader(att.filename || att.name || `attachment-${idx + 1}`).substring(0, 120),
+                path: typeof att.dataUrl === 'string' && att.dataUrl.startsWith('data:') ? att.dataUrl : undefined,
+                content: att.content || undefined,
+                encoding: att.encoding || undefined
+            })).filter(a => a.path || a.content);
+        }
+
+        const info = await transporter.sendMail(mailOptions);
 
         return res.status(200).json({
             success: true,

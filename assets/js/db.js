@@ -125,10 +125,16 @@ class MiwakoDatabase {
                 message: 'Chuyên mục Cẩm nang Dinh dưỡng đang cập nhật bài viết mới.'
             },
             'dat-lich': {
-                name: 'Nhận Thông Tin Qua Email & Xác Thực Chính Hãng',
+                name: 'Liên Hệ Tư Vấn & Thông Tin Công Bố Chính Hãng',
                 path: '/dat-lich',
                 status: 'active',
-                message: 'Cổng thông tin đang nâng cấp. Quý phụ huynh vui lòng kết nối qua Tư vấn Online: hieucontugoc.online/zalo.'
+                message: 'Cổng thông tin đang nâng cấp. Quý phụ huynh vui lòng kết nối qua SĐT 0987 761 161 hoặc Zalo: hieucontugoc.online/zalo.'
+            },
+            'danh-gia': {
+                name: 'Đánh Giá & Feedback Khách Hàng Miwako',
+                path: '/danh-gia',
+                status: 'active',
+                message: 'Trang đánh giá & phản hồi khách hàng đang được nâng cấp.'
             }
         };
     }
@@ -952,6 +958,74 @@ window.MiwakoDB = {
             concern: payload.concern,
             source: payload.sourcePage || window.location.pathname
         });
+    },
+    getFeedbacks() {
+        try {
+            const raw = localStorage.getItem('miwako_customer_feedbacks_v1');
+            if (raw) {
+                const parsed = JSON.parse(raw);
+                if (Array.isArray(parsed)) return parsed;
+            }
+        } catch (e) {}
+        return [];
+    },
+    async submitFeedback(payload) {
+        const record = {
+            id: 'FB-' + Math.floor(1000 + Math.random() * 9000),
+            createdAt: new Date().toISOString(),
+            category: payload.category || 'san-pham',
+            categoryLabel: payload.categoryLabel || 'Đánh giá sản phẩm',
+            product: payload.product || 'Dinh dưỡng hữu cơ Miwako & Miwako A+',
+            rating: Number(payload.rating) || 5,
+            customerName: (payload.customerName || '').trim(),
+            phone: (payload.phone || '').trim(),
+            email: (payload.email || '').trim(),
+            purchaseChannel: (payload.purchaseChannel || '').trim(),
+            tags: Array.isArray(payload.tags) ? payload.tags : [],
+            message: (payload.message || '').trim(),
+            attachments: Array.isArray(payload.attachments) ? payload.attachments : []
+        };
+
+        try {
+            const list = this.getFeedbacks();
+            list.unshift({
+                ...record,
+                // Keep only lightweight metadata + small thumbnails in localStorage to avoid quota overflow
+                attachments: record.attachments.map(a => ({
+                    name: a.name,
+                    size: a.size,
+                    type: a.type,
+                    isImage: a.isImage,
+                    thumbUrl: a.isImage ? a.dataUrl : ''
+                }))
+            });
+            localStorage.setItem('miwako_customer_feedbacks_v1', JSON.stringify(list.slice(0, 30)));
+        } catch (e) {}
+
+        try {
+            window.miwakoDB.addBooking({
+                parentName: `${record.customerName} (${record.phone || record.email})`,
+                email: record.email || record.phone,
+                childAge: `${record.rating}★ - ${record.categoryLabel}`,
+                productInterest: record.product,
+                concern: `[${record.categoryLabel}] ${record.message} ${record.attachments.length ? `(${record.attachments.length} tệp đính kèm)` : ''}`,
+                source: '/danh-gia'
+            });
+        } catch (e) {}
+
+        try {
+            await fetch('/api/send-email', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({
+                    type: 'feedback',
+                    recipientEmail: 'Cskh.miwako@gmail.com',
+                    data: record
+                })
+            });
+        } catch (e) {}
+
+        return record;
     }
 };
 

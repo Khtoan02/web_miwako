@@ -24,6 +24,26 @@
       "destination": "/dat-lich"
     },
     {
+      "source": "/feedback",
+      "destination": "/danh-gia"
+    },
+    {
+      "source": "/danh-gia-miwako",
+      "destination": "/danh-gia"
+    },
+    {
+      "source": "/danh-gia-san-pham",
+      "destination": "/danh-gia"
+    },
+    {
+      "source": "/danh-gia-mua-hang",
+      "destination": "/danh-gia"
+    },
+    {
+      "source": "/phan-hoi",
+      "destination": "/danh-gia"
+    },
+    {
       "source": "/ve-miwako",
       "destination": "/cau-chuyen-thuong-hieu"
     },
