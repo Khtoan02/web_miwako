@@ -81,8 +81,8 @@
                         <img src="${prefix}assets/images/products/miwako.webp" alt="Lon Miwako" width="92" height="96" loading="lazy">
                       </div>
                       <div class="nav-product-card__info">
-                        <span class="nav-product-card__badge">Từ 12 tháng &amp; Gia đình</span>
-                        <strong>Miwako</strong>
+                        <span class="nav-product-card__badge">TỪ 12 THÁNG &amp; GIA ĐÌNH</span>
+                        <strong>MIWAKO</strong>
                         <p>Sữa hạt hữu cơ nảy mầm thanh mát mỗi ngày</p>
                       </div>
                     </a>
@@ -92,22 +92,22 @@
                         <img src="${prefix}assets/images/products/miwako-a-plus.webp" alt="Lon Miwako A+" width="92" height="96" loading="lazy">
                       </div>
                       <div class="nav-product-card__info">
-                        <span class="nav-product-card__badge nav-product-card__badge--sunny">Chuyên biệt 1 – 6 tuổi</span>
-                        <strong>Miwako A+</strong>
-                        <p>Tăng cường 22 Vitamin, Khoáng chất &amp; Choline</p>
+                        <span class="nav-product-card__badge nav-product-card__badge--sunny">CHUYÊN BIỆT 1 – 6 TUỔI</span>
+                        <strong>MIWAKO A+</strong>
+                        <p>Tăng cường 22 vitamin, khoáng chất &amp; Choline</p>
                       </div>
                     </a>
                   </div>
                 </div>
               </div>
 
-              <!-- Direct Link: Hạt Hữu Cơ -->
+              <!-- Direct Link: Hạt hữu cơ -->
               <a href="${prefix}cau-chuyen-thuong-hieu/index.html" class="site-nav__link ${isStory ? 'is-active' : ''}">Hạt hữu cơ</a>
 
-              <!-- Dropdown 2: Cẩm nang & Chứng nhận -->
+              <!-- Dropdown 2: Cẩm nang & chứng nhận -->
               <div class="nav-dropdown" data-nav-dropdown>
                 <button type="button" class="site-nav__link site-nav__trigger ${isCert || isGlossary ? 'is-active' : ''}" aria-expanded="false" data-nav-trigger>
-                  <span>Chứng nhận &amp; Thuật ngữ</span>
+                  <span>Chứng nhận &amp; thuật ngữ</span>
                   <svg class="nav-chevron" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                     <polyline points="6 9 12 15 18 9"></polyline>
                   </svg>
@@ -116,35 +116,35 @@
                   <a href="${prefix}chung-nhan/index.html" class="nav-menu-item ${isCert ? 'is-current' : ''}">
                     <span class="nav-menu-item__dot nav-menu-item__dot--green"></span>
                     <div>
-                      <strong>Chứng nhận &amp; 6 Biểu tượng</strong>
-                      <p>USDA Organic, GMP &amp; chuẩn 6 Không</p>
+                      <strong>Chứng nhận &amp; 6 biểu tượng</strong>
+                      <p>USDA Organic, GMP &amp; chuẩn 6 không</p>
                     </div>
                   </a>
                   <a href="${prefix}thuat-ngu/index.html" class="nav-menu-item ${isGlossary ? 'is-current' : ''}">
                     <span class="nav-menu-item__dot nav-menu-item__dot--sky"></span>
                     <div>
-                      <strong>Từ điển Thuật ngữ</strong>
+                      <strong>Từ điển thuật ngữ</strong>
                       <p>Giải mã GABA, Choline, FOS, Lactose</p>
                     </div>
                   </a>
                   <a href="${prefix}dat-lich/index.html" class="nav-menu-item">
                     <span class="nav-menu-item__dot nav-menu-item__dot--sunny"></span>
                     <div>
-                      <strong>Hồ sơ Công bố &amp; Xác thực</strong>
+                      <strong>Hồ sơ công bố &amp; xác thực</strong>
                       <p>Bản tự công bố PDF &amp; nhận diện chính hãng</p>
                     </div>
                   </a>
                 </div>
               </div>
 
-              <!-- Direct Link: Bài viết Dinh dưỡng -->
+              <!-- Direct Link: Bài viết dinh dưỡng -->
               <a href="${prefix}dinh-duong/index.html" class="site-nav__link ${isNutrition ? 'is-active' : ''}">Góc dinh dưỡng</a>
             </nav>
 
             <!-- 3. Right Action Pill + Mobile Trigger -->
             <div class="site-header__actions">
               <a href="https://hieucontugoc.online/zalo" target="_blank" rel="noopener" class="header-cta-pill">
-                <span>Tư vấn Online</span>
+                <span>Tư vấn online</span>
                 <span class="header-cta-pill__icon" aria-hidden="true">
                   <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
                     <line x1="7" y1="17" x2="17" y2="7"></line>
@@ -166,14 +166,14 @@
               <a href="${prefix}miwako/index.html" class="mobile-product-pill mobile-product-pill--sky">
                 <img src="${prefix}assets/images/products/miwako.webp" alt="Miwako" width="52" height="56" loading="lazy">
                 <div>
-                  <strong>Miwako</strong>
-                  <span>Từ 12 tháng &amp; Gia đình</span>
+                  <strong>MIWAKO</strong>
+                  <span>Từ 12 tháng &amp; gia đình</span>
                 </div>
               </a>
               <a href="${prefix}miwako-a-plus/index.html" class="mobile-product-pill mobile-product-pill--sunny">
                 <img src="${prefix}assets/images/products/miwako-a-plus.webp" alt="Miwako A+" width="52" height="56" loading="lazy">
                 <div>
-                  <strong>Miwako A+</strong>
+                  <strong>MIWAKO A+</strong>
                   <span>Chuyên biệt 1 – 6 tuổi</span>
                 </div>
               </a>
@@ -181,16 +181,16 @@
 
             <div class="mobile-drawer__links">
               <a href="${prefix}index.html" class="mobile-drawer__link ${isHome ? 'is-active' : ''}">Trang chủ</a>
-              <a href="${prefix}cau-chuyen-thuong-hieu/index.html" class="mobile-drawer__link ${isStory ? 'is-active' : ''}">Nghệ thuật Hạt Hữu Cơ</a>
-              <a href="${prefix}chung-nhan/index.html" class="mobile-drawer__link ${isCert ? 'is-active' : ''}">Giải mã Chứng nhận &amp; 6 Biểu tượng</a>
-              <a href="${prefix}thuat-ngu/index.html" class="mobile-drawer__link ${isGlossary ? 'is-active' : ''}">Từ điển Thuật ngữ Dinh dưỡng</a>
-              <a href="${prefix}dinh-duong/index.html" class="mobile-drawer__link ${isNutrition ? 'is-active' : ''}">Chuyên mục Bài viết Dinh dưỡng</a>
-              <a href="${prefix}dat-lich/index.html" class="mobile-drawer__link">Hồ sơ Công bố &amp; Nhận bản tin Email</a>
+              <a href="${prefix}cau-chuyen-thuong-hieu/index.html" class="mobile-drawer__link ${isStory ? 'is-active' : ''}">Nghệ thuật hạt hữu cơ</a>
+              <a href="${prefix}chung-nhan/index.html" class="mobile-drawer__link ${isCert ? 'is-active' : ''}">Giải mã chứng nhận &amp; 6 biểu tượng</a>
+              <a href="${prefix}thuat-ngu/index.html" class="mobile-drawer__link ${isGlossary ? 'is-active' : ''}">Từ điển thuật ngữ dinh dưỡng</a>
+              <a href="${prefix}dinh-duong/index.html" class="mobile-drawer__link ${isNutrition ? 'is-active' : ''}">Chuyên mục bài viết dinh dưỡng</a>
+              <a href="${prefix}dat-lich/index.html" class="mobile-drawer__link">Hồ sơ công bố &amp; nhận bản tin email</a>
             </div>
 
             <div class="mobile-drawer__footer">
               <a href="https://hieucontugoc.online/zalo" target="_blank" rel="noopener" class="btn btn--sunny" style="width:100%;">
-                <span>Tư vấn Online trực tiếp (Zalo)</span>
+                <span>Tư vấn online trực tiếp (Zalo)</span>
                 <span class="btn__icon-circle" aria-hidden="true">↗</span>
               </a>
             </div>
@@ -298,29 +298,29 @@
             </div>
 
             <div>
-              <h3 class="site-footer__title">Sản phẩm</h3>
+              <h3 class="site-footer__title">SẢN PHẨM</h3>
               <div class="site-footer__links">
-                <a href="${prefix}miwako/index.html">Miwako (Từ 12 tháng &amp; Gia đình)</a>
-                <a href="${prefix}miwako-a-plus/index.html">Miwako A+ (Chuyên biệt 1 – 6 tuổi)</a>
+                <a href="${prefix}miwako/index.html">Miwako (từ 12 tháng &amp; gia đình)</a>
+                <a href="${prefix}miwako-a-plus/index.html">Miwako A+ (chuyên biệt 1 – 6 tuổi)</a>
                 <a href="${prefix}cau-chuyen-thuong-hieu/index.html">Hạt hữu cơ nảy mầm</a>
               </div>
             </div>
 
             <div>
-              <h3 class="site-footer__title">Cẩm nang</h3>
+              <h3 class="site-footer__title">CẨM NANG</h3>
               <div class="site-footer__links">
-                <a href="${prefix}chung-nhan/index.html">Chứng nhận &amp; 6 Biểu tượng</a>
-                <a href="${prefix}thuat-ngu/index.html">Từ điển Thuật ngữ</a>
-                <a href="${prefix}dinh-duong/index.html">Góc Dinh dưỡng</a>
+                <a href="${prefix}chung-nhan/index.html">Chứng nhận &amp; 6 biểu tượng</a>
+                <a href="${prefix}thuat-ngu/index.html">Từ điển thuật ngữ</a>
+                <a href="${prefix}dinh-duong/index.html">Góc dinh dưỡng</a>
               </div>
             </div>
 
             <div>
-              <h3 class="site-footer__title">Liên hệ</h3>
+              <h3 class="site-footer__title">LIÊN HỆ</h3>
               <div class="site-footer__links">
-                <a href="https://hieucontugoc.online/zalo" target="_blank" rel="noopener" style="color:var(--color-sky-blue-deep); font-weight:700;">Tư vấn Online (Zalo) ↗</a>
+                <a href="https://hieucontugoc.online/zalo" target="_blank" rel="noopener" style="color:var(--color-sky-blue-deep); font-weight:700;">Tư vấn online (Zalo) ↗</a>
                 <a href="mailto:hello@miwako.vn">hello@miwako.vn</a>
-                <a href="${prefix}dat-lich/index.html">Hồ sơ công bố &amp; Bản tin</a>
+                <a href="${prefix}dat-lich/index.html">Hồ sơ công bố &amp; bản tin</a>
                 <a href="${prefix}admin/index.html">Quản trị</a>
               </div>
             </div>

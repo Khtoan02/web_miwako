@@ -50,14 +50,23 @@
   --color-text-secondary: #517285;
   --color-text-muted: #6E8E9F;
 
-  /* Multi-Stop Pastel Gradients for Plant-Based Parent Aesthetic */
-  --grad-page-canvas: linear-gradient(
-    180deg var(--in-oklab),
-    #EEF7FD 0%,
-    #F8FBF6 32%,
-    #FFFDF7 68%,
-    #F2F8EE 100%
-  );
+  /* Seamless Whole-Website Flowing Pastel Canvas (Zero Section Seams) */
+  --grad-page-canvas:
+    radial-gradient(ellipse 65% 35% at 15% 8%, rgba(131, 195, 232, 0.45) 0%, transparent 65%),
+    radial-gradient(ellipse 60% 35% at 85% 12%, rgba(253, 198, 113, 0.42) 0%, transparent 65%),
+    radial-gradient(ellipse 70% 40% at 80% 42%, rgba(131, 195, 232, 0.28) 0%, transparent 70%),
+    radial-gradient(ellipse 65% 40% at 18% 65%, rgba(185, 211, 154, 0.34) 0%, transparent 70%),
+    radial-gradient(ellipse 70% 35% at 82% 85%, rgba(253, 198, 113, 0.32) 0%, transparent 70%),
+    linear-gradient(
+      180deg var(--in-oklab),
+      #DFF1FC 0%,
+      #EEF8FD 16%,
+      #F9FCF7 34%,
+      #FFFDF6 52%,
+      #F2F9EE 70%,
+      #FFF9EB 86%,
+      #E5F3FC 100%
+    );
 
   --grad-hero-aurora:
     radial-gradient(circle at 82% 24%, rgba(253, 198, 113, 0.52) 0%, transparent 46%),
@@ -107,14 +116,14 @@
   --font-display: 'Fz Dom Casual', 'Alata', system-ui, -apple-system, sans-serif;
   --font-ui: 'Alata', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
 
-  /* Spacing & Layout System */
-  --container-max: 1280px;
-  --container-pad: 48px;
-  --section-space: 96px;
+  /* Full-Width Layout System (Expansive Visual Canvas, Not Restricted to Narrow Container) */
+  --container-max: 100%;
+  --container-pad: clamp(18px, 3.2vw, 56px);
+  --section-space: 84px;
   --card-gap: 28px;
   --card-pad: 28px;
   --card-radius: 28px;
-  --bezel-radius: 34px;
+  --bezel-radius: 32px;
   --btn-radius: 999px;
 
   /* Fluid Spring Motion */
@@ -166,7 +175,22 @@ body {
   line-height: 1.65;
   color: var(--color-text-primary);
   background: var(--grad-page-canvas);
+  background-attachment: scroll;
+  min-height: 100vh;
   overflow-x: hidden;
+  position: relative;
+}
+
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: -1;
+  background:
+    radial-gradient(circle at 12% 18%, rgba(131, 195, 232, 0.28) 0%, transparent 48%),
+    radial-gradient(circle at 88% 22%, rgba(253, 198, 113, 0.26) 0%, transparent 48%),
+    radial-gradient(circle at 50% 82%, rgba(185, 211, 154, 0.24) 0%, transparent 52%);
 }
 
 img, picture, svg, video {
@@ -197,6 +221,7 @@ button, input, select, textarea {
   font-family: var(--font-display) !important;
   font-weight: 400;
   font-synthesis: none;
+  text-transform: uppercase;
 }
 
 .font-sans {
@@ -207,6 +232,7 @@ h1, .h1, h2, .h2, h3, .h3, h4, .h4 {
   font-family: var(--font-display);
   font-weight: 400 !important;
   font-synthesis: none;
+  text-transform: uppercase;
   text-wrap: balance;
   color: var(--color-text-primary);
 }
@@ -295,27 +321,16 @@ h4, .h4 {
 .section {
   position: relative;
   padding-block: var(--section-space);
-  overflow: hidden;
+  background: transparent !important;
+  overflow: visible;
 }
 
-.section--white {
-  background: var(--grad-lookbook-dream);
-}
-
-.section--natural {
-  background: var(--grad-organic-meadow);
-}
-
-.section--sky-soft {
-  background: var(--grad-sky-world);
-}
-
-.section--sunny-soft {
-  background: var(--grad-sunny-world);
-}
-
+.section--white,
+.section--natural,
+.section--sky-soft,
+.section--sunny-soft,
 .section--warm-embrace {
-  background: var(--grad-warm-embrace);
+  background: transparent !important;
 }
 
 .section-header {
@@ -1054,42 +1069,20 @@ h4, .h4 {
 }
 
 /* ==========================================================================
-   6. SECTION 02: HERO VISUAL ART STAGE (CLEAN STUDIO LIGHT & SOFT CURVES)
+   6. SECTION 02: HERO VISUAL ART STAGE (SEAMLESS CONTINUOUS BACKGROUND)
    ========================================================================== */
 .hero {
   position: relative;
-  background: var(--grad-hero-aurora);
-  padding-top: clamp(116px, 12vw, 152px);
-  padding-bottom: clamp(64px, 8vw, 108px);
-  overflow: hidden;
+  background: transparent !important;
+  padding-top: clamp(116px, 11vw, 148px);
+  padding-bottom: clamp(48px, 6vw, 80px);
+  overflow: visible;
   isolation: isolate;
 }
 
-/* Soft Sunny Yellow & Sky Blue Organic Curves in Background */
-.hero::before {
-  content: '';
-  position: absolute;
-  top: -12%;
-  right: -6%;
-  width: min(60vw, 760px);
-  height: min(60vw, 760px);
-  background: radial-gradient(circle, rgba(253, 198, 113, 0.52) 0%, rgba(255, 244, 214, 0.35) 48%, transparent 72%);
-  border-radius: 46% 54% 62% 38% / 42% 48% 52% 58%;
-  z-index: -1;
-  pointer-events: none;
-}
-
+.hero::before,
 .hero::after {
-  content: '';
-  position: absolute;
-  bottom: -18%;
-  left: -6%;
-  width: min(52vw, 640px);
-  height: min(42vw, 480px);
-  background: radial-gradient(circle, rgba(131, 195, 232, 0.42) 0%, rgba(185, 211, 154, 0.24) 52%, transparent 74%);
-  border-radius: 58% 42% 48% 52% / 50% 60% 40% 50%;
-  z-index: -1;
-  pointer-events: none;
+  display: none;
 }
 
 .hero__grid {
@@ -1414,9 +1407,11 @@ h4, .h4 {
 
 .bento-gallery {
   display: grid;
-  grid-template-columns: repeat(12, 1fr);
-  grid-auto-rows: 270px;
-  gap: 20px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-auto-rows: auto;
+  align-items: start;
+  gap: clamp(18px, 2.2vw, 32px);
+  width: 100%;
 }
 
 .bento-item {
@@ -1436,46 +1431,35 @@ h4, .h4 {
   box-shadow: var(--shadow-card-hover);
 }
 
-.bento-item--wide {
-  grid-column: span 6;
-}
-
-.bento-item--tall {
-  grid-column: span 4;
-  grid-row: span 2;
-}
-
-.bento-item--featured {
-  grid-column: span 5;
-  grid-row: span 2;
-}
-
-.bento-item--standard {
-  grid-column: span 4;
-}
-
+.bento-item--wide,
+.bento-item--tall,
+.bento-item--featured,
+.bento-item--standard,
 .bento-item--compact {
-  grid-column: span 3;
+  grid-column: span 1;
+  grid-row: span 1;
 }
 
 .bento-item__inner {
   position: relative;
   width: 100%;
-  height: 100%;
+  height: auto;
   border-radius: 26px;
   overflow: hidden;
-  background: var(--color-natural-white);
+  background: transparent;
 }
 
 .bento-item__inner img {
   width: 100%;
-  height: 100%;
-  object-fit: cover;
+  height: auto;
+  display: block;
+  object-fit: contain;
+  border-radius: 26px;
   transition: transform 650ms var(--ease-out);
 }
 
 .bento-item:hover .bento-item__inner img {
-  transform: scale(1.06);
+  transform: scale(1.03);
 }
 
 .bento-item__overlay {
@@ -1520,10 +1504,16 @@ h4, .h4 {
   line-height: 1.32;
 }
 
+@media (max-width: 1360px) {
+  .bento-gallery {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
 @media (max-width: 992px) {
   .bento-gallery {
-    grid-template-columns: repeat(2, 1fr);
-    grid-auto-rows: 260px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-auto-rows: auto;
   }
   .bento-item--wide,
   .bento-item--tall,
@@ -1533,20 +1523,12 @@ h4, .h4 {
     grid-column: span 1;
     grid-row: span 1;
   }
-  .bento-item--featured {
-    grid-column: span 2;
-    grid-row: span 2;
-  }
 }
 
 @media (max-width: 600px) {
   .bento-gallery {
     grid-template-columns: 1fr;
-    grid-auto-rows: 280px;
-  }
-  .bento-item--featured {
-    grid-column: span 1;
-    grid-row: span 1;
+    grid-auto-rows: auto;
   }
 }
 
@@ -1664,15 +1646,16 @@ h4, .h4 {
 
 .macro-grain-card__img {
   width: 100%;
-  aspect-ratio: 4 / 3;
+  height: auto;
   overflow: hidden;
   position: relative;
 }
 
 .macro-grain-card__img img {
   width: 100%;
-  height: 100%;
-  object-fit: cover;
+  height: auto;
+  display: block;
+  object-fit: contain;
   transition: transform 500ms var(--ease-out);
 }
 
@@ -1780,8 +1763,8 @@ h4, .h4 {
 }
 
 .editorial-card__media {
-  aspect-ratio: 16 / 10;
   width: 100%;
+  height: auto;
   overflow: hidden;
   border-radius: 0;
   background: var(--color-sky-blue-soft);
@@ -1789,8 +1772,9 @@ h4, .h4 {
 
 .editorial-card__media img {
   width: 100%;
-  height: 100%;
-  object-fit: cover;
+  height: auto;
+  display: block;
+  object-fit: contain;
   transition: transform 500ms var(--ease-out);
 }
 
@@ -1919,7 +1903,7 @@ h4, .h4 {
   border: none;
   border-radius: 30px;
   padding: 20px;
-  aspect-ratio: 1 / 1;
+  height: auto;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -1929,7 +1913,8 @@ h4, .h4 {
 
 .product-gallery-stage__main img {
   width: 100%;
-  height: 100%;
+  height: auto;
+  max-height: 680px;
   object-fit: contain;
   border-radius: 22px;
   transition: transform 400ms var(--ease-out);
@@ -1942,11 +1927,11 @@ h4, .h4 {
 }
 
 .product-gallery-thumb {
-  background: rgba(255, 255, 255, 0.8);
+  background: rgba(255, 255, 255, 0.85);
   border: none;
   border-radius: 16px;
-  padding: 0;
-  aspect-ratio: 1 / 1;
+  padding: 4px;
+  height: auto;
   cursor: pointer;
   overflow: hidden;
   box-shadow: 0 6px 14px -6px rgba(55, 110, 145, 0.1);
@@ -1962,16 +1947,17 @@ h4, .h4 {
 
 .product-gallery-thumb img {
   width: 100%;
-  height: 100%;
-  object-fit: cover;
-  border-radius: 16px;
+  height: auto;
+  display: block;
+  object-fit: contain;
+  border-radius: 12px;
 }
 
 /* ==========================================================================
-   13. SECTION 07: FOOTER (FRESH SKY & MEADOW PASTEL — NO DARK CHARCOAL)
+   13. SECTION 07: FOOTER (SEAMLESS TRANSPARENT BLEND INTO WHOLE-PAGE CANVAS)
    ========================================================================== */
 .site-footer {
-  background: linear-gradient(180deg var(--in-oklab), #E2F2FC 0%, #EEF7EA 100%);
+  background: transparent !important;
   color: var(--color-text-primary);
   padding-top: 64px;
   padding-bottom: 36px;
@@ -2003,6 +1989,7 @@ h4, .h4 {
   font-size: 1.12rem;
   font-weight: 400;
   font-synthesis: none;
+  text-transform: uppercase;
   letter-spacing: 0.03em;
   color: var(--color-text-primary);
   margin-bottom: 14px;

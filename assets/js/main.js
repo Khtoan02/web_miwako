@@ -151,7 +151,7 @@
       thumbs.forEach((thumb) => {
         thumb.addEventListener('click', function () {
           const newSrc = thumb.getAttribute('data-gallery-thumb');
-          const fitMode = thumb.getAttribute('data-gallery-fit') || 'cover';
+          const fitMode = thumb.getAttribute('data-gallery-fit') || 'contain';
           if (!newSrc) return;
           thumbs.forEach((t) => t.classList.remove('is-active'));
           thumb.classList.add('is-active');
@@ -181,7 +181,7 @@
       return `
         <article class="editorial-card reveal is-visible" id="post-${post.id}" data-post-cat="${post.category}">
           <a href="${targetHref}" class="editorial-card__media" data-post-id="${post.id}">
-            <img src="${imgUrl}" alt="${post.title}" width="640" height="400" loading="lazy" decoding="async">
+            <img src="${imgUrl}" alt="${post.title}" width="800" height="1200" loading="lazy" decoding="async" style="width:100%; height:auto; display:block; object-fit:contain;">
           </a>
           <div class="editorial-card__body">
             <span class="editorial-card__tag">${post.category}</span>
@@ -206,14 +206,14 @@
       const fImg = resolveImagePath(featured.image);
       featuredMount.innerHTML = `
         <div class="art-bezel reveal is-visible" style="margin-bottom:40px;">
-          <div class="art-bezel__inner" style="background:var(--grad-warm-embrace); padding:clamp(22px, 3.5vw, 38px);">
+          <div class="art-bezel__inner" style="background:rgba(255,255,255,0.88); border-radius:30px; padding:clamp(22px, 3.5vw, 38px); box-shadow:var(--shadow-card);">
             <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(290px, 1fr)); gap:clamp(24px, 3.5vw, 44px); align-items:center;">
-              <a href="#post-${featured.id}" data-post-id="${featured.id}" style="border-radius:24px; overflow:hidden; display:block; box-shadow:0 16px 36px -10px rgba(37,61,73,0.14);">
-                <img src="${fImg}" alt="${featured.title}" width="720" height="480" decoding="async" style="width:100%; aspect-ratio:16/10; object-fit:cover;">
+              <a href="#post-${featured.id}" data-post-id="${featured.id}" style="border-radius:24px; overflow:hidden; display:block;">
+                <img src="${fImg}" alt="${featured.title}" width="800" height="1200" decoding="async" style="width:100%; height:auto; display:block; object-fit:contain;">
               </a>
               <div>
                 <div style="display:flex; flex-wrap:wrap; align-items:center; gap:10px; margin-bottom:12px;">
-                  <span class="eyebrow eyebrow--yellow" style="margin-bottom:0;">★ Bài Viết Tâm Điểm</span>
+                  <span class="eyebrow eyebrow--yellow" style="margin-bottom:0;">★ BÀI VIẾT TÂM ĐIỂM</span>
                   <span class="eyebrow eyebrow--green" style="margin-bottom:0;">${featured.category}</span>
                 </div>
                 <h2 style="font-size:clamp(1.45rem, 1.2rem + 1vw, 2.05rem); margin-bottom:12px;">
@@ -341,8 +341,8 @@
         <span class="eyebrow eyebrow--green">${post.category}</span>
         <h2 id="article-dialog-title" style="margin-bottom:10px; padding-right:48px;">${post.title}</h2>
         <p class="caption" style="margin-bottom:20px; color:var(--color-text-muted);">${post.author} • ${post.readTime} • Cập nhật: ${post.publishedAt}</p>
-        <div style="aspect-ratio:16/9;border-radius:22px;overflow:hidden;margin-bottom:24px;background:#EBF5FB;">
-          <img src="${imgUrl}" alt="${post.title}" style="width:100%;height:100%;object-fit:cover;">
+        <div style="border-radius:22px;overflow:hidden;margin-bottom:24px;background:#EBF5FB;">
+          <img src="${imgUrl}" alt="${post.title}" style="width:100%;height:auto;display:block;object-fit:contain;">
         </div>
         <div style="color:#253D49;line-height:1.78;font-size:1.05rem;">
           ${post.content}
