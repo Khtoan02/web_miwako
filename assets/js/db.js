@@ -10,7 +10,6 @@ const DB_KEYS = {
     ANALYTICS: 'miwako_analytics_v3',
     LIVE_HEARTBEATS: 'miwako_live_heartbeats_v3',
     SETTINGS: 'miwako_settings_v3',
-    ADMIN_CRED: 'miwako_admin_cred_v3',
     INIT_FLAG: 'miwako_db_initialized_v3'
 };
 
@@ -481,8 +480,6 @@ class MiwakoDatabase {
     }
 
     trackPageView(customPath) {
-        if (window.location.pathname.includes('/admin')) return;
-
         const analytics = this.getAnalytics();
         const today = new Date().toISOString().split('T')[0];
         const normPath = this.normalizePath(customPath || window.location.pathname);
@@ -691,21 +688,6 @@ class MiwakoDatabase {
         } catch (err) {
             // Silent fallback when running strictly offline/local static server
         }
-    }
-
-    verifyAdmin(username, password) {
-        const saved = localStorage.getItem(DB_KEYS.ADMIN_CRED);
-        if (saved) {
-            try {
-                const cred = JSON.parse(saved);
-                return cred.username === username && cred.password === password;
-            } catch (e) {}
-        }
-        return username === 'admin' && (password === 'miwako2026' || password === 'thuhien2026');
-    }
-
-    updateAdminPassword(username, newPassword) {
-        localStorage.setItem(DB_KEYS.ADMIN_CRED, JSON.stringify({ username, password: newPassword }));
     }
 
     exportAllData() {
