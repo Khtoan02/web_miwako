@@ -24,8 +24,8 @@
     // 2. Google Tag Manager Container ID (Định dạng: GTM-XXXXXXX)
     gtmContainerId: 'GTM-MWKVN01',
 
-    // 3. Google Analytics 4 Measurement ID (Định dạng: G-XXXXXXXXXX)
-    ga4MeasurementId: 'G-MIWAKOVN26',
+    // 3. Google Analytics 4 Measurement ID (Đã đăng ký chính thức cho miwako.vn)
+    ga4MeasurementId: 'G-M2BYDFM8RY',
 
     // 4. Google reCAPTCHA v3 Site Key (Đã đăng ký chính thức cho tên miền miwako.vn)
     recaptchaSiteKey: '6LfBePwtAAAAAAmUARliTJr6F2G-fipGcpBbXXML',
@@ -163,13 +163,9 @@
           'https://www.googletagmanager.com/gtag/js?id=' +
           encodeURIComponent(CONFIG.ga4MeasurementId);
         document.head.appendChild(s);
+        window.gtag('js', new Date());
+        window.gtag('config', CONFIG.ga4MeasurementId);
       }
-      window.gtag('js', new Date());
-      window.gtag('config', CONFIG.ga4MeasurementId, {
-        send_page_view: true,
-        anonymize_ip: false,
-        cookie_flags: 'SameSite=None;Secure'
-      });
       window.__miwakoGa4Loaded = true;
     }
   }
