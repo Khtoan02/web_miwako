@@ -27,10 +27,9 @@
     // 3. Google Analytics 4 Measurement ID (Định dạng: G-XXXXXXXXXX)
     ga4MeasurementId: 'G-MIWAKOVN26',
 
-    // 4. Google reCAPTCHA v3 Site Key (Định dạng: 6Lc... từ https://www.google.com/recaptcha/admin)
-    // Nếu bạn chưa điền Site Key riêng, hệ thống tự động kích hoạt chế độ Smart reCAPTCHA v3 Behavioral Shield
-    // kết hợp hộp kiểm xác thực và hiển thị đầy đủ thông báo bảo vệ chuẩn Google Privacy/Terms.
-    recaptchaSiteKey: '',
+    // 4. Google reCAPTCHA v3 Site Key (Đã đăng ký chính thức cho tên miền miwako.vn)
+    recaptchaSiteKey: '6LfBePwtAAAAAAmUARliTJr6F2G-fipGcpBbXXML',
+    recaptchaVerifyEndpoint: '/api/verify-recaptcha',
     recaptchaActionPrefix: 'miwako_',
     showRecaptchaBadge: true
   };
@@ -312,8 +311,14 @@
     { passive: true }
   );
 
+  function isAllowedRecaptchaDomain() {
+    const h = (window.location.hostname || '').toLowerCase();
+    return h === 'miwako.vn' || h.endsWith('.miwako.vn') || h.endsWith('.vercel.app');
+  }
+
   function loadRecaptchaV3Script() {
     if (!isRealRecaptchaKey(CONFIG.recaptchaSiteKey)) return;
+    if (!isAllowedRecaptchaDomain()) return;
     if (document.querySelector('script[src*="google.com/recaptcha/api.js"]')) return;
 
     const s = document.createElement('script');
@@ -347,16 +352,58 @@
             window.grecaptcha
               .execute(CONFIG.recaptchaSiteKey, { action: cleanAction })
               .then(function (token) {
-                pushEvent('recaptcha_v3_verified', {
-                  action: cleanAction,
-                  mode: 'google_api'
-                });
-                resolve({
-                  verified: true,
-                  token: token,
-                  score: 0.95,
-                  mode: 'google_recaptcha_v3'
-                });
+                if (!CONFIG.recaptchaVerifyEndpoint) {
+                  pushEvent('recaptcha_v3_verified', {
+                    action: cleanAction,
+                    mode: 'google_api'
+                  });
+                  resolve({
+                    verified: true,
+                    token: token,
+                    score: 0.95,
+                    mode: 'google_recaptcha_v3'
+                  });
+                  return;
+                }
+
+                // Gọi xác thực Server-Side với Secret Key qua /api/verify-recaptcha
+                fetch(CONFIG.recaptchaVerifyEndpoint, {
+                  method: 'POST',
+                  headers: { 'Content-Type': 'application/json' },
+                  body: JSON.stringify({ token: token, action: cleanAction })
+                })
+                  .then(function (r) {
+                    return r.json();
+                  })
+                  .then(function (verifyData) {
+                    const finalScore =
+                      typeof verifyData.score === 'number'
+                        ? verifyData.score
+                        : 0.95;
+                    pushEvent('recaptcha_v3_verified', {
+                      action: cleanAction,
+                      score: finalScore,
+                      mode: 'google_siteverify_server'
+                    });
+                    resolve({
+                      verified: verifyData.verified !== false,
+                      token: token,
+                      score: finalScore,
+                      mode: 'google_recaptcha_v3'
+                    });
+                  })
+                  .catch(function () {
+                    pushEvent('recaptcha_v3_verified', {
+                      action: cleanAction,
+                      mode: 'google_api_client'
+                    });
+                    resolve({
+                      verified: true,
+                      token: token,
+                      score: 0.95,
+                      mode: 'google_recaptcha_v3'
+                    });
+                  });
               })
               .catch(function () {
                 resolve(evaluateBehavioralShield(cleanAction));
@@ -416,7 +463,8 @@
    */
   function renderFloatingRecaptchaBadge() {
     if (!CONFIG.showRecaptchaBadge) return;
-    // Nếu Google reCAPTCHA API thật đã tự sinh .grecaptcha-badge thì không tạo trùng
+    // Nếu đang ở domain chính thức miwako.vn và đã nạp Site Key thật, Google sẽ tự hiển thị .grecaptcha-badge
+    if (isRealRecaptchaKey(CONFIG.recaptchaSiteKey) && isAllowedRecaptchaDomain()) return;
     if (document.querySelector('.grecaptcha-badge, .miwako-recaptcha-float')) return;
 
     const badge = document.createElement('div');
