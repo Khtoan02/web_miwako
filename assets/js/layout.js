@@ -365,10 +365,10 @@
           <div class="site-footer__grid">
             <div class="site-footer__brand">
               <a href="${getPageUrl('/')}" class="site-logo" aria-label="Miwako Việt Nam">
-                <img src="${prefix}assets/images/logos/logo-miwako-pastel.webp?v=20261022v10" alt="MIWAKO Việt Nam" width="164" height="46" loading="lazy" decoding="async">
+                <img src="${prefix}assets/images/logos/logo-miwako-pastel.webp?v=20261022v10" alt="Miwako Việt Nam" width="164" height="46" loading="lazy" decoding="async">
               </a>
               <p>
-                Dinh dưỡng thực vật hữu cơ từ hạt nảy mầm dịu lành cho bé yêu.
+                <strong>Miwako Việt Nam</strong> — Chuyên trang thông tin thương hiệu chính thức của Miwako tại Việt Nam.
               </p>
               <div style="display:flex; gap:10px; margin-top:16px; align-items:center;">
                 <a href="${getPageUrl('chung-nhan')}#usda-organic" aria-label="Chứng nhận USDA Organic">
