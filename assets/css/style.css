@@ -744,19 +744,17 @@ h4, .h4 {
 }
 
 .nav-dropdown__panel--mega {
-  width: min(820px, calc(100vw - 48px));
+  width: min(440px, calc(100vw - 48px));
+  padding: 16px;
 }
 
 .mega-menu__layout {
-  display: grid;
-  grid-template-columns: 1.45fr 1fr;
-  gap: 18px;
-  align-items: start;
+  display: block;
 }
 
 .mega-menu__heading {
   font-family: var(--font-display);
-  font-size: 0.92rem;
+  font-size: 0.9rem;
   letter-spacing: 0.04em;
   text-transform: uppercase;
   color: var(--color-sky-blue-deep);
@@ -765,9 +763,7 @@ h4, .h4 {
 }
 
 .mega-menu__directory {
-  background: var(--color-natural-white);
-  border-radius: 22px;
-  padding: 14px;
+  display: none;
 }
 
 .mega-menu__links {
@@ -859,69 +855,70 @@ h4, .h4 {
   line-height: 1.38;
 }
 
-/* Knowledge Hub Dropdown Links */
+/* Knowledge Hub Dropdown Links — Clean Single-Line Menu */
 .nav-dropdown__panel--links {
-  width: 370px;
-  padding: 12px;
+  width: 276px;
+  padding: 10px;
+  border-radius: 22px;
   display: flex;
   flex-direction: column;
-  gap: 4px;
+  gap: 3px;
 }
 
 .nav-menu-item {
   display: flex;
-  align-items: flex-start;
-  gap: 12px;
-  padding: 10px 12px;
-  border-radius: 16px;
-  transition: background var(--dur-fast) var(--ease-out);
+  align-items: center;
+  gap: 11px;
+  padding: 10px 14px;
+  border-radius: 14px;
+  transition: background var(--dur-fast) var(--ease-out), transform var(--dur-fast) var(--ease-out);
 }
 
 .nav-menu-item:hover,
 .nav-menu-item.is-current {
-  background: rgba(255, 255, 255, 0.92);
+  background: rgba(255, 255, 255, 0.94);
+  transform: translateX(2px);
 }
 
 .nav-dropdown__panel--links .nav-menu-item:hover,
 .nav-dropdown__panel--links .nav-menu-item.is-current {
-  background: var(--color-natural-white);
+  background: linear-gradient(135deg var(--in-oklab), #EAF5FC 0%, #FFF7E5 100%);
 }
 
 .nav-menu-item__dot {
-  width: 9px;
-  height: 9px;
+  width: 8px;
+  height: 8px;
   border-radius: 50%;
-  margin-top: 6px;
+  margin-top: 0;
   flex-shrink: 0;
 }
 
 .nav-menu-item__dot--green {
   background: var(--color-organic-green-deep);
-  box-shadow: 0 0 0 4px rgba(185, 211, 154, 0.35);
+  box-shadow: none;
 }
 
 .nav-menu-item__dot--sky {
   background: var(--color-sky-blue-deep);
-  box-shadow: 0 0 0 4px rgba(131, 195, 232, 0.35);
+  box-shadow: none;
 }
 
 .nav-menu-item__dot--sunny {
   background: var(--color-sunny-yellow-deep);
-  box-shadow: 0 0 0 4px rgba(253, 198, 113, 0.38);
+  box-shadow: none;
 }
 
 .nav-menu-item strong {
   display: block;
-  font-size: 0.9rem;
+  font-size: 0.92rem;
   font-weight: 700;
   color: var(--color-text-primary);
-  margin-bottom: 1px;
+  margin-bottom: 0;
+  white-space: nowrap;
 }
 
 .nav-menu-item p {
-  font-size: 0.78rem;
-  color: var(--color-text-secondary);
-  line-height: 1.38;
+  display: none;
 }
 
 /* Right Zone: Social Channels + Consultation CTA Pill */
@@ -2331,36 +2328,42 @@ h4, .h4 {
 
 .macro-grain-card__img {
   width: 100%;
-  height: auto;
+  aspect-ratio: 1 / 1;
   overflow: hidden;
   position: relative;
+  background: #F7F4EC;
 }
 
 .macro-grain-card__img img {
   width: 100%;
-  height: auto;
+  height: 100%;
   display: block;
-  object-fit: contain;
+  object-fit: cover;
+  object-position: center;
   transition: transform 500ms var(--ease-out);
 }
 
 .macro-grain-card:hover .macro-grain-card__img img {
-  transform: scale(1.08);
+  transform: scale(1.05);
 }
 
 .macro-grain-card__body {
-  padding: 16px 18px 18px;
+  padding: 20px 20px 22px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
 }
 
 .macro-grain-card__body h3 {
   font-size: 1.12rem;
-  margin-bottom: 4px;
+  margin-bottom: 6px;
 }
 
 .macro-grain-card__body p {
-  font-size: 0.9rem;
+  font-size: 0.92rem;
   color: var(--color-text-secondary);
-  line-height: 1.5;
+  line-height: 1.55;
 }
 
 /* Official 6-Free Visual Icon Ribbon */
