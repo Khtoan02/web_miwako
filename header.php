@@ -209,18 +209,6 @@ $theme_uri      = trailingslashit( get_template_directory_uri() );
 				</div>
 
 				<div class="site-header__actions">
-					<div class="header-socials" aria-label="Kênh kết nối mạng xã hội Miwako">
-						<a href="https://www.facebook.com/miwakovietnam.official/" target="_blank" rel="noopener" class="header-social-link" aria-label="Facebook Miwako Việt Nam" title="Facebook Miwako Việt Nam">
-							<img src="<?php echo esc_url( miwako_asset_url( 'images/icons/social-facebook.webp?v=20261023v22' ) ); ?>" alt="Facebook Miwako Việt Nam" width="30" height="30" decoding="async">
-						</a>
-						<a href="https://hieucontugoc.online/zalo" target="_blank" rel="noopener" class="header-social-link" aria-label="Cộng đồng Zalo tư vấn dinh dưỡng" title="Zalo Miwako Việt Nam">
-							<img src="<?php echo esc_url( miwako_asset_url( 'images/icons/social-zalo.webp?v=20261023v22' ) ); ?>" alt="Zalo Miwako Việt Nam" width="30" height="30" decoding="async">
-						</a>
-						<a href="mailto:Cskh.miwako@gmail.com" class="header-social-link" aria-label="Gửi email cho Miwako Việt Nam" title="Email: Cskh.miwako@gmail.com">
-							<img src="<?php echo esc_url( miwako_asset_url( 'images/icons/social-email.webp?v=20261023v22' ) ); ?>" alt="Email Miwako Việt Nam" width="30" height="30" decoding="async">
-						</a>
-					</div>
-
 					<a href="<?php echo esc_url( miwako_page_url( 'dat-lich' ) ); ?>" class="header-cta-pill">
 						<span>Liên hệ tư vấn</span>
 						<span class="header-cta-pill__icon" aria-hidden="true">
@@ -262,11 +250,8 @@ $theme_uri      = trailingslashit( get_template_directory_uri() );
 				</div>
 
 				<div class="mobile-drawer__footer">
-					<a href="tel:0869858268" class="btn btn--sunny" style="width:100%; margin-bottom:10px;">
-						<span>📞 SĐT tư vấn mua hàng: 0869 858 268</span>
-					</a>
-					<a href="https://hieucontugoc.online/zalo" target="_blank" rel="noopener" class="btn btn--primary" style="width:100%;">
-						<span>Tư vấn online trực tiếp (Zalo)</span>
+					<a href="<?php echo esc_url( miwako_page_url( 'dat-lich' ) ); ?>" class="btn btn--primary" style="width:100%;">
+						<span>Liên hệ tư vấn</span>
 						<span class="btn__icon-circle" aria-hidden="true">↗</span>
 					</a>
 				</div>
