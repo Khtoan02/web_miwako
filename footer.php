@@ -92,7 +92,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 		<div class="site-footer__note">
 			<div class="container">
 				<p>
-					<strong>Lưu ý:</strong> Sữa mẹ là thức ăn tốt nhất cho sức khỏe và sự phát triển toàn diện của trẻ nhỏ. Các sản phẩm dinh dưỡng thực vật Miwako &amp; Miwako A+ là thức ăn bổ sung và được ăn thêm cùng với sữa mẹ dùng cho trẻ từ 12 tháng tuổi trở lên.
+					<strong>Lưu ý:</strong> Sữa mẹ là thức ăn tốt nhất cho sức khỏe và sự phát triển toàn diện của trẻ nhỏ.
 				</p>
 			</div>
 		</div>
