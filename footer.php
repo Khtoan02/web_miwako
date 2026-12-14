@@ -55,10 +55,8 @@ if ( ! defined( 'ABSPATH' ) ) {
 				<nav aria-label="Liên hệ & kết nối">
 					<h3 class="site-footer__title">LIÊN HỆ &amp; KẾT NỐI</h3>
 					<div class="site-footer__links">
-						<a href="<?php echo esc_url( miwako_page_url( 'dat-lich' ) ); ?>" style="font-weight:700; color:var(--color-text-primary);">Trang Liên hệ &amp; Thông tin công bố →</a>
-						<a href="<?php echo esc_url( miwako_page_url( 'danh-gia' ) ); ?>" style="font-weight:700; color:var(--color-sky-blue-deep);">⭐ Đánh giá &amp; Gửi Feedback Miwako →</a>
 						<a href="tel:0869858268" style="display:inline-flex; align-items:center; gap:8px; color:#7A4F08; font-weight:800;">
-							<span>📞 Tư vấn mua hàng: 0869 858 268</span>
+							<span>📞 Hotline: 0869 858 268</span>
 						</a>
 						<a href="mailto:Cskh.miwako@gmail.com" style="display:inline-flex; align-items:center; gap:8px;">
 							<img src="<?php echo esc_url( miwako_asset_url( 'images/icons/social-email.webp?v=20261023v22' ) ); ?>" alt="Email" width="22" height="22" loading="lazy">
@@ -70,8 +68,9 @@ if ( ! defined( 'ABSPATH' ) ) {
 						</a>
 						<a href="https://hieucontugoc.online/zalo" target="_blank" rel="noopener" style="display:inline-flex; align-items:center; gap:8px; color:var(--color-sky-blue-deep); font-weight:700;">
 							<img src="<?php echo esc_url( miwako_asset_url( 'images/icons/social-zalo.webp?v=20261023v22' ) ); ?>" alt="Zalo" width="22" height="22" loading="lazy">
-							<span>Tư vấn online (Zalo) ↗</span>
+							<span>Zalo Miwako Việt Nam ↗</span>
 						</a>
+						<a href="<?php echo esc_url( miwako_page_url( 'dat-lich' ) ); ?>" style="font-weight:700; color:var(--color-text-primary);">Liên hệ &amp; Hồ sơ công bố →</a>
 					</div>
 				</nav>
 			</div>
