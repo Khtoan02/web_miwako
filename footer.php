@@ -47,6 +47,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 							</svg>
 						</a>
 					</div>
+					<a href="<?php echo esc_url( miwako_page_url( 'chinh-sach-quyen-rieng-tu' ) ); ?>" class="site-footer__privacy-link">Chính sách quyền riêng tư →</a>
 				</div>
 
 				<nav aria-label="Liên hệ">
@@ -79,10 +80,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 
 			<div class="site-footer__bottom">
 				<p>© <?php echo esc_html( gmdate( 'Y' ) ); ?> MIWAKO Việt Nam. Chuyên trang thông tin thương hiệu chính thức.</p>
-				<p>
-					Dinh dưỡng hữu cơ &amp; dinh dưỡng công thức hữu cơ từ Dale &amp; Cecil (Malaysia) •
-					<a href="<?php echo esc_url( miwako_page_url( 'chinh-sach-quyen-rieng-tu' ) ); ?>" style="text-decoration:underline;">Chính sách quyền riêng tư</a>
-				</p>
+				<p>Dinh dưỡng hữu cơ &amp; dinh dưỡng công thức hữu cơ từ Dale &amp; Cecil (Malaysia).</p>
 			</div>
 		</div>
 		<div class="site-footer__watermark" aria-hidden="true">

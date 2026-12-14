@@ -407,6 +407,7 @@
                   </svg>
                 </a>
               </div>
+              <a href="${getPageUrl('chinh-sach-quyen-rieng-tu')}" class="site-footer__privacy-link">Chính sách quyền riêng tư →</a>
             </div>
 
             <nav aria-label="Liên hệ">

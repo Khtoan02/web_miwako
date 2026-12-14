@@ -2762,6 +2762,20 @@ h4, .h4 {
   transform: translateY(-2px);
 }
 
+.site-footer__privacy-link {
+  display: inline-block;
+  margin-top: 6px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--color-text-secondary);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.site-footer__privacy-link:hover {
+  color: var(--color-sky-blue-deep);
+}
+
 .site-footer__brand p {
   color: var(--color-text-secondary);
   font-size: 0.94rem;
