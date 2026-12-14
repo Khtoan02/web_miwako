@@ -2886,6 +2886,20 @@ h4, .h4 {
   color: var(--color-text-muted);
 }
 
+.site-footer__note {
+  margin-top: 16px;
+  padding-top: 14px;
+  border-top: 1px dashed rgba(43, 82, 104, 0.14);
+  font-size: 0.82rem;
+  line-height: 1.65;
+  color: var(--color-text-muted);
+  text-align: center;
+}
+
+.site-footer__note p {
+  margin: 0;
+}
+
 .site-footer__watermark {
   width: 100%;
   overflow: hidden;
