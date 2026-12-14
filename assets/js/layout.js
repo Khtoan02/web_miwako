@@ -9,6 +9,9 @@
 
 (function () {
   function getRootPrefix() {
+    if (window.MIWAKO_WP_CONFIG && window.MIWAKO_WP_CONFIG.themeUrl) {
+      return window.MIWAKO_WP_CONFIG.themeUrl.replace(/\/+$/, '') + '/';
+    }
     const path = window.location.pathname;
     const subdirPattern = /\/(home|miwako|miwako-a-plus|cau-chuyen-thuong-hieu|chung-nhan|thuat-ngu|dinh-duong|dat-lich|danh-gia)(\/|$)/;
     if (subdirPattern.test(path)) {
@@ -18,6 +21,11 @@
   }
 
   function getPageUrl(slug) {
+    if (window.MIWAKO_WP_CONFIG && window.MIWAKO_WP_CONFIG.homeUrl) {
+      const base = window.MIWAKO_WP_CONFIG.homeUrl.replace(/\/+$/, '') + '/';
+      if (!slug || slug === '/') return base;
+      return base + slug.replace(/^\/+|\/+$/g, '') + '/';
+    }
     const isLocalHost =
       window.location.hostname === 'localhost' ||
       window.location.hostname === '127.0.0.1';
@@ -60,7 +68,8 @@
     const isNutrition = /\/dinh-duong(\/|$)/.test(path);
     const isContact = /\/dat-lich(\/|$)/.test(path);
 
-    headerPlaceholder.innerHTML = `
+    if (!headerPlaceholder.querySelector('.site-header')) {
+      headerPlaceholder.innerHTML = `
       <header class="site-header" id="site-header" role="banner">
         <div class="site-header__shell">
           <div class="site-header__inner">
@@ -285,6 +294,7 @@
         </div>
       </header>
     `;
+    }
 
     const headerEl = document.getElementById('site-header');
     const toggleBtn = document.getElementById('nav-toggle');
@@ -356,6 +366,7 @@
   function renderFooter() {
     const footerPlaceholder = document.getElementById('site-footer-mount');
     if (!footerPlaceholder) return;
+    if (footerPlaceholder.querySelector('.site-footer')) return;
 
     const prefix = getRootPrefix();
 

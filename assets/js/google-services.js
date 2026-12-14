@@ -29,7 +29,7 @@
 
     // 4. Google reCAPTCHA v3 Site Key (Đã đăng ký chính thức cho tên miền miwako.vn)
     recaptchaSiteKey: '6LfBePwtAAAAAAmUARliTJr6F2G-fipGcpBbXXML',
-    recaptchaVerifyEndpoint: '/api/verify-recaptcha',
+    recaptchaVerifyEndpoint: (window.MIWAKO_WP_CONFIG && window.MIWAKO_WP_CONFIG.verifyRecaptchaUrl) || '/wp-json/miwako/v1/verify-recaptcha',
     recaptchaActionPrefix: 'miwako_',
     showRecaptchaBadge: true
   };

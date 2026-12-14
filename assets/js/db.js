@@ -676,7 +676,8 @@ class MiwakoDatabase {
         if (!emailCfg.enabled) return;
 
         try {
-            await fetch('/api/send-email', {
+            const sendEmailEndpoint = (window.MIWAKO_WP_CONFIG && window.MIWAKO_WP_CONFIG.sendEmailUrl) || '/wp-json/miwako/v1/send-email';
+            await fetch(sendEmailEndpoint, {
                 method: 'POST',
                 headers: { 'Content-Type': 'application/json' },
                 body: JSON.stringify({
@@ -996,7 +997,8 @@ window.MiwakoDB = {
         } catch (e) {}
 
         try {
-            await fetch('/api/send-email', {
+            const sendEmailEndpoint = (window.MIWAKO_WP_CONFIG && window.MIWAKO_WP_CONFIG.sendEmailUrl) || '/wp-json/miwako/v1/send-email';
+            await fetch(sendEmailEndpoint, {
                 method: 'POST',
                 headers: { 'Content-Type': 'application/json' },
                 body: JSON.stringify({

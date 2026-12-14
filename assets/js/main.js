@@ -9,6 +9,9 @@
 
 (function () {
   function getPrefix() {
+    if (window.MIWAKO_WP_CONFIG && window.MIWAKO_WP_CONFIG.themeUrl) {
+      return window.MIWAKO_WP_CONFIG.themeUrl.replace(/\/+$/, '') + '/';
+    }
     const path = window.location.pathname;
     const subdirPattern = /\/(home|miwako|miwako-a-plus|cau-chuyen-thuong-hieu|chung-nhan|thuat-ngu|dinh-duong|dat-lich|danh-gia)(\/|$)/;
     if (subdirPattern.test(path)) return '../';
