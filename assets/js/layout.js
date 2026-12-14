@@ -422,6 +422,9 @@
             <p>Dinh dưỡng hữu cơ &amp; dinh dưỡng công thức hữu cơ từ Dale &amp; Cecil (Malaysia).</p>
           </div>
         </div>
+        <div class="site-footer__watermark" aria-hidden="true">
+          <span>MIWAKO</span>
+        </div>
       </footer>
     `;
   }

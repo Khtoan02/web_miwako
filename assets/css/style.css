@@ -2648,8 +2648,9 @@ h4, .h4 {
   background: transparent !important;
   color: var(--color-text-primary);
   padding-top: 64px;
-  padding-bottom: 36px;
+  padding-bottom: 0;
   position: relative;
+  overflow: hidden;
 }
 
 .site-footer__grid {
@@ -2708,6 +2709,35 @@ h4, .h4 {
   gap: 16px;
   font-size: 0.85rem;
   color: var(--color-text-muted);
+}
+
+.site-footer__watermark {
+  width: 100%;
+  overflow: hidden;
+  text-align: center;
+  user-select: none;
+  pointer-events: none;
+  margin-top: 20px;
+  line-height: 0.78;
+}
+
+.site-footer__watermark span {
+  display: inline-block;
+  font-family: var(--font-heading, 'Fz Dom Casual', 'Alata', sans-serif);
+  font-weight: 800;
+  font-size: clamp(5.2rem, 20vw, 18rem);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  background: linear-gradient(
+    180deg,
+    rgba(30, 111, 168, 0.16) 0%,
+    rgba(30, 111, 168, 0.07) 58%,
+    rgba(30, 111, 168, 0) 100%
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  transform: translateY(10%);
 }
 
 @media (max-width: 960px) {

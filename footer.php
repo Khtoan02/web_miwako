@@ -65,6 +65,9 @@ if ( ! defined( 'ABSPATH' ) ) {
 				</p>
 			</div>
 		</div>
+		<div class="site-footer__watermark" aria-hidden="true">
+			<span>MIWAKO</span>
+		</div>
 	</footer>
 </div>
 
