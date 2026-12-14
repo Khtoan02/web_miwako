@@ -394,24 +394,6 @@
               </div>
             </div>
 
-            <nav aria-label="Chuyên mục sản phẩm">
-              <h3 class="site-footer__title">DÒNG SẢN PHẨM</h3>
-              <div class="site-footer__links">
-                <a href="${getPageUrl('miwako')}">Dinh dưỡng hữu cơ Miwako</a>
-                <a href="${getPageUrl('miwako-a-plus')}">Dinh dưỡng công thức hữu cơ Miwako A+</a>
-                <a href="${getPageUrl('cau-chuyen-thuong-hieu')}">Câu chuyện sản phẩm &amp; Hạt hữu cơ</a>
-              </div>
-            </nav>
-
-            <nav aria-label="Chuyên mục kiến thức & chứng nhận">
-              <h3 class="site-footer__title">CHUYÊN MỤC &amp; CẨM NANG</h3>
-              <div class="site-footer__links">
-                <a href="${getPageUrl('dinh-duong')}">Chuyên mục Dinh dưỡng cho bé</a>
-                <a href="${getPageUrl('chung-nhan')}">Chứng nhận Quốc tế &amp; Giải thưởng</a>
-                <a href="${getPageUrl('thuat-ngu')}">Từ điển thuật ngữ dinh dưỡng</a>
-              </div>
-            </nav>
-
             <nav aria-label="Liên hệ & kết nối">
               <h3 class="site-footer__title">LIÊN HỆ &amp; KẾT NỐI</h3>
               <div class="site-footer__links">

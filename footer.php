@@ -34,24 +34,6 @@ if ( ! defined( 'ABSPATH' ) ) {
 					</div>
 				</div>
 
-				<nav aria-label="Chuyên mục sản phẩm">
-					<h3 class="site-footer__title">DÒNG SẢN PHẨM</h3>
-					<div class="site-footer__links">
-						<a href="<?php echo esc_url( miwako_page_url( 'miwako' ) ); ?>">Dinh dưỡng hữu cơ Miwako</a>
-						<a href="<?php echo esc_url( miwako_page_url( 'miwako-a-plus' ) ); ?>">Dinh dưỡng công thức hữu cơ Miwako A+</a>
-						<a href="<?php echo esc_url( miwako_page_url( 'cau-chuyen-thuong-hieu' ) ); ?>">Câu chuyện sản phẩm &amp; Hạt hữu cơ</a>
-					</div>
-				</nav>
-
-				<nav aria-label="Chuyên mục kiến thức & chứng nhận">
-					<h3 class="site-footer__title">CHUYÊN MỤC &amp; CẨM NANG</h3>
-					<div class="site-footer__links">
-						<a href="<?php echo esc_url( miwako_page_url( 'dinh-duong' ) ); ?>">Chuyên mục Dinh dưỡng cho bé</a>
-						<a href="<?php echo esc_url( miwako_page_url( 'chung-nhan' ) ); ?>">Chứng nhận Quốc tế &amp; Giải thưởng</a>
-						<a href="<?php echo esc_url( miwako_page_url( 'thuat-ngu' ) ); ?>">Từ điển thuật ngữ dinh dưỡng</a>
-					</div>
-				</nav>
-
 				<nav aria-label="Liên hệ & kết nối">
 					<h3 class="site-footer__title">LIÊN HỆ &amp; KẾT NỐI</h3>
 					<div class="site-footer__links">

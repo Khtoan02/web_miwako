@@ -2654,7 +2654,7 @@ h4, .h4 {
 
 .site-footer__grid {
   display: grid;
-  grid-template-columns: 1.4fr 1fr 1fr 1.2fr;
+  grid-template-columns: 1.4fr 1fr;
   gap: 36px;
   padding-bottom: 40px;
   border-bottom: 1px solid rgba(43, 82, 104, 0.1);
