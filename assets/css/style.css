@@ -2647,7 +2647,7 @@ h4, .h4 {
 .site-footer {
   background: transparent !important;
   color: var(--color-text-primary);
-  padding-top: 64px;
+  padding-top: 48px;
   padding-bottom: 0;
   position: relative;
   overflow: hidden;
@@ -2658,7 +2658,7 @@ h4, .h4 {
   grid-template-columns: 1fr 1.25fr;
   gap: 48px;
   align-items: start;
-  padding-bottom: 40px;
+  padding-bottom: 24px;
   border-bottom: 1px solid rgba(43, 82, 104, 0.1);
 }
 
@@ -2876,7 +2876,8 @@ h4, .h4 {
 }
 
 .site-footer__bottom {
-  padding-top: 24px;
+  padding-top: 16px;
+  padding-bottom: 4px;
   display: flex;
   flex-wrap: wrap;
   align-items: center;
@@ -2908,7 +2909,7 @@ h4, .h4 {
   text-align: center;
   user-select: none;
   pointer-events: none;
-  margin-top: 24px;
+  margin-top: -36px;
   line-height: 0.76;
 }
 
