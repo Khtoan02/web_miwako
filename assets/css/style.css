@@ -2680,7 +2680,7 @@ h4, .h4 {
 
 .site-footer__wordmark-main {
   font-family: var(--font-heading, 'Fz Dom Casual', 'Alata', sans-serif);
-  font-size: 2.5rem;
+  font-size: 3.4rem;
   font-weight: 800;
   letter-spacing: 0.02em;
   display: inline-flex;
@@ -2702,11 +2702,11 @@ h4, .h4 {
 
 .site-footer__wordmark-main .m-reg {
   font-family: var(--font-body, 'Alata', sans-serif);
-  font-size: 0.72rem;
+  font-size: 0.9rem;
   font-weight: 600;
   color: var(--color-text-secondary);
-  margin-left: 3px;
-  margin-top: 4px;
+  margin-left: 4px;
+  margin-top: 6px;
 }
 
 .site-footer__wordmark-sub {

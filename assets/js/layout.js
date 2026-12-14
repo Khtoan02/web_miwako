@@ -375,9 +375,8 @@
         <div class="container">
           <div class="site-footer__grid">
             <div class="site-footer__brand">
-              <a href="${getPageUrl('/')}" class="site-footer__wordmark" aria-label="Miwako Việt Nam">
+              <a href="${getPageUrl('/')}" class="site-footer__wordmark" aria-label="Miwako">
                 <span class="site-footer__wordmark-main"><span class="m-white">MI</span><span class="m-green">WA</span><span class="m-yellow">KO</span><sup class="m-reg">®</sup></span>
-                <span class="site-footer__wordmark-sub">VIỆT NAM</span>
               </a>
               <p class="site-footer__desc">
                 <strong>Miwako Việt Nam</strong> — Chuyên trang thông tin thương hiệu chính thức của Miwako tại Việt Nam.
