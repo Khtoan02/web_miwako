@@ -84,7 +84,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 			</div>
 		</div>
 		<div class="site-footer__watermark" aria-hidden="true">
-			<span>MIWAKO</span>
+			<span>MIWAKO VIET NAM</span>
 		</div>
 		<div class="site-footer__note">
 			<div class="container">
