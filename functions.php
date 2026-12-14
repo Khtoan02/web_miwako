@@ -419,6 +419,12 @@ function miwako_get_required_pages_config() {
 			'title'    => 'Liên hệ & Tư vấn',
 			'template' => 'page-dat-lich.php',
 		),
+		array(
+			'slug'       => 'chinh-sach-quyen-rieng-tu',
+			'title'      => 'Chính sách quyền riêng tư',
+			'template'   => 'page-chinh-sach-quyen-rieng-tu.php',
+			'is_privacy' => true,
+		),
 	);
 }
 
@@ -505,6 +511,10 @@ function miwako_activate_all_pages() {
 			update_option( 'show_on_front', 'page' );
 			update_option( 'page_on_front', $page_id );
 		}
+
+		if ( ! empty( $cfg['is_privacy'] ) && $page_id > 0 ) {
+			update_option( 'wp_page_for_privacy_policy', $page_id );
+		}
 	}
 
 	if ( '' === get_option( 'permalink_structure' ) ) {
@@ -586,7 +596,7 @@ function miwako_render_pages_activator_screen() {
 	?>
 	<div class="wrap">
 		<h1>Kích hoạt hàng loạt trang Miwako Việt Nam</h1>
-		<p>Công cụ tự động kiểm tra 9 trang chuẩn của website Miwako. Trang nào chưa có hoặc đang ở nháp/thùng rác sẽ được tạo mới, xuất bản và gắn đúng Template tự động.</p>
+		<p>Công cụ tự động kiểm tra 10 trang chuẩn của website Miwako. Trang nào chưa có hoặc đang ở nháp/thùng rác sẽ được tạo mới, xuất bản và gắn đúng Template tự động.</p>
 		<?php echo $result_notice; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>
 
 		<form method="post" style="margin: 16px 0 24px;">
