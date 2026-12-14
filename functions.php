@@ -367,3 +367,273 @@ function miwako_register_rest_routes() {
 	);
 }
 add_action( 'rest_api_init', 'miwako_register_rest_routes' );
+
+/**
+ * Canonical list of Miwako pages to auto-create / bulk-activate.
+ */
+function miwako_get_required_pages_config() {
+	return array(
+		array(
+			'slug'     => 'trang-chu',
+			'title'    => 'Trang chủ',
+			'template' => 'default',
+			'is_front' => true,
+		),
+		array(
+			'slug'     => 'miwako',
+			'title'    => 'Dinh dưỡng hữu cơ Miwako',
+			'template' => 'page-miwako.php',
+		),
+		array(
+			'slug'     => 'miwako-a-plus',
+			'title'    => 'Dinh dưỡng công thức hữu cơ Miwako A+',
+			'template' => 'page-miwako-a-plus.php',
+		),
+		array(
+			'slug'     => 'cau-chuyen-thuong-hieu',
+			'title'    => 'Câu chuyện thương hiệu',
+			'template' => 'page-cau-chuyen-thuong-hieu.php',
+		),
+		array(
+			'slug'     => 'dinh-duong',
+			'title'    => 'Dinh dưỡng thực vật',
+			'template' => 'page-dinh-duong.php',
+		),
+		array(
+			'slug'     => 'chung-nhan',
+			'title'    => 'Chứng nhận & Giải thưởng',
+			'template' => 'page-chung-nhan.php',
+		),
+		array(
+			'slug'     => 'thuat-ngu',
+			'title'    => 'Từ điển thuật ngữ dinh dưỡng',
+			'template' => 'page-thuat-ngu.php',
+		),
+		array(
+			'slug'     => 'danh-gia',
+			'title'    => 'Đánh giá khách hàng',
+			'template' => 'page-danh-gia.php',
+		),
+		array(
+			'slug'     => 'dat-lich',
+			'title'    => 'Liên hệ & Tư vấn',
+			'template' => 'page-dat-lich.php',
+		),
+	);
+}
+
+/**
+ * Find a page by slug, including draft/pending/private/trash statuses.
+ */
+function miwako_find_page_by_slug( $slug ) {
+	$pages = get_posts(
+		array(
+			'name'        => $slug,
+			'post_type'   => 'page',
+			'post_status' => array( 'publish', 'draft', 'pending', 'private', 'future', 'trash' ),
+			'numberposts' => 1,
+		)
+	);
+	return ! empty( $pages ) ? $pages[0] : null;
+}
+
+/**
+ * Bulk-activate / create all missing Miwako pages and configure homepage + permalinks.
+ *
+ * @return array Summary counts ('created', 'activated', 'already_ok', 'errors').
+ */
+function miwako_activate_all_pages() {
+	$summary = array(
+		'created'    => 0,
+		'activated'  => 0,
+		'already_ok' => 0,
+		'errors'     => array(),
+	);
+
+	foreach ( miwako_get_required_pages_config() as $cfg ) {
+		$slug     = $cfg['slug'];
+		$existing = miwako_find_page_by_slug( $slug );
+		$page_id  = 0;
+
+		if ( ! $existing ) {
+			$inserted = wp_insert_post(
+				array(
+					'post_title'   => $cfg['title'],
+					'post_name'    => $slug,
+					'post_status'  => 'publish',
+					'post_type'    => 'page',
+					'post_content' => '',
+				),
+				true
+			);
+			if ( is_wp_error( $inserted ) ) {
+				$summary['errors'][] = $slug . ': ' . $inserted->get_error_message();
+				continue;
+			}
+			$page_id = (int) $inserted;
+			++$summary['created'];
+		} else {
+			$page_id = (int) $existing->ID;
+			$changed = false;
+
+			if ( 'trash' === $existing->post_status ) {
+				wp_untrash_post( $page_id );
+				$changed = true;
+			}
+			if ( 'publish' !== get_post_status( $page_id ) ) {
+				wp_update_post(
+					array(
+						'ID'          => $page_id,
+						'post_status' => 'publish',
+					)
+				);
+				$changed = true;
+			}
+
+			if ( $changed ) {
+				++$summary['activated'];
+			} else {
+				++$summary['already_ok'];
+			}
+		}
+
+		if ( $page_id > 0 && 'default' !== $cfg['template'] ) {
+			update_post_meta( $page_id, '_wp_page_template', $cfg['template'] );
+		}
+
+		if ( ! empty( $cfg['is_front'] ) && $page_id > 0 ) {
+			update_option( 'show_on_front', 'page' );
+			update_option( 'page_on_front', $page_id );
+		}
+	}
+
+	if ( '' === get_option( 'permalink_structure' ) ) {
+		update_option( 'permalink_structure', '/%postname%/' );
+	}
+	flush_rewrite_rules();
+
+	return $summary;
+}
+
+/**
+ * Auto-provision missing pages right when the theme is activated.
+ */
+add_action( 'after_switch_theme', 'miwako_activate_all_pages' );
+
+/**
+ * Register "Kích hoạt trang Miwako" submenu under Appearance.
+ */
+function miwako_register_pages_activator_menu() {
+	add_theme_page(
+		'Kích hoạt trang Miwako',
+		'Kích hoạt trang Miwako',
+		'manage_options',
+		'miwako-pages-activator',
+		'miwako_render_pages_activator_screen'
+	);
+}
+add_action( 'admin_menu', 'miwako_register_pages_activator_menu' );
+
+/**
+ * Show admin notice if any required Miwako page is missing or not published.
+ */
+function miwako_missing_pages_admin_notice() {
+	if ( ! current_user_can( 'manage_options' ) ) {
+		return;
+	}
+	$screen = function_exists( 'get_current_screen' ) ? get_current_screen() : null;
+	if ( $screen && 'appearance_page_miwako-pages-activator' === $screen->id ) {
+		return;
+	}
+
+	$missing_count = 0;
+	foreach ( miwako_get_required_pages_config() as $cfg ) {
+		$page = miwako_find_page_by_slug( $cfg['slug'] );
+		if ( ! $page || 'publish' !== $page->post_status ) {
+			++$missing_count;
+		}
+	}
+
+	if ( $missing_count > 0 ) {
+		$url = admin_url( 'themes.php?page=miwako-pages-activator' );
+		echo '<div class="notice notice-warning is-dismissible"><p>';
+		echo '<strong>Miwako Theme:</strong> Hiện có <strong>' . (int) $missing_count . '</strong> trang chưa được tạo hoặc chưa kích hoạt. ';
+		echo '<a href="' . esc_url( $url ) . '" class="button button-primary" style="margin-left:8px;">Kích hoạt hàng loạt ngay</a>';
+		echo '</p></div>';
+	}
+}
+add_action( 'admin_notices', 'miwako_missing_pages_admin_notice' );
+
+/**
+ * Render the Bulk Page Activator admin page.
+ */
+function miwako_render_pages_activator_screen() {
+	if ( ! current_user_can( 'manage_options' ) ) {
+		return;
+	}
+
+	$result_notice = '';
+	if ( isset( $_POST['miwako_bulk_activate_submit'] ) ) {
+		check_admin_referer( 'miwako_bulk_activate_pages' );
+		$summary       = miwako_activate_all_pages();
+		$result_notice = sprintf(
+			'<div class="notice notice-success is-dismissible"><p><strong>Hoàn tất đồng bộ!</strong> Tạo mới: <strong>%d</strong> trang | Kích hoạt lại: <strong>%d</strong> trang | Đã sẵn sàng: <strong>%d</strong> trang.</p></div>',
+			(int) $summary['created'],
+			(int) $summary['activated'],
+			(int) $summary['already_ok']
+		);
+	}
+	?>
+	<div class="wrap">
+		<h1>Kích hoạt hàng loạt trang Miwako Việt Nam</h1>
+		<p>Công cụ tự động kiểm tra 9 trang chuẩn của website Miwako. Trang nào chưa có hoặc đang ở nháp/thùng rác sẽ được tạo mới, xuất bản và gắn đúng Template tự động.</p>
+		<?php echo $result_notice; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>
+
+		<form method="post" style="margin: 16px 0 24px;">
+			<?php wp_nonce_field( 'miwako_bulk_activate_pages' ); ?>
+			<button type="submit" name="miwako_bulk_activate_submit" class="button button-primary button-hero">
+				Kích hoạt tất cả trang còn thiếu
+			</button>
+		</form>
+
+		<table class="widefat fixed striped">
+			<thead>
+				<tr>
+					<th style="width:22%;">Tên trang</th>
+					<th style="width:20%;">Slug URL</th>
+					<th style="width:24%;">Page Template</th>
+					<th style="width:18%;">Trạng thái</th>
+					<th style="width:16%;">Xem nhanh</th>
+				</tr>
+			</thead>
+			<tbody>
+				<?php foreach ( miwako_get_required_pages_config() as $cfg ) : ?>
+					<?php
+					$page       = miwako_find_page_by_slug( $cfg['slug'] );
+					$status_txt = '<span style="color:#b32d2e;font-weight:600;">✖ Chưa tạo</span>';
+					$link_html  = '—';
+					if ( $page ) {
+						if ( 'publish' === $page->post_status ) {
+							$status_txt = '<span style="color:#007017;font-weight:600;">✔ Đang hoạt động</span>';
+							$view_url   = ! empty( $cfg['is_front'] ) ? home_url( '/' ) : get_permalink( $page->ID );
+							$link_html  = '<a href="' . esc_url( $view_url ) . '" target="_blank">Mở trang ↗</a>';
+						} else {
+							$status_txt = '<span style="color:#996800;font-weight:600;">⏸ ' . esc_html( $page->post_status ) . '</span>';
+							$link_html  = '<a href="' . esc_url( get_edit_post_link( $page->ID ) ) . '">Chỉnh sửa</a>';
+						}
+					}
+					?>
+					<tr>
+						<td><strong><?php echo esc_html( $cfg['title'] ); ?></strong></td>
+						<td><code>/<?php echo esc_html( ! empty( $cfg['is_front'] ) ? '' : $cfg['slug'] ); ?></code></td>
+						<td><code><?php echo esc_html( $cfg['template'] ); ?></code></td>
+						<td><?php echo $status_txt; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?></td>
+						<td><?php echo $link_html; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?></td>
+					</tr>
+				<?php endforeach; ?>
+			</tbody>
+		</table>
+	</div>
+	<?php
+}
+
