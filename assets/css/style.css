@@ -2655,8 +2655,8 @@ h4, .h4 {
 
 .site-footer__grid {
   display: grid;
-  grid-template-columns: 1fr 1.25fr;
-  gap: 48px;
+  grid-template-columns: 1.15fr 1.15fr 1fr;
+  gap: 40px;
   align-items: start;
   padding-bottom: 24px;
   border-bottom: 1px solid rgba(43, 82, 104, 0.1);
@@ -2845,22 +2845,14 @@ h4, .h4 {
   color: var(--color-sky-blue-deep);
 }
 
-.site-footer__info-grid {
+.site-footer__info-list {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 14px 24px;
-  margin-top: 8px;
+  gap: 12px;
 }
 
 .site-footer__info-item {
   display: grid;
   gap: 3px;
-}
-
-@media (max-width: 640px) {
-  .site-footer__info-grid {
-    grid-template-columns: 1fr;
-  }
 }
 
 .site-footer__info-item strong {

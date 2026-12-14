@@ -410,29 +410,32 @@
               <a href="${getPageUrl('chinh-sach-quyen-rieng-tu')}" class="site-footer__privacy-link">Chính sách quyền riêng tư →</a>
             </div>
 
+            <div class="site-footer__col">
+              <h3 class="site-footer__title">THÔNG TIN ĐƠN VỊ</h3>
+              <div class="site-footer__info-list">
+                <div class="site-footer__info-item">
+                  <strong>Đơn vị nhập khẩu</strong>
+                  <span>Công ty TNHH Thực phẩm NP (NP FOOD COMPANY LIMITED)</span>
+                </div>
+                <div class="site-footer__info-item">
+                  <strong>Đơn vị sản xuất</strong>
+                  <span>OMEGA HEALTH PRODUCTS SDN BHD (Malaysia)</span>
+                </div>
+                <div class="site-footer__info-item">
+                  <strong>Marketed by</strong>
+                  <span>NUTRISCIENCE GLOBAL SDN BHD</span>
+                </div>
+              </div>
+            </div>
+
             <nav aria-label="Liên hệ">
-              <h3 class="site-footer__title">Liên hệ</h3>
+              <h3 class="site-footer__title">LIÊN HỆ</h3>
               <div class="site-footer__contact">
                 <a href="tel:0869858268" class="site-footer__phone">0869 858 268</a>
                 <a href="mailto:Cskh.miwako@gmail.com" class="site-footer__email">Cskh.miwako@gmail.com</a>
-
-                <div class="site-footer__info-grid">
-                  <div class="site-footer__info-item">
-                    <strong>Địa chỉ</strong>
-                    <span>489 Hoàng Quốc Việt, phường Nghĩa Đô, TP Hà Nội, Việt Nam</span>
-                  </div>
-                  <div class="site-footer__info-item">
-                    <strong>Đơn vị nhập khẩu</strong>
-                    <span>Công ty TNHH Thực phẩm NP (NP FOOD COMPANY LIMITED)</span>
-                  </div>
-                  <div class="site-footer__info-item">
-                    <strong>Đơn vị sản xuất</strong>
-                    <span>OMEGA HEALTH PRODUCTS SDN BHD (Malaysia)</span>
-                  </div>
-                  <div class="site-footer__info-item">
-                    <strong>Marketed by</strong>
-                    <span>NUTRISCIENCE GLOBAL SDN BHD</span>
-                  </div>
+                <div class="site-footer__info-item">
+                  <strong>Địa chỉ</strong>
+                  <span>489 Hoàng Quốc Việt, phường Nghĩa Đô, TP Hà Nội, Việt Nam</span>
                 </div>
               </div>
             </nav>
