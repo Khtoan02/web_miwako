@@ -394,25 +394,25 @@
               </div>
             </div>
 
-            <nav aria-label="Liên hệ & kết nối">
-              <h3 class="site-footer__title">LIÊN HỆ &amp; KẾT NỐI</h3>
-              <div class="site-footer__links">
-                <a href="tel:0869858268" style="display:inline-flex; align-items:center; gap:8px; color:#7A4F08; font-weight:800;">
-                  <span>📞 Hotline: 0869 858 268</span>
-                </a>
-                <a href="mailto:Cskh.miwako@gmail.com" style="display:inline-flex; align-items:center; gap:8px;">
-                  <img src="${prefix}assets/images/icons/social-email.webp?v=20261022v10" alt="Email" width="22" height="22" loading="lazy">
-                  <span>Cskh.miwako@gmail.com</span>
-                </a>
-                <a href="https://www.facebook.com/miwakovietnam.official/" target="_blank" rel="noopener" style="display:inline-flex; align-items:center; gap:8px;">
-                  <img src="${prefix}assets/images/icons/social-facebook.webp?v=20261022v10" alt="Facebook" width="22" height="22" loading="lazy">
-                  <span>Facebook Miwako Việt Nam</span>
-                </a>
-                <a href="https://hieucontugoc.online/zalo" target="_blank" rel="noopener" style="display:inline-flex; align-items:center; gap:8px; color:var(--color-sky-blue-deep); font-weight:700;">
-                  <img src="${prefix}assets/images/icons/social-zalo.webp?v=20261022v10" alt="Zalo" width="22" height="22" loading="lazy">
-                  <span>Zalo Miwako Việt Nam ↗</span>
-                </a>
-                <a href="${getPageUrl('dat-lich')}" style="font-weight:700; color:var(--color-text-primary);">Liên hệ &amp; Hồ sơ công bố →</a>
+            <nav aria-label="Liên hệ">
+              <h3 class="site-footer__title">Liên hệ</h3>
+              <div class="site-footer__contact">
+                <a href="tel:0869858268" class="site-footer__phone">0869 858 268</a>
+                <p class="site-footer__phone-sub">Hotline Miwako Việt Nam</p>
+                <a href="mailto:Cskh.miwako@gmail.com" class="site-footer__email">Cskh.miwako@gmail.com</a>
+
+                <div class="site-footer__info-item">
+                  <strong>Địa chỉ</strong>
+                  <span>489 Hoàng Quốc Việt</span>
+                </div>
+                <div class="site-footer__info-item">
+                  <strong>Đơn vị nhập khẩu</strong>
+                  <span>Công Ty TNHH thực phẩm NP</span>
+                </div>
+                <div class="site-footer__info-item">
+                  <strong>Đơn vị sản xuất</strong>
+                  <span>Công ty Omega Malaysia</span>
+                </div>
               </div>
             </nav>
           </div>

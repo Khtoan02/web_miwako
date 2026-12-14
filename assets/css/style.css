@@ -2700,6 +2700,60 @@ h4, .h4 {
   color: var(--color-sky-blue-deep);
 }
 
+.site-footer__contact {
+  display: grid;
+  gap: 6px;
+}
+
+.site-footer__phone {
+  font-size: clamp(1.45rem, 2.2vw, 1.8rem);
+  font-weight: 800;
+  line-height: 1.15;
+  letter-spacing: 0.02em;
+  color: var(--color-text-primary);
+  text-decoration: none;
+}
+
+.site-footer__phone:hover {
+  color: var(--color-sky-blue-deep);
+}
+
+.site-footer__phone-sub {
+  margin: 0 0 8px;
+  font-size: 0.9rem;
+  color: var(--color-text-muted);
+}
+
+.site-footer__email {
+  display: inline-block;
+  margin-bottom: 10px;
+  font-size: 0.95rem;
+  color: var(--color-text-secondary);
+  text-decoration: none;
+}
+
+.site-footer__email:hover {
+  color: var(--color-sky-blue-deep);
+}
+
+.site-footer__info-item {
+  display: grid;
+  gap: 2px;
+  margin-top: 6px;
+}
+
+.site-footer__info-item strong {
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: var(--color-text-primary);
+}
+
+.site-footer__info-item span {
+  font-size: 0.92rem;
+  color: var(--color-text-secondary);
+  line-height: 1.5;
+}
+
 .site-footer__bottom {
   padding-top: 24px;
   display: flex;
