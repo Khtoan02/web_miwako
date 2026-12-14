@@ -82,15 +82,16 @@ if ( ! defined( 'ABSPATH' ) ) {
 				<p>© <?php echo esc_html( gmdate( 'Y' ) ); ?> MIWAKO Việt Nam. Chuyên trang thông tin thương hiệu chính thức.</p>
 				<p>Dinh dưỡng hữu cơ &amp; dinh dưỡng công thức hữu cơ từ Dale &amp; Cecil (Malaysia).</p>
 			</div>
-
-			<div class="site-footer__note">
+		</div>
+		<div class="site-footer__watermark" aria-hidden="true">
+			<span>MIWAKO</span>
+		</div>
+		<div class="site-footer__note">
+			<div class="container">
 				<p>
 					<strong>Lưu ý:</strong> Sữa mẹ là thức ăn tốt nhất cho sức khỏe và sự phát triển toàn diện của trẻ nhỏ. Các sản phẩm dinh dưỡng thực vật Miwako &amp; Miwako A+ là thức ăn bổ sung và được ăn thêm cùng với sữa mẹ dùng cho trẻ từ 12 tháng tuổi trở lên.
 				</p>
 			</div>
-		</div>
-		<div class="site-footer__watermark" aria-hidden="true">
-			<span>MIWAKO</span>
 		</div>
 	</footer>
 </div>
