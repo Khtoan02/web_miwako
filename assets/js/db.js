@@ -68,7 +68,7 @@ class MiwakoDatabase {
                 facebook: 'https://www.facebook.com/miwakovietnam.official/',
                 messenger: 'https://hieucontugoc.online/zalo',
                 email: 'Cskh.miwako@gmail.com',
-                phone: '0987761161',
+                phone: '0869858268',
                 address: 'Trung Tâm Thông Tin Dinh Dưỡng Miwako Việt Nam'
             };
             changed = true;
@@ -127,7 +127,7 @@ class MiwakoDatabase {
                 name: 'Liên Hệ Tư Vấn & Thông Tin Công Bố Chính Hãng',
                 path: '/dat-lich',
                 status: 'active',
-                message: 'Cổng thông tin đang nâng cấp. Quý phụ huynh vui lòng kết nối qua SĐT 0987 761 161 hoặc Zalo: hieucontugoc.online/zalo.'
+                message: 'Cổng thông tin đang nâng cấp. Quý phụ huynh vui lòng kết nối qua SĐT 0869 858 268 hoặc Zalo: hieucontugoc.online/zalo.'
             },
             'danh-gia': {
                 name: 'Đánh Giá & Feedback Khách Hàng Miwako',
@@ -341,7 +341,7 @@ class MiwakoDatabase {
                 facebook: 'https://www.facebook.com/miwakovietnam.official/',
                 messenger: 'https://hieucontugoc.online/zalo',
                 email: 'Cskh.miwako@gmail.com',
-                phone: '0987761161',
+                phone: '0869858268',
                 address: 'Trung Tâm Thông Tin Dinh Dưỡng Miwako Việt Nam'
             },
             tracking: {

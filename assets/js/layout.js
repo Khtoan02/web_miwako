@@ -163,7 +163,7 @@
                             <span class="nav-menu-item__dot nav-menu-item__dot--green"></span>
                             <div>
                               <strong itemprop="name">Liên hệ &amp; Thông tin công bố</strong>
-                              <p>SĐT: 0987 761 161 • Email, Fanpage &amp; bản công bố</p>
+                              <p>SĐT: 0869 858 268 • Email, Fanpage &amp; bản công bố</p>
                             </div>
                           </a>
                         </div>
@@ -209,7 +209,7 @@
                       <span class="nav-menu-item__dot nav-menu-item__dot--green"></span>
                       <div>
                         <strong>Liên hệ &amp; Thông tin công bố</strong>
-                        <p>SĐT: 0987 761 161 • Email, Fanpage &amp; bản công bố</p>
+                        <p>SĐT: 0869 858 268 • Email, Fanpage &amp; bản công bố</p>
                       </div>
                     </a>
                   </div>
@@ -282,8 +282,8 @@
             </div>
 
             <div class="mobile-drawer__footer">
-              <a href="tel:0987761161" class="btn btn--sunny" style="width:100%; margin-bottom:10px;">
-                <span>📞 SĐT tư vấn mua hàng: 0987 761 161</span>
+              <a href="tel:0869858268" class="btn btn--sunny" style="width:100%; margin-bottom:10px;">
+                <span>📞 SĐT tư vấn mua hàng: 0869 858 268</span>
               </a>
               <a href="https://hieucontugoc.online/zalo" target="_blank" rel="noopener" class="btn btn--primary" style="width:100%;">
                 <span>Tư vấn online trực tiếp (Zalo)</span>
@@ -417,8 +417,8 @@
               <div class="site-footer__links">
                 <a href="${getPageUrl('dat-lich')}" style="font-weight:700; color:var(--color-text-primary);">Trang Liên hệ &amp; Thông tin công bố →</a>
                 <a href="${getPageUrl('danh-gia')}" style="font-weight:700; color:var(--color-sky-blue-deep);">⭐ Đánh giá &amp; Gửi Feedback Miwako →</a>
-                <a href="tel:0987761161" style="display:inline-flex; align-items:center; gap:8px; color:#7A4F08; font-weight:800;">
-                  <span>📞 Tư vấn mua hàng: 0987 761 161</span>
+                <a href="tel:0869858268" style="display:inline-flex; align-items:center; gap:8px; color:#7A4F08; font-weight:800;">
+                  <span>📞 Tư vấn mua hàng: 0869 858 268</span>
                 </a>
                 <a href="mailto:Cskh.miwako@gmail.com" style="display:inline-flex; align-items:center; gap:8px;">
                   <img src="${prefix}assets/images/icons/social-email.webp?v=20261022v10" alt="Email" width="22" height="22" loading="lazy">

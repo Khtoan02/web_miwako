@@ -57,8 +57,8 @@ if ( ! defined( 'ABSPATH' ) ) {
 					<div class="site-footer__links">
 						<a href="<?php echo esc_url( miwako_page_url( 'dat-lich' ) ); ?>" style="font-weight:700; color:var(--color-text-primary);">Trang Liên hệ &amp; Thông tin công bố →</a>
 						<a href="<?php echo esc_url( miwako_page_url( 'danh-gia' ) ); ?>" style="font-weight:700; color:var(--color-sky-blue-deep);">⭐ Đánh giá &amp; Gửi Feedback Miwako →</a>
-						<a href="tel:0987761161" style="display:inline-flex; align-items:center; gap:8px; color:#7A4F08; font-weight:800;">
-							<span>📞 Tư vấn mua hàng: 0987 761 161</span>
+						<a href="tel:0869858268" style="display:inline-flex; align-items:center; gap:8px; color:#7A4F08; font-weight:800;">
+							<span>📞 Tư vấn mua hàng: 0869 858 268</span>
 						</a>
 						<a href="mailto:Cskh.miwako@gmail.com" style="display:inline-flex; align-items:center; gap:8px;">
 							<img src="<?php echo esc_url( miwako_asset_url( 'images/icons/social-email.webp?v=20261023v22' ) ); ?>" alt="Email" width="22" height="22" loading="lazy">

@@ -148,7 +148,7 @@ $theme_uri      = trailingslashit( get_template_directory_uri() );
 												<span class="nav-menu-item__dot nav-menu-item__dot--green"></span>
 												<div>
 													<strong itemprop="name">Hồ sơ công bố &amp; Liên hệ</strong>
-													<p>SĐT: 0987 761 161 • Email, Fanpage &amp; bản công bố</p>
+													<p>SĐT: 0869 858 268 • Email, Fanpage &amp; bản công bố</p>
 												</div>
 											</a>
 										</div>
@@ -192,7 +192,7 @@ $theme_uri      = trailingslashit( get_template_directory_uri() );
 									<span class="nav-menu-item__dot nav-menu-item__dot--sunny"></span>
 									<div>
 										<strong>Hồ sơ công bố &amp; Liên hệ</strong>
-										<p>SĐT: 0987 761 161 • Email, Fanpage &amp; bản công bố</p>
+										<p>SĐT: 0869 858 268 • Email, Fanpage &amp; bản công bố</p>
 									</div>
 								</a>
 							</div>
@@ -262,8 +262,8 @@ $theme_uri      = trailingslashit( get_template_directory_uri() );
 				</div>
 
 				<div class="mobile-drawer__footer">
-					<a href="tel:0987761161" class="btn btn--sunny" style="width:100%; margin-bottom:10px;">
-						<span>📞 SĐT tư vấn mua hàng: 0987 761 161</span>
+					<a href="tel:0869858268" class="btn btn--sunny" style="width:100%; margin-bottom:10px;">
+						<span>📞 SĐT tư vấn mua hàng: 0869 858 268</span>
 					</a>
 					<a href="https://hieucontugoc.online/zalo" target="_blank" rel="noopener" class="btn btn--primary" style="width:100%;">
 						<span>Tư vấn online trực tiếp (Zalo)</span>

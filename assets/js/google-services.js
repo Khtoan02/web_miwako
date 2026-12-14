@@ -202,7 +202,7 @@
 
       const href = (link.getAttribute('href') || '').trim();
 
-      // Click gọi điện thoại Hotline 0987 761 161
+      // Click gọi điện thoại Hotline 0869 858 268
       if (href.startsWith('tel:')) {
         pushEvent('contact_phone_click', {
           event_category: 'engagement',

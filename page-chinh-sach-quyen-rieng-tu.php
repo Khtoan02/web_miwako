@@ -113,7 +113,7 @@ get_header();
 					</p>
 					<div style="padding: 20px 24px; border-radius: 18px; background: #f2f8fd; border: 1px solid #d5e6f2; margin-top: 14px;">
 						<p style="margin: 0 0 8px;"><strong>Đơn vị quản lý thông tin:</strong> Miwako Việt Nam</p>
-						<p style="margin: 0 0 8px;"><strong>Hotline tư vấn &amp; CSKH:</strong> <a href="tel:0987761161" style="font-weight: 700;">0987 761 161</a></p>
+						<p style="margin: 0 0 8px;"><strong>Hotline tư vấn &amp; CSKH:</strong> <a href="tel:0869858268" style="font-weight: 700;">0869 858 268</a></p>
 						<p style="margin: 0 0 8px;"><strong>Email tiếp nhận yêu cầu dữ liệu:</strong> <a href="mailto:Cskh.miwako@gmail.com" style="font-weight: 700;">Cskh.miwako@gmail.com</a></p>
 						<p style="margin: 0;"><strong>Trang liên hệ trực tuyến:</strong> <a href="<?php echo esc_url( miwako_page_url( 'dat-lich' ) ); ?>" style="font-weight: 700; text-decoration: underline;">Liên hệ &amp; Hồ sơ công bố →</a></p>
 					</div>

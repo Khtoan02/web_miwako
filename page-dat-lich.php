@@ -34,7 +34,7 @@ get_header();
         <!-- 4 PROMINENT DIRECT CONTACT CARDS (ZERO FORMS) -->
         <div class="contact-channels-grid reveal is-visible" aria-label="Các kênh liên hệ chính thức Miwako Việt Nam">
           <!-- 1. SĐT Tư Vấn Mua Hàng -->
-          <a href="tel:0987761161" class="contact-channel-card contact-channel-card--sunny">
+          <a href="tel:0869858268" class="contact-channel-card contact-channel-card--sunny">
             <div>
               <div class="contact-channel-card__head" style="margin-bottom:14px;">
                 <span class="contact-channel-card__icon contact-channel-card__icon--sunny" aria-hidden="true">
@@ -45,13 +45,13 @@ get_header();
                 <span class="contact-channel-card__badge contact-channel-card__badge--sunny">HOTLINE MUA HÀNG</span>
               </div>
               <h2 class="contact-channel-card__label">SĐT TƯ VẤN MUA HÀNG</h2>
-              <div class="contact-channel-card__value">0987 761 161</div>
+              <div class="contact-channel-card__value">0869 858 268</div>
               <p class="contact-channel-card__desc">
                 Tư vấn trực tiếp dòng sản phẩm phù hợp với độ tuổi, cơ địa của bé và hướng dẫn đặt mua chính hãng.
               </p>
             </div>
             <span class="contact-channel-card__cta">
-              <span>Gọi ngay: 0987 761 161</span>
+              <span>Gọi ngay: 0869 858 268</span>
               <span aria-hidden="true">↗</span>
             </span>
           </a>
@@ -167,7 +167,7 @@ get_header();
 
               <div style="display:grid; gap:12px; margin-bottom:24px;">
                 <div style="padding:15px 18px; border-radius:18px; background:#FFFDF6; border:1px solid rgba(242,189,75,0.35);">
-                  <strong style="display:block; margin-bottom:4px; color:#7A4F08;">📞 SĐT tư vấn mua hàng: <a href="tel:0987761161" style="color:#1E6FA8; text-decoration:underline;">0987 761 161</a></strong>
+                  <strong style="display:block; margin-bottom:4px; color:#7A4F08;">📞 SĐT tư vấn mua hàng: <a href="tel:0869858268" style="color:#1E6FA8; text-decoration:underline;">0869 858 268</a></strong>
                   <p style="font-size:0.88rem; color:var(--color-text-secondary); margin:0;">Gọi trực tiếp để được tư vấn chọn sản phẩm phù hợp và hỗ trợ đặt hàng nhanh chóng.</p>
                 </div>
                 <div style="padding:15px 18px; border-radius:18px; background:#F5F9F4; border:1px solid rgba(117,172,102,0.3);">
@@ -182,8 +182,8 @@ get_header();
             </div>
 
             <div style="display:flex; flex-wrap:wrap; gap:12px;">
-              <a href="tel:0987761161" class="btn btn--sunny" style="flex:1;">
-                <span>📞 Gọi 0987 761 161</span>
+              <a href="tel:0869858268" class="btn btn--sunny" style="flex:1;">
+                <span>📞 Gọi 0869 858 268</span>
                 <span class="btn__icon-circle" aria-hidden="true">↗</span>
               </a>
               <a href="<?php echo esc_url( miwako_page_url( 'danh-gia' ) ); ?>" class="btn btn--primary" style="flex:1;">

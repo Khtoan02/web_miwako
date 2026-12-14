@@ -227,7 +227,7 @@ get_header();
               <h3 style="font-size:1.45rem; margin-bottom:8px; color:#1E4615;">CẢM ƠN BA / MẸ ĐÃ GỬI ĐÁNH GIÁ CHO MIWAKO VIỆT NAM!</h3>
               <p style="font-size:0.93rem; color:var(--color-text-secondary); margin-bottom:14px;" id="fb-success-detail"></p>
               <div style="padding:14px 16px; border-radius:16px; background:#FFFFFF; border:1px solid rgba(117,172,102,0.35); font-size:0.88rem; color:var(--color-text-primary); margin-bottom:16px;">
-                <strong>Cam kết phản hồi:</strong> Bộ phận Chăm sóc khách hàng Miwako Việt Nam đã nhận được thông tin và sẽ liên hệ phản hồi sớm nhất qua SĐT/Email của Ba/Mẹ. Nếu cần hỗ trợ khẩn cấp, Ba/Mẹ có thể gọi trực tiếp Hotline <a href="tel:0987761161" style="color:#1E6FA8; font-weight:800;">0987 761 161</a>.
+                <strong>Cam kết phản hồi:</strong> Bộ phận Chăm sóc khách hàng Miwako Việt Nam đã nhận được thông tin và sẽ liên hệ phản hồi sớm nhất qua SĐT/Email của Ba/Mẹ. Nếu cần hỗ trợ khẩn cấp, Ba/Mẹ có thể gọi trực tiếp Hotline <a href="tel:0869858268" style="color:#1E6FA8; font-weight:800;">0869 858 268</a>.
               </div>
               <button type="button" id="fb-reset-btn" class="btn btn--outline">Gửi thêm một đánh giá khác</button>
             </div>
@@ -260,7 +260,7 @@ get_header();
               <div style="padding:16px 18px; border-radius:20px; background:#FFF9E8; border:1.5px solid rgba(242,189,75,0.45);">
                 <div style="font-size:0.78rem; font-weight:800; text-transform:uppercase; color:#84590E; margin-bottom:6px;">KÊNH HỖ TRỢ TRỰC TIẾP NHÃN HÀNG</div>
                 <div style="display:grid; gap:6px; font-size:0.9rem;">
-                  <div>📞 <strong>SĐT tư vấn mua hàng:</strong> <a href="tel:0987761161" style="color:#1E6FA8; font-weight:800;">0987 761 161</a></div>
+                  <div>📞 <strong>SĐT tư vấn mua hàng:</strong> <a href="tel:0869858268" style="color:#1E6FA8; font-weight:800;">0869 858 268</a></div>
                   <div>✉️ <strong>Email CSKH:</strong> <a href="mailto:Cskh.miwako@gmail.com" style="color:#1E6FA8; font-weight:700;">Cskh.miwako@gmail.com</a></div>
                   <div>🌐 <strong>Facebook:</strong> <a href="https://www.facebook.com/miwakovietnam.official/" target="_blank" rel="noopener" style="color:#1E6FA8; font-weight:700;">facebook.com/miwakovietnam.official</a></div>
                 </div>
@@ -314,7 +314,7 @@ get_header();
                   <span class="category-hub-card__tag">ĐÁNH GIÁ MUA HÀNG</span>
                   <span class="feedback-review-card__stars" aria-label="5 trên 5 sao">★★★★★</span>
                 </div>
-                <h3 style="font-size:1.15rem; margin:12px 0 6px;">"Tư vấn mua hàng qua SĐT 0987 761 161 rất kỹ, đóng gói chống sốc cẩn thận"</h3>
+                <h3 style="font-size:1.15rem; margin:12px 0 6px;">"Tư vấn mua hàng qua SĐT 0869 858 268 rất kỹ, đóng gói chống sốc cẩn thận"</h3>
                 <p style="font-size:0.88rem; color:var(--color-text-secondary); line-height:1.56; margin-bottom:10px;">
                   Mình gọi điện trực tiếp số tư vấn mua hàng của Miwako để hỏi cách phân biệt dòng lon xanh và lon vàng. Bạn chuyên viên giải thích cực kỳ tận tâm, gửi kèm cả Bản công bố sản phẩm rõ ràng. Lon giao tới nơi nguyên tem phụ tiếng Việt, bọc chống sốc dày dặn.
                 </p>
