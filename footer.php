@@ -52,20 +52,25 @@ if ( ! defined( 'ABSPATH' ) ) {
 					<h3 class="site-footer__title">Liên hệ</h3>
 					<div class="site-footer__contact">
 						<a href="tel:0869858268" class="site-footer__phone">0869 858 268</a>
-						<p class="site-footer__phone-sub">Hotline Miwako Việt Nam</p>
 						<a href="mailto:Cskh.miwako@gmail.com" class="site-footer__email">Cskh.miwako@gmail.com</a>
 
-						<div class="site-footer__info-item">
-							<strong>Địa chỉ</strong>
-							<span>489 Hoàng Quốc Việt</span>
-						</div>
-						<div class="site-footer__info-item">
-							<strong>Đơn vị nhập khẩu</strong>
-							<span>Công Ty TNHH thực phẩm NP</span>
-						</div>
-						<div class="site-footer__info-item">
-							<strong>Đơn vị sản xuất</strong>
-							<span>Công ty Omega Malaysia</span>
+						<div class="site-footer__info-grid">
+							<div class="site-footer__info-item">
+								<strong>Địa chỉ</strong>
+								<span>489 Hoàng Quốc Việt</span>
+							</div>
+							<div class="site-footer__info-item">
+								<strong>Đơn vị nhập khẩu</strong>
+								<span>Công ty TNHH Thực phẩm NP (NP FOOD COMPANY LIMITED)</span>
+							</div>
+							<div class="site-footer__info-item">
+								<strong>Đơn vị sản xuất</strong>
+								<span>OMEGA HEALTH PRODUCTS SDN BHD (Malaysia)</span>
+							</div>
+							<div class="site-footer__info-item">
+								<strong>Marketed by</strong>
+								<span>NUTRISCIENCE GLOBAL SDN BHD</span>
+							</div>
 						</div>
 					</div>
 				</nav>

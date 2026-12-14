@@ -2655,10 +2655,17 @@ h4, .h4 {
 
 .site-footer__grid {
   display: grid;
-  grid-template-columns: 1.4fr 1fr;
-  gap: 36px;
+  grid-template-columns: 1fr 1.25fr;
+  gap: 48px;
+  align-items: stretch;
   padding-bottom: 40px;
   border-bottom: 1px solid rgba(43, 82, 104, 0.1);
+}
+
+.site-footer__brand {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
 }
 
 .site-footer__brand img {
@@ -2765,10 +2772,22 @@ h4, .h4 {
   color: var(--color-sky-blue-deep);
 }
 
+.site-footer__info-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px 24px;
+  margin-top: 8px;
+}
+
 .site-footer__info-item {
   display: grid;
-  gap: 2px;
-  margin-top: 6px;
+  gap: 3px;
+}
+
+@media (max-width: 640px) {
+  .site-footer__info-grid {
+    grid-template-columns: 1fr;
+  }
 }
 
 .site-footer__info-item strong {
@@ -2800,16 +2819,17 @@ h4, .h4 {
   text-align: center;
   user-select: none;
   pointer-events: none;
-  margin-top: 20px;
-  line-height: 0.78;
+  margin-top: 24px;
+  line-height: 0.76;
 }
 
 .site-footer__watermark span {
-  display: inline-block;
+  display: block;
+  width: 100%;
   font-family: var(--font-heading, 'Fz Dom Casual', 'Alata', sans-serif);
   font-weight: 800;
-  font-size: clamp(5.2rem, 20vw, 18rem);
-  letter-spacing: 0.04em;
+  font-size: 24vw;
+  letter-spacing: 0.01em;
   text-transform: uppercase;
   background: linear-gradient(
     180deg,
