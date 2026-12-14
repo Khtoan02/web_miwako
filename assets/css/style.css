@@ -2657,7 +2657,7 @@ h4, .h4 {
   display: grid;
   grid-template-columns: 1fr 1.25fr;
   gap: 48px;
-  align-items: stretch;
+  align-items: start;
   padding-bottom: 40px;
   border-bottom: 1px solid rgba(43, 82, 104, 0.1);
 }
@@ -2665,7 +2665,66 @@ h4, .h4 {
 .site-footer__brand {
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 14px;
+}
+
+.site-footer__wordmark {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-decoration: none;
+  line-height: 1;
+}
+
+.site-footer__wordmark-main {
+  font-family: var(--font-heading, 'Fz Dom Casual', 'Alata', sans-serif);
+  font-size: 2.5rem;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  display: inline-flex;
+  align-items: flex-start;
+  filter: drop-shadow(0 4px 10px rgba(32, 74, 105, 0.18));
+}
+
+.site-footer__wordmark-main .m-white {
+  color: #ffffff;
+}
+
+.site-footer__wordmark-main .m-green {
+  color: #b9e4c5;
+}
+
+.site-footer__wordmark-main .m-yellow {
+  color: #eae27e;
+}
+
+.site-footer__wordmark-main .m-reg {
+  font-family: var(--font-body, 'Alata', sans-serif);
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: var(--color-text-secondary);
+  margin-left: 3px;
+  margin-top: 4px;
+}
+
+.site-footer__wordmark-sub {
+  font-family: var(--font-body, 'Alata', sans-serif);
+  font-size: 0.95rem;
+  font-weight: 900;
+  letter-spacing: 0.06em;
+  color: #4a2b1d;
+  text-shadow: 1.5px 1.5px 0 #f2c94c;
+  margin-top: 4px;
+  padding-left: 16px;
+}
+
+.site-footer__desc {
+  margin: 0;
+  max-width: 380px;
+  color: var(--color-text-secondary);
+  line-height: 1.6;
 }
 
 .site-footer__brand img {

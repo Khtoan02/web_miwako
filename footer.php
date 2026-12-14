@@ -15,10 +15,11 @@ if ( ! defined( 'ABSPATH' ) ) {
 		<div class="container">
 			<div class="site-footer__grid">
 				<div class="site-footer__brand">
-					<a href="<?php echo esc_url( home_url( '/' ) ); ?>" class="site-logo" aria-label="Miwako Việt Nam">
-						<img src="<?php echo esc_url( miwako_asset_url( 'images/logos/logo-miwako-pastel.webp?v=20261023v22' ) ); ?>" alt="MIWAKO Việt Nam" width="164" height="46" loading="lazy" decoding="async">
+					<a href="<?php echo esc_url( home_url( '/' ) ); ?>" class="site-footer__wordmark" aria-label="Miwako Việt Nam">
+						<span class="site-footer__wordmark-main"><span class="m-white">MI</span><span class="m-green">WA</span><span class="m-yellow">KO</span><sup class="m-reg">®</sup></span>
+						<span class="site-footer__wordmark-sub">VIỆT NAM</span>
 					</a>
-					<p>
+					<p class="site-footer__desc">
 						<strong>Miwako Việt Nam</strong> — Chuyên trang thông tin thương hiệu chính thức của Miwako tại Việt Nam.
 					</p>
 					<div class="site-footer__socials" aria-label="Kênh mạng xã hội Miwako Việt Nam">
@@ -57,7 +58,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 						<div class="site-footer__info-grid">
 							<div class="site-footer__info-item">
 								<strong>Địa chỉ</strong>
-								<span>489 Hoàng Quốc Việt</span>
+								<span>489 Hoàng Quốc Việt, phường Nghĩa Đô, TP Hà Nội, Việt Nam</span>
 							</div>
 							<div class="site-footer__info-item">
 								<strong>Đơn vị nhập khẩu</strong>
