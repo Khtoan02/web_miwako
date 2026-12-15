@@ -571,35 +571,43 @@ h4, .h4 {
   max-width: 1320px;
   margin-inline: auto;
   pointer-events: auto;
-  padding-inline: clamp(16px, 2.2vw, 28px);
-  border-radius: 22px;
+  padding-inline: clamp(18px, 2.2vw, 28px);
+  border-radius: 999px;
   background: linear-gradient(
     135deg,
-    rgba(255, 255, 255, 0.28) 0%,
-    rgba(255, 255, 255, 0.14) 50%,
-    rgba(255, 255, 255, 0.24) 100%
+    rgba(255, 255, 255, 0.56) 0%,
+    rgba(255, 255, 255, 0.38) 50%,
+    rgba(255, 255, 255, 0.50) 100%
   );
-  backdrop-filter: blur(22px) saturate(180%);
-  -webkit-backdrop-filter: blur(22px) saturate(180%);
-  border: 1px solid rgba(255, 255, 255, 0.55);
+  backdrop-filter: blur(26px) saturate(170%);
+  -webkit-backdrop-filter: blur(26px) saturate(170%);
+  border: 1px solid rgba(255, 255, 255, 0.72);
   box-shadow:
-    0 8px 32px -8px rgba(30, 74, 105, 0.1),
-    inset 0 1px 0 rgba(255, 255, 255, 0.8),
-    inset 0 -1px 0 rgba(255, 255, 255, 0.25);
+    0 10px 32px -8px rgba(21, 58, 84, 0.12),
+    inset 0 1px 0 rgba(255, 255, 255, 0.9),
+    inset 0 -1px 0 rgba(255, 255, 255, 0.35);
   transition: background var(--dur-fast) var(--ease-out), box-shadow var(--dur-fast) var(--ease-out), border-color var(--dur-fast) var(--ease-out);
 }
 
 .site-header.is-scrolled .site-header__shell {
   background: linear-gradient(
     135deg,
-    rgba(255, 255, 255, 0.68) 0%,
-    rgba(255, 255, 255, 0.52) 100%
+    rgba(255, 255, 255, 0.78) 0%,
+    rgba(255, 255, 255, 0.64) 100%
   );
-  border-color: rgba(255, 255, 255, 0.82);
+  border-color: rgba(255, 255, 255, 0.88);
   box-shadow:
-    0 16px 40px -10px rgba(30, 74, 105, 0.16),
-    inset 0 1px 0 rgba(255, 255, 255, 0.92),
+    0 16px 40px -10px rgba(21, 58, 84, 0.18),
+    inset 0 1px 0 rgba(255, 255, 255, 0.96),
     inset 0 -1px 0 rgba(30, 111, 168, 0.08);
+}
+
+.site-header .site-logo img {
+  filter: drop-shadow(0 2px 8px rgba(255, 255, 255, 0.88)) drop-shadow(0 2px 6px rgba(21, 58, 84, 0.14));
+}
+
+.site-header .site-nav__link {
+  color: #153a54;
 }
 
 .site-header__inner {
@@ -1756,7 +1764,7 @@ h4, .h4 {
 .hero {
   position: relative;
   background: transparent !important;
-  padding-top: clamp(104px, 8vw, 128px);
+  padding-top: clamp(114px, 9vw, 138px);
   padding-bottom: clamp(48px, 6vw, 80px);
   overflow: visible;
   isolation: isolate;
