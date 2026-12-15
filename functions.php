@@ -126,6 +126,59 @@ function miwako_wp_enqueue_assets() {
 add_action( 'wp_enqueue_scripts', 'miwako_wp_enqueue_assets' );
 
 /**
+ * Defer theme scripts so they do not block first paint.
+ */
+function miwako_defer_theme_scripts( $tag, $handle ) {
+	$defer_handles = array(
+		'miwako-google-services',
+		'miwako-db',
+		'miwako-layout',
+		'miwako-main',
+		'miwako-security',
+	);
+	if ( in_array( $handle, $defer_handles, true ) && false === strpos( $tag, ' defer' ) ) {
+		return str_replace( ' src=', ' defer src=', $tag );
+	}
+	return $tag;
+}
+add_filter( 'script_loader_tag', 'miwako_defer_theme_scripts', 10, 2 );
+
+/**
+ * Remove unused WordPress head bloat & emoji assets for faster page loads.
+ */
+function miwako_performance_cleanup() {
+	remove_action( 'wp_head', 'print_emoji_detection_script', 7 );
+	remove_action( 'wp_print_styles', 'print_emoji_styles' );
+	remove_action( 'wp_head', 'rsd_link' );
+	remove_action( 'wp_head', 'wlwmanifest_link' );
+	remove_action( 'wp_head', 'wp_generator' );
+}
+add_action( 'init', 'miwako_performance_cleanup' );
+
+/**
+ * Preload LCP hero image on front page & output fallback Open Graph meta if no SEO plugin is active.
+ */
+function miwako_head_optimizations() {
+	if ( is_front_page() ) {
+		echo '<link rel="preload" as="image" href="' . esc_url( miwako_asset_url( 'images/home-v2/hero-stage.webp?v=20261023v22' ) ) . '" fetchpriority="high">' . "\n";
+	}
+
+	if ( defined( 'WPSEO_VERSION' ) || defined( 'RANK_MATH_VERSION' ) ) {
+		return;
+	}
+
+	$desc = 'Miwako Việt Nam — Chuyên trang thông tin thương hiệu chính thức của Miwako & Miwako A+ tại Việt Nam. Dinh dưỡng thực vật hữu cơ từ hạt mầm giàu GABA của Dale & Cecil (Malaysia).';
+	$og_img = miwako_asset_url( 'images/og/og-home.jpg' );
+	echo '<meta name="description" content="' . esc_attr( $desc ) . '">' . "\n";
+	echo '<meta property="og:site_name" content="Miwako Việt Nam">' . "\n";
+	echo '<meta property="og:type" content="website">' . "\n";
+	echo '<meta property="og:title" content="' . esc_attr( wp_get_document_title() ) . '">' . "\n";
+	echo '<meta property="og:description" content="' . esc_attr( $desc ) . '">' . "\n";
+	echo '<meta property="og:image" content="' . esc_url( $og_img ) . '">' . "\n";
+}
+add_action( 'wp_head', 'miwako_head_optimizations', 1 );
+
+/**
  * Verify Google reCAPTCHA v3 token server-side.
  * Define MIWAKO_RECAPTCHA_SECRET in wp-config.php.
  */
