@@ -1236,8 +1236,9 @@ h4, .h4 {
 .scenic-hero {
   position: relative;
   width: 100%;
+  padding-top: clamp(78px, 7vw, 94px);
   overflow: hidden;
-  background: transparent;
+  background: linear-gradient(180deg, #b6def5 0%, #cce8f7 96px, transparent 160px);
 }
 
 .scenic-hero__stage {
@@ -3459,9 +3460,13 @@ dialog::backdrop {
   width: 100%;
   max-width: var(--container-max);
   margin-inline: auto;
-  padding: 98px var(--container-pad) 0;
+  padding: clamp(92px, 8vw, 108px) var(--container-pad) 0;
   position: relative;
   z-index: 5;
+}
+
+main.section {
+  padding-top: clamp(108px, 9vw, 132px);
 }
 
 .seo-breadcrumb__list {
