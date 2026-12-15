@@ -159,45 +159,6 @@ $theme_uri      = trailingslashit( get_template_directory_uri() );
 
 						<a href="<?php echo esc_url( miwako_page_url( 'cau-chuyen-thuong-hieu' ) ); ?>" itemprop="url" class="site-nav__link <?php echo $is_story ? 'is-active' : ''; ?>"><span itemprop="name">Câu chuyện sản phẩm</span></a>
 
-						<div class="nav-dropdown" data-nav-dropdown>
-							<button type="button" class="site-nav__link site-nav__trigger <?php echo $is_know_group ? 'is-active' : ''; ?>" aria-expanded="false" data-nav-trigger>
-								<span>Chứng nhận</span>
-								<svg class="nav-chevron" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-									<polyline points="6 9 12 15 18 9"></polyline>
-								</svg>
-							</button>
-							<div class="nav-dropdown__panel nav-dropdown__panel--links" data-nav-panel>
-								<a href="<?php echo esc_url( miwako_page_url( 'chung-nhan' ) ); ?>" class="nav-menu-item <?php echo $is_cert ? 'is-current' : ''; ?>">
-									<span class="nav-menu-item__dot nav-menu-item__dot--green"></span>
-									<div>
-										<strong>Chứng nhận &amp; Giải thưởng</strong>
-										<p>USDA Organic, GMP &amp; chuẩn 6 không</p>
-									</div>
-								</a>
-								<a href="<?php echo esc_url( miwako_page_url( 'thuat-ngu' ) ); ?>" class="nav-menu-item <?php echo $is_glossary ? 'is-current' : ''; ?>">
-									<span class="nav-menu-item__dot nav-menu-item__dot--sky"></span>
-									<div>
-										<strong>Từ điển thuật ngữ</strong>
-										<p>Giải mã GABA, Choline, FOS, Lactose</p>
-									</div>
-								</a>
-								<a href="<?php echo esc_url( miwako_page_url( 'danh-gia' ) ); ?>" class="nav-menu-item <?php echo $is_feedback ? 'is-current' : ''; ?>">
-									<span class="nav-menu-item__dot nav-menu-item__dot--sunny"></span>
-									<div>
-										<strong>Đánh giá khách hàng</strong>
-										<p>Đánh giá sản phẩm, mua hàng &amp; gửi phản hồi</p>
-									</div>
-								</a>
-								<a href="<?php echo esc_url( miwako_page_url( 'dat-lich' ) ); ?>" class="nav-menu-item <?php echo $is_contact ? 'is-current' : ''; ?>">
-									<span class="nav-menu-item__dot nav-menu-item__dot--sunny"></span>
-									<div>
-										<strong>Hồ sơ công bố &amp; Liên hệ</strong>
-										<p>SĐT: 0869 858 268 • Email, Fanpage &amp; bản công bố</p>
-									</div>
-								</a>
-							</div>
-						</div>
-
 						<a href="<?php echo esc_url( miwako_page_url( 'dinh-duong' ) ); ?>" itemprop="url" class="site-nav__link <?php echo $is_nutrition ? 'is-active' : ''; ?>"><span itemprop="name">Dinh dưỡng</span></a>
 					</nav>
 				</div>
