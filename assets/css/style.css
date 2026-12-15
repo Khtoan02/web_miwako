@@ -2108,13 +2108,29 @@ h4, .h4 {
   box-shadow: 0 10px 24px -6px rgba(66, 152, 209, 0.36);
 }
 
+#lookbook .container {
+  max-width: min(1680px, 94vw);
+}
+
 .bento-gallery {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
   grid-auto-rows: auto;
-  align-items: stretch;
+  align-items: start;
   gap: clamp(14px, 1.6vw, 22px);
   width: 100%;
+}
+
+@media (min-width: 1440px) {
+  .bento-gallery {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1760px) {
+  .bento-gallery {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+  }
 }
 
 .bento-item {
@@ -2146,18 +2162,17 @@ h4, .h4 {
 .bento-item__inner {
   position: relative;
   width: 100%;
-  aspect-ratio: 4 / 3;
+  height: auto;
   border-radius: 22px;
   overflow: hidden;
-  background: rgba(255, 255, 255, 0.55);
+  background: transparent;
 }
 
 .bento-item__inner img {
   width: 100%;
-  height: 100%;
+  height: auto;
   display: block;
-  object-fit: cover;
-  object-position: center 25%;
+  object-fit: contain;
   border-radius: 22px;
   transition: transform 650ms var(--ease-out);
 }
