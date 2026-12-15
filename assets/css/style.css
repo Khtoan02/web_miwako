@@ -568,7 +568,7 @@ h4, .h4 {
 
 .site-header__shell {
   position: relative;
-  max-width: 1320px;
+  max-width: min(1440px, 94vw);
   margin-inline: auto;
   pointer-events: auto;
   padding-inline: clamp(18px, 2.2vw, 28px);
@@ -1244,6 +1244,8 @@ h4, .h4 {
 .scenic-hero__stage {
   position: relative;
   width: 100%;
+  max-width: min(100%, calc((100vh - 96px) * 1376 / 680));
+  margin-inline: auto;
 }
 
 .scenic-hero__stage::before {
