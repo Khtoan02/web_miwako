@@ -78,7 +78,7 @@ get_header();
           </a>
 
           <!-- 3. Facebook Official -->
-          <a href="https://www.facebook.com/miwakovietnam.official/" target="_blank" rel="noopener" class="contact-channel-card">
+          <a href="https://www.facebook.com/miwakovietnam/" target="_blank" rel="noopener" class="contact-channel-card">
             <div>
               <div class="contact-channel-card__head" style="margin-bottom:14px;">
                 <span class="contact-channel-card__icon" aria-hidden="true">
@@ -87,9 +87,9 @@ get_header();
                 <span class="contact-channel-card__badge">FANPAGE CHÍNH THỨC</span>
               </div>
               <h2 class="contact-channel-card__label">FACEBOOK MIWAKO VIỆT NAM</h2>
-              <div class="contact-channel-card__value">@miwakovietnam.official</div>
+              <div class="contact-channel-card__value">@miwakovietnam</div>
               <p class="contact-channel-card__desc">
-                Fanpage chính thức: <strong>facebook.com/miwakovietnam.official</strong> — cập nhật kiến thức dinh dưỡng hạt mầm hữu cơ mỗi ngày.
+                Fanpage chính thức: <strong>facebook.com/miwakovietnam</strong> — cập nhật kiến thức dinh dưỡng hạt mầm hữu cơ mỗi ngày.
               </p>
             </div>
             <span class="contact-channel-card__cta">
@@ -175,7 +175,7 @@ get_header();
                   <p style="font-size:0.88rem; color:var(--color-text-secondary); margin:0;">Giải đáp thông tin chi tiết về sản phẩm, chứng nhận hữu cơ và hợp tác phân phối.</p>
                 </div>
                 <div style="padding:15px 18px; border-radius:18px; background:#F3F8FC; border:1px solid rgba(114,174,216,0.3);">
-                  <strong style="display:block; margin-bottom:4px; color:#164F78;">🌐 Facebook chính thức: <a href="https://www.facebook.com/miwakovietnam.official/" target="_blank" rel="noopener" style="color:#1E6FA8; text-decoration:underline;">facebook.com/miwakovietnam.official</a></strong>
+                  <strong style="display:block; margin-bottom:4px; color:#164F78;">🌐 Facebook chính thức: <a href="https://www.facebook.com/miwakovietnam/" target="_blank" rel="noopener" style="color:#1E6FA8; text-decoration:underline;">facebook.com/miwakovietnam</a></strong>
                   <p style="font-size:0.88rem; color:var(--color-text-secondary); margin:0;">Theo dõi hoạt động thương hiệu, cẩm nang chăm sóc bé và nhắn tin trực tiếp qua Fanpage.</p>
                 </div>
               </div>

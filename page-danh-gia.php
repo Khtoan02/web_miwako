@@ -262,7 +262,7 @@ get_header();
                 <div style="display:grid; gap:6px; font-size:0.9rem;">
                   <div>📞 <strong>SĐT tư vấn mua hàng:</strong> <a href="tel:0869858268" style="color:#1E6FA8; font-weight:800;">0869 858 268</a></div>
                   <div>✉️ <strong>Email CSKH:</strong> <a href="mailto:Cskh.miwako@gmail.com" style="color:#1E6FA8; font-weight:700;">Cskh.miwako@gmail.com</a></div>
-                  <div>🌐 <strong>Facebook:</strong> <a href="https://www.facebook.com/miwakovietnam.official/" target="_blank" rel="noopener" style="color:#1E6FA8; font-weight:700;">facebook.com/miwakovietnam.official</a></div>
+                  <div>🌐 <strong>Facebook:</strong> <a href="https://www.facebook.com/miwakovietnam/" target="_blank" rel="noopener" style="color:#1E6FA8; font-weight:700;">facebook.com/miwakovietnam</a></div>
                 </div>
               </div>
             </div>

@@ -65,7 +65,7 @@ class MiwakoDatabase {
         if (!settings.social) {
             settings.social = {
                 zalo: 'https://hieucontugoc.online/zalo',
-                facebook: 'https://www.facebook.com/miwakovietnam.official/',
+                facebook: 'https://www.facebook.com/miwakovietnam/',
                 messenger: 'https://hieucontugoc.online/zalo',
                 email: 'Cskh.miwako@gmail.com',
                 phone: '0869858268',
@@ -338,7 +338,7 @@ class MiwakoDatabase {
             },
             social: {
                 zalo: 'https://hieucontugoc.online/zalo',
-                facebook: 'https://www.facebook.com/miwakovietnam.official/',
+                facebook: 'https://www.facebook.com/miwakovietnam/',
                 messenger: 'https://hieucontugoc.online/zalo',
                 email: 'Cskh.miwako@gmail.com',
                 phone: '0869858268',
